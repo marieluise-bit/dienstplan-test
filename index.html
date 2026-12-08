@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TEST · Dienstplan MC · AA</title>
-<meta name="build-id" content="20261208-1702-2ifc">
+<meta name="build-id" content="20261208-1715-46om">
 <meta name="theme-color" content="#1F2937">
 <meta name="apple-mobile-web-app-title" content="Dienstplan">
 <meta name="mobile-web-app-capable" content="yes">
@@ -602,8 +602,10 @@ margin-left:auto}.nd-assign-row{display:flex;flex-wrap:wrap;gap:6px 10px;align-i
 .nd-assign-row select{border:1px solid var(--border);border-radius:8px;padding:5px 8px;font-size:13px;background:#fff}.nd-assign-date{font-variant-numeric:tabular-nums}.nd-assign-effect{font-size:11.5px;
 color:var(--text-2);line-height:1.5;flex:1 1 280px;min-width:240px}.emp-tabs{display:flex;gap:6px;margin-bottom:12px}.stamm-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
 .stamm-form label{display:flex;flex-direction:column;gap:3px;font-size:11.5px;color:var(--text-2)}.stamm-form input,.stamm-form select{border:1px solid var(--border);border-radius:8px;padding:6px 8px;
-font-size:13px;background:#fff}.stamm-form .stamm-notes{grid-column:1 / -1}.vac-calc{font-size:11px;color:var(--text-2);margin-top:3px;display:flex;align-items:center;gap:5px;flex-wrap:wrap}.vac-calc strong{
-color:var(--text)}.name-head{top:26px;height:86px;border-bottom:1px solid var(--border);border-left:1px solid #f3f4f6;overflow:hidden}.name-head span{display:block;transform:rotate(180deg);writing-mode:vertical-rl;
+font-size:13px;background:#fff}.stamm-form .stamm-notes{grid-column:1 / -1}.stamm-form .stamm-start{grid-column:1 / -1;font-size:11.5px;color:var(--text-2)}.stamm-start summary{cursor:pointer;list-style:none;
+display:inline-block}.stamm-start summary::-webkit-details-marker{display:none}.stamm-start summary:before{content:"\25b8  "}.stamm-start[open] summary:before{content:"\25be  "}.stamm-start-felder{display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:6px}.vac-calc{font-size:11px;color:var(--text-2);margin-top:3px;display:flex;align-items:center;gap:5px;flex-wrap:wrap}.vac-calc
+strong{color:var(--text)}.name-head{top:26px;height:86px;border-bottom:1px solid var(--border);border-left:1px solid #f3f4f6;overflow:hidden}.name-head span{display:block;transform:rotate(180deg);writing-mode:vertical-rl;
 font-size:10.5px;color:var(--text-2);padding:4px 0;width:var(--cell-w);text-align:right;white-space:nowrap}:root{--prof-apo: #1d4ed8;--prof-pta: #c2410c;--prof-pka: #0f766e}.name-nr{font-style:normal;
 font-size:8.5px;color:var(--text-2);font-weight:400}.name-head.p-apotheker span{color:var(--prof-apo);font-weight:600}.name-head.p-pta span{color:var(--prof-pta);font-weight:600}.name-head.p-pka span{
 color:var(--prof-pka);font-weight:600}.name-head.p-unbekannt span{color:var(--text-2)}.name-head.p-apotheker{box-shadow:inset 0 -3px 0 var(--prof-apo)}.name-head.p-pta{box-shadow:inset 0 -3px 0 var(--prof-pta)}
@@ -4023,7 +4025,7 @@ i.zeiten[0])||a.emp.name.localeCompare(i.emp.name));return o}function ez(e,t,r,o
 find(c=>c.employeeId===i.id&&c.from<=n&&n<=c.to);a.push({emp:i,type:s,bis:l?l.to:n})}return a}u();m();var Pu={AA:"Ahorn Apotheke",MC:"MedCenter"};function oz(e,t){return e?!/^\d{4}-\d{2}-\d{2}$/.test(e)||Number(e.slice(0,4))<1800?"Er\xF6ffnungsdatum: bitte das Jahr vierstellig eingeben (z. B. 1998-05-04)\
 .":od(e)?e>t?"Er\xF6ffnungsdatum liegt in der Zukunft.":null:"Er\xF6ffnungsdatum: dieses Datum gibt es nicht.":null}function nz(e,t,r=30,o=30){let n=[],a=new Date(t+"T12:00:00");for(let i of["AA","MC"]){
 let s=e[i]?.opened;if(!(!s||!od(s)))for(let l=-r;l<=o;l++){let c=new Date(a);c.setDate(c.getDate()+l);let f=c.toISOString().slice(0,10);if(f.slice(5)!==s.slice(5))continue;let d=Number(f.slice(0,4))-Number(
-s.slice(0,4));d>=1&&n.push({name:Pu[i],kind:"jubilaeum",date:f,years:d})}}return n}u();m();var WI=C(ee(),1),HI="20261208-1702-2ifc",Gc="test";function dq(e){let t=e.match(/<meta\s+name="build-id"\s+content="([^"]+)"/);return t?t[1]:null}async function uq(){if(!/^https?:/.test(window.
+s.slice(0,4));d>=1&&n.push({name:Pu[i],kind:"jubilaeum",date:f,years:d})}}return n}u();m();var WI=C(ee(),1),HI="20261208-1715-46om",Gc="test";function dq(e){let t=e.match(/<meta\s+name="build-id"\s+content="([^"]+)"/);return t?t[1]:null}async function uq(){if(!/^https?:/.test(window.
 location.protocol))return null;try{let e=window.location.pathname+"?v="+Date.now(),t=await fetch(e,{cache:"no-store",headers:{"Cache-Control":"no-cache"}});if(!t.ok)return null;let r=dq(await t.text());
 if(r&&r!==HI)return r}catch{}return null}function az(e=10*60*1e3){let[t,r]=(0,WI.useState)(null);return(0,WI.useEffect)(()=>{let o=!1,n=()=>void uq().then(l=>!o&&l&&r(l)),a=()=>document.visibilityState===
 "visible"&&n(),i=setTimeout(n,60*1e3),s=setInterval(n,e);return document.addEventListener("visibilitychange",a),()=>{o=!0,clearTimeout(i),clearInterval(s),document.removeEventListener("visibilitychang\
@@ -4158,7 +4160,7 @@ hnitt 3).`):bz(e.type)&&xz(o.type)&&r.push(`${nr[e.type].label} liegt \xFCber Kr
 null:l,s=l=>{let c=n?il(l,n):l;switch(t){case"name":return l.name;case"profession":return Iq[l.profession]??9;case"weekly_hours":return i(c.weekly_hours);case"daily_hours":return i(c.daily_hours);case"\
 working_days_per_week":return i(c.working_days_per_week);case"vacRest":return i(o[l.id])}};return e.map((l,c)=>({e:l,i:c,v:s(l)})).sort((l,c)=>{if(l.v===null&&c.v===null)return l.i-c.i;if(l.v===null)return 1;
 if(c.v===null)return-1;let f=typeof l.v=="string"&&typeof c.v=="string"?kq.compare(l.v,c.v):Number(l.v)-Number(c.v);return f!==0?f*a:l.i-c.i}).map(l=>l.e)}u();m();function VA(e){let t=e.replace(/\s+/g,"");if(!t)return null;let r=/^([-+]?\d+(?:[.,]\d+)?)([A-Za-zÄÖÜäöü%.]{0,8})$/.exec(t);if(!r)return null;let o=Number(r[1].replace(",","."));return Number.
-isFinite(o)?o:null}var Z=C(J(),1);function ii(e){return kt(e)}var Iz={apotheker:"Apotheker:in",pta:"PTA",pka:"PKA",unbekannt:"unbekannt"},KA={name:"Name",profession:"Berufsgruppe",status:"Status",home_branch:"Hauptapoth\
+isFinite(o)?o:null}var q=C(J(),1);function ii(e){return kt(e)}var Iz={apotheker:"Apotheker:in",pta:"PTA",pka:"PKA",unbekannt:"unbekannt"},KA={name:"Name",profession:"Berufsgruppe",status:"Status",home_branch:"Hauptapoth\
 eke",contract_type:"Vertragsart",weekly_hours:"Wochenstunden",daily_hours:"Std./Tag",working_days_per_week:"Arbeitstage/Wo.",vacation_days:"Urlaubsanspruch",carryover_hours:`Startsaldo Stunden (Stand \
 31.12.${2025})`,carryover_vacation:`Startsaldo Urlaub in Tagen (Stand 31.12.${2025})`,birth_date:"Geburtstag",entry_date:"Eintrittsdatum",exit_date:"Austrittsdatum",notes:"Notizen",contracts:"Vertr\xE4ge"},
 id=e=>new Date(`${e}T12:00:00`).toLocaleDateString("de-DE"),VI=e=>e==null?"\u2013":e.toLocaleString("de-DE",{maximumFractionDigits:2});function KI(e){if(e==null||e==="")return"\u2013";if(typeof e=="nu\
@@ -4242,9 +4244,9 @@ exit_date:O.exit_date??null})),ct.length){Dn(le=>({...le,[O.id]:ct}));return}if(
 Der alte Wert ist danach auf allen Ger\xE4ten weg (steht noch im \xC4nderungslog).`,{title:"Felder leeren",ok:"Leeren",danger:!0}))return;let pr=Ce.weekly_hours;typeof pr=="number"&&O.weekly_hours!==null&&
 O.weekly_hours>0&&Math.abs(pr-O.weekly_hours)>O.weekly_hours/2&&!await Ht(`Wochenstunden von ${O.weekly_hours.toLocaleString("de-DE")} auf ${pr.toLocaleString("de-DE")} \xE4ndern?
 Das ist mehr als die H\xE4lfte Unterschied und wirkt sofort auf das Soll aller Wochen, auf allen Ger\xE4ten.`,{title:"Wochenstunden \xE4ndern",ok:"\xC4ndern"})||(He(O.id,Ce),ae(O.id))},Ct=Cr(),[At,ur]=(0,Gr.useState)(
-{}),[ar,W]=(0,Gr.useState)({}),oe=O=>W(me=>{let Ce={...me};return delete Ce[O],Ce}),Y=O=>O==null?"":String(O).replace(".",","),q=(O,me={})=>{let Ce=il(O,Ct);ur(ct=>({...ct,[O.id]:{editIndex:null,from:"",
-weekly:Y(Ce.weekly_hours),daily:Y(Ce.daily_hours),days:Y(Ce.working_days_per_week),vac:"",type:Ce.contract_type??"",note:"",...me}})),oe(O.id)},Q=(O,me)=>{if(me===0){q(O,{editIndex:0,from:O.entry_date??
-"",weekly:Y(O.weekly_hours),daily:Y(O.daily_hours),days:Y(O.working_days_per_week),vac:Y(O.vacation_days),type:O.contract_type??"",note:""});return}let Ce=vu(O)[me-1];q(O,{editIndex:me,from:Ds(Ce),weekly:Y(
+{}),[ar,W]=(0,Gr.useState)({}),oe=O=>W(me=>{let Ce={...me};return delete Ce[O],Ce}),Y=O=>O==null?"":String(O).replace(".",","),Z=(O,me={})=>{let Ce=il(O,Ct);ur(ct=>({...ct,[O.id]:{editIndex:null,from:"",
+weekly:Y(Ce.weekly_hours),daily:Y(Ce.daily_hours),days:Y(Ce.working_days_per_week),vac:"",type:Ce.contract_type??"",note:"",...me}})),oe(O.id)},Q=(O,me)=>{if(me===0){Z(O,{editIndex:0,from:O.entry_date??
+"",weekly:Y(O.weekly_hours),daily:Y(O.daily_hours),days:Y(O.working_days_per_week),vac:Y(O.vacation_days),type:O.contract_type??"",note:""});return}let Ce=vu(O)[me-1];Z(O,{editIndex:me,from:Ds(Ce),weekly:Y(
 Ce.weekly_hours),daily:Y(Ce.daily_hours),days:Y(Ce.working_days_per_week),vac:Y(Ce.vacation_days),type:Ce.contract_type??"",note:Ce.note??""})},re=(O,me)=>{ur(Ce=>({...Ce,[O]:{...Ce[O],...me}})),oe(O)},
 _e=O=>{ur(me=>{let Ce={...me};return delete Ce[O],Ce}),oe(O)},Le=async(O,me)=>{if(me<1)return;let Ce=vu(O)[me-1];await Ht(`Vertrag ab ${id(Ds(Ce))} (${Ce.weekly_hours??"\u2013"} h) entfernen? Ab diese\
 m Datum gilt dann wieder der vorige Vertrag, auf allen Ger\xE4ten. Der Schritt steht im \xC4nderungslog.`,{title:"Vertrag entfernen",ok:"Entfernen",danger:!0})&&(He(O.id,{contracts:vu(O).filter((at,Nt)=>Nt!==
@@ -4257,178 +4259,179 @@ vacation_days:Dt}));let It=vu(O).filter((en,Hr)=>Hr!==(me.editIndex??0)-1);if(!c
 null;if(ct)He(O.id,{weekly_hours:Xt,daily_hours:pr,working_days_per_week:le,vacation_days:Dt,contract_type:_r});else{let en={validFrom:at,validFromKw:za(at),weekly_hours:Xt,daily_hours:pr,working_days_per_week:le,
 vacation_days:Dt,contract_type:_r,note:me.note.trim()||void 0};He(O.id,{contracts:[...It,en].sort((Hr,Nn)=>Ds(Hr).localeCompare(Ds(Nn)))})}_e(O.id)},Ye=O=>O==null?"\u2013":O.toLocaleString("de-DE",{maximumFractionDigits:2}),
 nt=X.loadUsers(),vt=async O=>{await Ht(`${O.name} wieder auf \u201Eaktiv\u201C setzen? Die Person erscheint dann wieder in Liste, Planer und Auswertung, auf allen Ger\xE4ten.`,{title:"Wieder aktiviere\
-n",ok:"Aktivieren"})&&He(O.id,{status:"aktiv"})},Qe=O=>{let me=fO(O),Ce=me.some(ct=>ct.stufe==="rot")?"rot":me.some(ct=>ct.stufe==="gelb")?"gelb":me.length?"hinweis":null;return{h:me,worst:Ce}};return(0,Z.jsxs)(
-"div",{className:"emp-page tbl-page",children:[(0,Z.jsxs)("header",{className:"emp-head emp-head-row",children:[(0,Z.jsxs)("div",{children:[(0,Z.jsx)("h1",{children:"Mitarbeiter"}),(0,Z.jsxs)("span",{
-className:"emp-sub",children:[r.length," Personen \xB7 Stammdaten und Abwesenheiten"]})]}),(0,Z.jsx)(Pr,{leftSection:(0,Z.jsx)(Dc,{size:16}),onClick:Pt,children:"Mitarbeiter:in anlegen"})]}),(0,Z.jsx)(
-ko,{withBorder:!0,radius:"md",className:"emp-card tbl-card",mt:"md",children:(0,Z.jsx)($e.ScrollContainer,{minWidth:900,children:(0,Z.jsxs)($e,{highlightOnHover:!0,verticalSpacing:"xs",horizontalSpacing:"\
-sm",fz:"sm",stickyHeader:!0,layout:"fixed",className:"m-table emp-mtable",children:[(0,Z.jsx)($e.Thead,{children:(0,Z.jsxs)($e.Tr,{children:[(0,Z.jsx)($e.Th,{w:64,children:(0,Z.jsx)("button",{type:"bu\
-tton",className:"sortable",title:c?"Sortierung aus (zur\xFCck zur gespeicherten Reihenfolge)":"gespeicherte Reihenfolge",onClick:()=>f(null),children:c?(0,Z.jsx)($_,{size:14}):"#"})}),(0,Z.jsx)($e.Th,
-{w:200,children:(0,Z.jsxs)("button",{type:"button",className:"sortable",onClick:()=>h("name"),title:"Nach Name sortieren (nur Anzeige)",children:["Name",v("name")]})}),(0,Z.jsx)($e.Th,{w:104,children:(0,Z.jsxs)(
-"button",{type:"button",className:"sortable",onClick:()=>h("profession"),title:"Nach Berufsgruppe sortieren (nur Anzeige)",children:["Berufsgruppe",v("profession")]})}),(0,Z.jsx)($e.Th,{w:130,children:(0,Z.jsxs)(
-"button",{type:"button",className:"sortable",onClick:()=>h("weekly_hours"),title:"Nach Wochenstunden sortieren (nur Anzeige)",children:["Vertrag",v("weekly_hours")]})}),(0,Z.jsx)($e.Th,{w:80,ta:"right",
-children:(0,Z.jsxs)("button",{type:"button",className:"sortable",onClick:()=>h("daily_hours"),title:"Wertigkeit eines Urlaubstags: so viele Stunden werden pro Urlaubs-/Krank-Tag gutgeschrieben. Klick \
-sortiert (nur Anzeige)",children:["Std/Tag",v("daily_hours")]})}),(0,Z.jsx)($e.Th,{w:96,ta:"right",children:(0,Z.jsxs)("button",{type:"button",className:"sortable",onClick:()=>h("working_days_per_week"),
-title:"Nach Tagen/Woche sortieren (nur Anzeige)",children:["Tage/Woche",v("working_days_per_week")]})}),(0,Z.jsx)($e.Th,{w:112,ta:"right",children:(0,Z.jsxs)("button",{type:"button",className:"sortabl\
+n",ok:"Aktivieren"})&&He(O.id,{status:"aktiv"})},Qe=O=>{let me=fO(O),Ce=me.some(ct=>ct.stufe==="rot")?"rot":me.some(ct=>ct.stufe==="gelb")?"gelb":me.length?"hinweis":null;return{h:me,worst:Ce}};return(0,q.jsxs)(
+"div",{className:"emp-page tbl-page",children:[(0,q.jsxs)("header",{className:"emp-head emp-head-row",children:[(0,q.jsxs)("div",{children:[(0,q.jsx)("h1",{children:"Mitarbeiter"}),(0,q.jsxs)("span",{
+className:"emp-sub",children:[r.length," Personen \xB7 Stammdaten und Abwesenheiten"]})]}),(0,q.jsx)(Pr,{leftSection:(0,q.jsx)(Dc,{size:16}),onClick:Pt,children:"Mitarbeiter:in anlegen"})]}),(0,q.jsx)(
+ko,{withBorder:!0,radius:"md",className:"emp-card tbl-card",mt:"md",children:(0,q.jsx)($e.ScrollContainer,{minWidth:900,children:(0,q.jsxs)($e,{highlightOnHover:!0,verticalSpacing:"xs",horizontalSpacing:"\
+sm",fz:"sm",stickyHeader:!0,layout:"fixed",className:"m-table emp-mtable",children:[(0,q.jsx)($e.Thead,{children:(0,q.jsxs)($e.Tr,{children:[(0,q.jsx)($e.Th,{w:64,children:(0,q.jsx)("button",{type:"bu\
+tton",className:"sortable",title:c?"Sortierung aus (zur\xFCck zur gespeicherten Reihenfolge)":"gespeicherte Reihenfolge",onClick:()=>f(null),children:c?(0,q.jsx)($_,{size:14}):"#"})}),(0,q.jsx)($e.Th,
+{w:200,children:(0,q.jsxs)("button",{type:"button",className:"sortable",onClick:()=>h("name"),title:"Nach Name sortieren (nur Anzeige)",children:["Name",v("name")]})}),(0,q.jsx)($e.Th,{w:104,children:(0,q.jsxs)(
+"button",{type:"button",className:"sortable",onClick:()=>h("profession"),title:"Nach Berufsgruppe sortieren (nur Anzeige)",children:["Berufsgruppe",v("profession")]})}),(0,q.jsx)($e.Th,{w:130,children:(0,q.jsxs)(
+"button",{type:"button",className:"sortable",onClick:()=>h("weekly_hours"),title:"Nach Wochenstunden sortieren (nur Anzeige)",children:["Vertrag",v("weekly_hours")]})}),(0,q.jsx)($e.Th,{w:80,ta:"right",
+children:(0,q.jsxs)("button",{type:"button",className:"sortable",onClick:()=>h("daily_hours"),title:"Wertigkeit eines Urlaubstags: so viele Stunden werden pro Urlaubs-/Krank-Tag gutgeschrieben. Klick \
+sortiert (nur Anzeige)",children:["Std/Tag",v("daily_hours")]})}),(0,q.jsx)($e.Th,{w:96,ta:"right",children:(0,q.jsxs)("button",{type:"button",className:"sortable",onClick:()=>h("working_days_per_week"),
+title:"Nach Tagen/Woche sortieren (nur Anzeige)",children:["Tage/Woche",v("working_days_per_week")]})}),(0,q.jsx)($e.Th,{w:112,ta:"right",children:(0,q.jsxs)("button",{type:"button",className:"sortabl\
 e",onClick:()=>h("vacRest"),title:`Resturlaub / Anspruch ${s} inkl. \xDCbertrag ${s-1}, z\xE4hlt genommene und bereits geplante Urlaubstage des ganzen Jahres. Klick sortiert (nur Anzeige)`,children:["\
-Resturlaub ",s,v("vacRest")]})}),(0,Z.jsx)($e.Th,{children:"Heute"}),(0,Z.jsx)($e.Th,{w:40,ta:"center",title:"Stammdaten-Pr\xFCfung: rot = Wochenstunden, Std/Tag oder Tage/Woche fehlen, gelb = passen nic\
-ht zusammen",children:(0,Z.jsx)("span",{className:"sr-only",children:"Stammdaten"})}),(0,Z.jsx)($e.Th,{w:32})]})}),(0,Z.jsxs)($e.Tbody,{children:[c&&(0,Z.jsx)($e.Tr,{children:(0,Z.jsx)($e.Td,{colSpan:10,
+Resturlaub ",s,v("vacRest")]})}),(0,q.jsx)($e.Th,{children:"Heute"}),(0,q.jsx)($e.Th,{w:40,ta:"center",title:"Stammdaten-Pr\xFCfung: rot = Wochenstunden, Std/Tag oder Tage/Woche fehlen, gelb = passen nic\
+ht zusammen",children:(0,q.jsx)("span",{className:"sr-only",children:"Stammdaten"})}),(0,q.jsx)($e.Th,{w:32})]})}),(0,q.jsxs)($e.Tbody,{children:[c&&(0,q.jsx)($e.Tr,{children:(0,q.jsx)($e.Td,{colSpan:10,
 className:"special-hint",children:"Sortiert nach Spalte, nur f\xFCr die Anzeige. Die gespeicherte Reihenfolge (Ziehen) bleibt; zum Ziehen die Sortierung \xFCber das Symbol links oben ausschalten."})}),
 g.map(O=>{let me=r.indexOf(O),Ce=M[O.id]??[],ct=x===O.id,at=ke.filter(le=>le.employeeId===O.id).slice(-12).reverse(),Nt=il(O,Ct),Xt=Nt.weekly_hours!==null?`${Je(Nt.weekly_hours)}h/Wo.`:"",pr=Nt.contract_type?
-`${$p[Nt.contract_type]}${Xt?" \xB7 "+Xt:""}`:Xt||(Nt.index===0?O.contract_raw:"")||"\u2013";return(0,Z.jsxs)(Gr.Fragment,{children:[(0,Z.jsxs)($e.Tr,{className:`m-row-click emp-row2 ${We===me?"draggi\
+`${$p[Nt.contract_type]}${Xt?" \xB7 "+Xt:""}`:Xt||(Nt.index===0?O.contract_raw:"")||"\u2013";return(0,q.jsxs)(Gr.Fragment,{children:[(0,q.jsxs)($e.Tr,{className:`m-row-click emp-row2 ${We===me?"draggi\
 ng":""} ${Qt===me&&We!==null&&r[We].profession===O.profession?"drop-target":""}`,draggable:!c,onDragStart:le=>{lt.current=me,mt(me),le.dataTransfer.effectAllowed="move"},onDragOver:le=>{le.preventDefault(),
-eo(me)},onDragLeave:()=>eo(le=>le===me?null:le),onDrop:le=>{le.preventDefault(),Yr(me)},onDragEnd:()=>{lt.current=null,mt(null),eo(null)},onClick:()=>b(ct?null:O.id),"aria-expanded":ct,children:[(0,Z.jsxs)(
-$e.Td,{className:"emp-nr",children:[me+1,(0,Z.jsxs)("span",{className:"emp-move",onClick:le=>le.stopPropagation(),children:[(0,Z.jsx)("button",{className:"move-btn",disabled:me===0||r[me-1].profession!==
-O.profession,onClick:()=>Fe(me,-1),title:"In der Reihenfolge nach oben (Planer-Spalten)",children:(0,Z.jsx)(j_,{size:12})}),(0,Z.jsx)("button",{className:"move-btn",disabled:me===r.length-1||r[me+1].profession!==
-O.profession,onClick:()=>Fe(me,1),title:"In der Reihenfolge nach unten",children:(0,Z.jsx)(Wl,{size:12})})]})]}),(0,Z.jsx)($e.Td,{children:(0,Z.jsxs)("span",{className:"emp-name",children:[(0,Z.jsxs)(
-"span",{className:"emp-name-text",children:[(0,Z.jsx)("i",{className:`prof-dot p-${O.profession}`,"aria-hidden":"true"}),O.name]}),O.status!=="aktiv"&&(0,Z.jsx)("span",{className:"abs-chip s-x",style:{
-marginLeft:6},children:O.status}),O.home_branch&&(0,Z.jsx)("span",{className:`nd-badge nd-${O.home_branch.toLowerCase()}`,style:{marginLeft:6},children:O.home_branch}),O.exit_date&&(0,Z.jsxs)("span",{
-className:"abs-chip s-k",style:{marginLeft:6},children:["bis ",ii(O.exit_date)]})]})}),(0,Z.jsx)($e.Td,{children:Iz[O.profession]}),(0,Z.jsx)($e.Td,{children:pr}),(0,Z.jsx)($e.Td,{ta:"right",className:"\
-num",title:"Wertigkeit eines Urlaubstags: so viele Stunden werden pro Urlaubs-/Krank-Tag gutgeschrieben",children:Nt.daily_hours!==null?`${Je(Nt.daily_hours)} h`:""}),(0,Z.jsx)($e.Td,{ta:"right",className:"\
-num",children:Nt.working_days_per_week!=null?Je(Nt.working_days_per_week):""}),(0,Z.jsx)($e.Td,{ta:"right",className:"num",children:(()=>{let le=l[O.id];return!le||!le.entitlement?(0,Z.jsx)("span",{title:"\
-Kein Anspruch hinterlegt (Stammdaten, Vertrag)",children:"\u2013"}):(0,Z.jsxs)("span",{className:le.rest<0?"neg":"",title:`${Je(le.rest)} von ${Je(le.entitlement)} Tagen (Anspruch ${s} inkl. \xDCbertrag)\
-, genommene und geplante Tage abgezogen`,children:[Je(le.rest)," Tg."]})})()}),(0,Z.jsx)($e.Td,{className:"abs-cell",children:(()=>{let le=Cr(),Dt=Ce.find(_r=>_r.from<=le&&le<=_r.to),It=Ce.find(_r=>_r.
-from>le);return Dt?(0,Z.jsxs)("span",{className:`abs-chip ${(nr[Dt.type]??nr.sonstiges).cls}`,children:[(nr[Dt.type]??nr.sonstiges).label," bis ",ii(Dt.to)]}):(0,Z.jsx)("span",{className:"abs-ok",title:It?
-`Heute im Dienst \xB7 n\xE4chste Abwesenheit: ${(nr[It.type]??nr.sonstiges).label} ab ${ii(It.from)}`:"Heute keine Abwesenheit eingetragen",children:"im Dienst"})})()}),(0,Z.jsx)($e.Td,{className:"chk",
-children:(Qe(O).worst==="rot"||Qe(O).worst==="gelb")&&(0,Z.jsx)("span",{className:`stamm-flag ${Qe(O).worst}`,title:`${Qe(O).worst==="rot"?"Stammdaten fehlen":"Stammdaten pr\xFCfen"}: ${Qe(O).h.filter(
-le=>le.stufe!=="hinweis").map(le=>le.text).join(" ")}`,"aria-label":Qe(O).worst==="rot"?"Stammdaten fehlen":"Stammdaten pr\xFCfen",children:(0,Z.jsx)(Vf,{size:16})})}),(0,Z.jsx)($e.Td,{className:"chev",
-children:ct?(0,Z.jsx)(Wl,{size:14,color:"var(--text-2)"}):(0,Z.jsx)(Ec,{size:14,color:"var(--text-2)"})})]}),ct&&(0,Z.jsx)($e.Tr,{className:"m-detail-tr emp-detail-tr",children:(0,Z.jsx)($e.Td,{colSpan:10,
-p:0,children:(0,Z.jsxs)("div",{className:"emp-detail",children:[(()=>{let le=l[O.id];return le?(0,Z.jsxs)("div",{className:"special-hint emp-vac-line",title:"Gleiche Rechnung wie Team \u2192 Urlaub (Leitun\
+eo(me)},onDragLeave:()=>eo(le=>le===me?null:le),onDrop:le=>{le.preventDefault(),Yr(me)},onDragEnd:()=>{lt.current=null,mt(null),eo(null)},onClick:()=>b(ct?null:O.id),"aria-expanded":ct,children:[(0,q.jsxs)(
+$e.Td,{className:"emp-nr",children:[me+1,(0,q.jsxs)("span",{className:"emp-move",onClick:le=>le.stopPropagation(),children:[(0,q.jsx)("button",{className:"move-btn",disabled:me===0||r[me-1].profession!==
+O.profession,onClick:()=>Fe(me,-1),title:"In der Reihenfolge nach oben (Planer-Spalten)",children:(0,q.jsx)(j_,{size:12})}),(0,q.jsx)("button",{className:"move-btn",disabled:me===r.length-1||r[me+1].profession!==
+O.profession,onClick:()=>Fe(me,1),title:"In der Reihenfolge nach unten",children:(0,q.jsx)(Wl,{size:12})})]})]}),(0,q.jsx)($e.Td,{children:(0,q.jsxs)("span",{className:"emp-name",children:[(0,q.jsxs)(
+"span",{className:"emp-name-text",children:[(0,q.jsx)("i",{className:`prof-dot p-${O.profession}`,"aria-hidden":"true"}),O.name]}),O.status!=="aktiv"&&(0,q.jsx)("span",{className:"abs-chip s-x",style:{
+marginLeft:6},children:O.status}),O.home_branch&&(0,q.jsx)("span",{className:`nd-badge nd-${O.home_branch.toLowerCase()}`,style:{marginLeft:6},children:O.home_branch}),O.exit_date&&(0,q.jsxs)("span",{
+className:"abs-chip s-k",style:{marginLeft:6},children:["bis ",ii(O.exit_date)]})]})}),(0,q.jsx)($e.Td,{children:Iz[O.profession]}),(0,q.jsx)($e.Td,{children:pr}),(0,q.jsx)($e.Td,{ta:"right",className:"\
+num",title:"Wertigkeit eines Urlaubstags: so viele Stunden werden pro Urlaubs-/Krank-Tag gutgeschrieben",children:Nt.daily_hours!==null?`${Je(Nt.daily_hours)} h`:""}),(0,q.jsx)($e.Td,{ta:"right",className:"\
+num",children:Nt.working_days_per_week!=null?Je(Nt.working_days_per_week):""}),(0,q.jsx)($e.Td,{ta:"right",className:"num",children:(()=>{let le=l[O.id];return!le||!le.entitlement?(0,q.jsx)("span",{title:"\
+Kein Anspruch hinterlegt (Stammdaten, Vertrag)",children:"\u2013"}):(0,q.jsxs)("span",{className:le.rest<0?"neg":"",title:`${Je(le.rest)} von ${Je(le.entitlement)} Tagen (Anspruch ${s} inkl. \xDCbertrag)\
+, genommene und geplante Tage abgezogen`,children:[Je(le.rest)," Tg."]})})()}),(0,q.jsx)($e.Td,{className:"abs-cell",children:(()=>{let le=Cr(),Dt=Ce.find(_r=>_r.from<=le&&le<=_r.to),It=Ce.find(_r=>_r.
+from>le);return Dt?(0,q.jsxs)("span",{className:`abs-chip ${(nr[Dt.type]??nr.sonstiges).cls}`,children:[(nr[Dt.type]??nr.sonstiges).label," bis ",ii(Dt.to)]}):(0,q.jsx)("span",{className:"abs-ok",title:It?
+`Heute im Dienst \xB7 n\xE4chste Abwesenheit: ${(nr[It.type]??nr.sonstiges).label} ab ${ii(It.from)}`:"Heute keine Abwesenheit eingetragen",children:"im Dienst"})})()}),(0,q.jsx)($e.Td,{className:"chk",
+children:(Qe(O).worst==="rot"||Qe(O).worst==="gelb")&&(0,q.jsx)("span",{className:`stamm-flag ${Qe(O).worst}`,title:`${Qe(O).worst==="rot"?"Stammdaten fehlen":"Stammdaten pr\xFCfen"}: ${Qe(O).h.filter(
+le=>le.stufe!=="hinweis").map(le=>le.text).join(" ")}`,"aria-label":Qe(O).worst==="rot"?"Stammdaten fehlen":"Stammdaten pr\xFCfen",children:(0,q.jsx)(Vf,{size:16})})}),(0,q.jsx)($e.Td,{className:"chev",
+children:ct?(0,q.jsx)(Wl,{size:14,color:"var(--text-2)"}):(0,q.jsx)(Ec,{size:14,color:"var(--text-2)"})})]}),ct&&(0,q.jsx)($e.Tr,{className:"m-detail-tr emp-detail-tr",children:(0,q.jsx)($e.Td,{colSpan:10,
+p:0,children:(0,q.jsxs)("div",{className:"emp-detail",children:[(()=>{let le=l[O.id];return le?(0,q.jsxs)("div",{className:"special-hint emp-vac-line",title:"Gleiche Rechnung wie Team \u2192 Urlaub (Leitun\
 g). Ganze Wochen z\xE4hlen Tage/Woche minus Feiertage, Einzeltage nur an Arbeitstagen.",children:["Urlaub ",s,": ",Je(le.base)," Anspruch + ",Je(le.carryover)," \xDCbertrag ",s-1,le.corrections?` ${le.
-corrections>0?"+":"\u2212"} ${Je(Math.abs(le.corrections))} Korrekturen`:""," = ",Je(le.entitlement)," \xB7 ",Je(le.taken)," genommen/geplant \xB7"," ",(0,Z.jsxs)("strong",{className:le.rest<0?"neg":"",
-children:[Je(le.rest)," Rest"]})," (= \xDCbertrag ",s+1,")",le.special?` \xB7 Sonderurlaub ${Je(le.special)} (z\xE4hlt nicht ab)`:""]}):null})(),(0,Z.jsxs)("div",{className:"emp-tabs",children:[(0,Z.jsx)(
-"button",{className:`btn small ${y==="stamm"?"primary":""}`,onClick:()=>w("stamm"),children:"Stammdaten"}),(0,Z.jsxs)("button",{className:`btn small ${y==="abwesenheit"?"primary":""}`,onClick:()=>w("a\
-bwesenheit"),children:["Abwesenheiten (",Ce.length,")"]}),(0,Z.jsxs)("button",{className:`btn small ${y==="schichten"?"primary":""}`,onClick:()=>w("schichten"),title:"Wiederkehrende Wochen-Schichten (\
-Profil): anlegen, aus KWs ziehen, Rhythmus festlegen",children:["Schichten",Ie[O.id]?.length?Ie[O.id].length>1?` (${Ie[O.id].length} Versionen)`:` (${Ie[O.id][0].rhythm} Wo.)`:""]}),(0,Z.jsxs)("button",
+corrections>0?"+":"\u2212"} ${Je(Math.abs(le.corrections))} Korrekturen`:""," = ",Je(le.entitlement)," \xB7 ",Je(le.taken)," genommen/geplant \xB7"," ",(0,q.jsxs)("strong",{className:le.rest<0?"neg":"",
+children:[Je(le.rest)," Rest"]})," (= \xDCbertrag ",s+1,")",le.special?` \xB7 Sonderurlaub ${Je(le.special)} (z\xE4hlt nicht ab)`:""]}):null})(),(0,q.jsxs)("div",{className:"emp-tabs",children:[(0,q.jsx)(
+"button",{className:`btn small ${y==="stamm"?"primary":""}`,onClick:()=>w("stamm"),children:"Stammdaten"}),(0,q.jsxs)("button",{className:`btn small ${y==="abwesenheit"?"primary":""}`,onClick:()=>w("a\
+bwesenheit"),children:["Abwesenheiten (",Ce.length,")"]}),(0,q.jsxs)("button",{className:`btn small ${y==="schichten"?"primary":""}`,onClick:()=>w("schichten"),title:"Wiederkehrende Wochen-Schichten (\
+Profil): anlegen, aus KWs ziehen, Rhythmus festlegen",children:["Schichten",Ie[O.id]?.length?Ie[O.id].length>1?` (${Ie[O.id].length} Versionen)`:` (${Ie[O.id][0].rhythm} Wo.)`:""]}),(0,q.jsxs)("button",
 {className:`btn small ${y==="stunden"?"primary":""}`,onClick:()=>w("stunden"),title:"Manuelle +/- Stunden (\xDCberstunde, fr\xFCher gegangen, Homeoffice), flie\xDFen ins Ist",children:["Stunden \xB1 (",
-(Ne[O.id]??[]).length,")"]})]}),y==="stamm"&&(0,Z.jsxs)("div",{className:`stamm-form ${Ze(O)?"stamm-dirty":""}`,children:[Qe(O).h.length>0&&(0,Z.jsxs)("div",{className:`stamm-check-box ${Qe(O).worst}`,
-children:[(0,Z.jsx)("strong",{children:"Pr\xFCfliste:"})," ",Qe(O).h.map(le=>le.text).join(" ")]}),(0,Z.jsxs)("label",{children:["Name",(0,Z.jsx)("input",{type:"text",defaultValue:O.name,onBlur:async le=>{
+(Ne[O.id]??[]).length,")"]})]}),y==="stamm"&&(0,q.jsxs)("div",{className:`stamm-form ${Ze(O)?"stamm-dirty":""}`,children:[Qe(O).h.length>0&&(0,q.jsxs)("div",{className:`stamm-check-box ${Qe(O).worst}`,
+children:[(0,q.jsx)("strong",{children:"Pr\xFCfliste:"})," ",Qe(O).h.map(le=>le.text).join(" ")]}),(0,q.jsxs)("label",{children:["Name",(0,q.jsx)("input",{type:"text",defaultValue:O.name,onBlur:async le=>{
 let Dt=le.target.value.trim();if(!Dt||Dt===O.name)return;let It=SA(t,Dt);if(r.some(_r=>_r.id!==O.id&&_r.name===Dt)||It!==void 0&&It!==O.id){await Mo(`\u201E${Dt}\u201C existiert schon. Bitte eindeutig w\xE4hl\
 en.`),le.target.value=O.name;return}if(!await Ht(`\u201E${O.name}\u201C in \u201E${Dt}\u201C umbenennen? Gilt auf allen Ger\xE4ten, alte Wochen h\xE4ngen an der Kennung und bleiben.`,{title:"Umbenenne\
-n",ok:"Umbenennen"})){le.target.value=O.name;return}cB(t),He(O.id,{name:Dt})}})]}),(0,Z.jsxs)("label",{children:["Berufsgruppe",(0,Z.jsxs)(Ir,{value:ge(O,"profession"),onChange:le=>je(O.id,"profession",
-le.target.value),children:[(0,Z.jsx)("option",{value:"apotheker",children:"Apotheker:in"}),(0,Z.jsx)("option",{value:"pta",children:"PTA"}),(0,Z.jsx)("option",{value:"pka",children:"PKA"}),(0,Z.jsx)("\
-option",{value:"unbekannt",children:"unbekannt"})]})]}),(0,Z.jsxs)("label",{children:["Status",(0,Z.jsxs)(Ir,{value:O.status,onChange:async le=>{let Dt=le.target.value;Dt==="inaktiv"&&!await Ht(`${O.name}\
+n",ok:"Umbenennen"})){le.target.value=O.name;return}cB(t),He(O.id,{name:Dt})}})]}),(0,q.jsxs)("label",{children:["Berufsgruppe",(0,q.jsxs)(Ir,{value:ge(O,"profession"),onChange:le=>je(O.id,"profession",
+le.target.value),children:[(0,q.jsx)("option",{value:"apotheker",children:"Apotheker:in"}),(0,q.jsx)("option",{value:"pta",children:"PTA"}),(0,q.jsx)("option",{value:"pka",children:"PKA"}),(0,q.jsx)("\
+option",{value:"unbekannt",children:"unbekannt"})]})]}),(0,q.jsxs)("label",{children:["Status",(0,q.jsxs)(Ir,{value:O.status,onChange:async le=>{let Dt=le.target.value;Dt==="inaktiv"&&!await Ht(`${O.name}\
  auf \u201Einaktiv\u201C setzen?
 
 Die Person verschwindet dann aus Mitarbeiterliste, Planer (auch aus vergangenen Wochen) und Auswertung, auf allen Ger\xE4ten. Die Daten bleiben erhalten.
 
-Wenn jemand ausscheidet, reicht meist das Austrittsdatum: Dann bleibt die Vergangenheit sichtbar.`,{title:"Inaktiv setzen",ok:"Inaktiv setzen",danger:!0})||He(O.id,{status:Dt})},children:[(0,Z.jsx)("o\
-ption",{value:"aktiv",children:"aktiv"}),(0,Z.jsx)("option",{value:"elternzeit",children:"Elternzeit"}),(0,Z.jsx)("option",{value:"inaktiv",children:"inaktiv (ausgeschieden)"})]})]}),(0,Z.jsxs)("label",
-{children:["Hauptapotheke (Vertrag)",(0,Z.jsxs)(Ir,{value:ge(O,"home_branch"),onChange:le=>je(O.id,"home_branch",le.target.value),children:[(0,Z.jsx)("option",{value:"",children:"\u2013"}),(0,Z.jsx)("\
-option",{value:"AA",children:"Ahorn Apotheke"}),(0,Z.jsx)("option",{value:"MC",children:"MedCenter"})]})]}),(0,Z.jsxs)("label",{title:`Startsaldo aus der Zeit vor der App: Stunden-Saldo zum 31.12.${2025}\
-, wie er in der Excel 2.11 (Blatt Wochenstunden) stand. Gilt nur f\xFCr das erste Planjahr, danach rechnet die App den \xDCbertrag selbst. Minus = Minusstunden. Die Auswertung zeigt ihn f\xFCr ${2026}\
- als eigene Spalte und rechnet ihn nur mit dem Haken \u201E\xDCbertrag einrechnen\u201C in die Diff.`,children:["Startsaldo Stunden, Stand 31.12.",2025," (\xB1)",(0,Z.jsx)("input",{type:"text",value:ge(
-O,"carryover_hours"),placeholder:"z. B. 5 oder -12",onChange:le=>je(O.id,"carryover_hours",le.target.value)})]}),(0,Z.jsxs)("label",{title:`Resturlaub aus ${2025} in Tagen, wie er in der Excel 2.11 st\
-and. Geht in den Urlaubsanspruch ${2026} ein (Urlaubs\xFCbersicht: Anspruch + \xDCbertrag).`,children:["Startsaldo Urlaub in Tagen, Stand 31.12.",2025,(0,Z.jsx)("input",{type:"text",value:ge(O,"carryo\
-ver_vacation"),placeholder:"z. B. 3,5",onChange:le=>je(O.id,"carryover_vacation",le.target.value)})]}),(0,Z.jsxs)("label",{children:["Geburtstag",(0,Z.jsx)(In,{w:"100%",clearable:!0,"aria-label":"Gebu\
-rtstag",value:ge(O,"birth_date"),onChange:le=>je(O.id,"birth_date",le)})]}),(0,Z.jsxs)("label",{children:["Eintrittsdatum",(0,Z.jsx)(In,{w:"100%",clearable:!0,"aria-label":"Eintrittsdatum",value:ge(O,
-"entry_date"),onChange:le=>je(O.id,"entry_date",le)})]}),(0,Z.jsxs)("label",{children:["Austrittsdatum (letzter Arbeitstag)",(0,Z.jsx)(In,{w:"100%",clearable:!0,"aria-label":"Austrittsdatum",value:ge(
-O,"exit_date"),onChange:le=>je(O.id,"exit_date",le)})]}),(0,Z.jsxs)("label",{className:"stamm-notes",children:["Notizen",(0,Z.jsx)("input",{type:"text",value:ge(O,"notes"),onChange:le=>je(O.id,"notes",
-le.target.value)})]}),(Ze(O)||(_n[O.id]?.length??0)>0)&&(0,Z.jsxs)("div",{className:"stamm-actions",children:[(0,Z.jsx)("button",{className:"btn small primary",onClick:()=>yt(O),children:"Speichern"}),
-(0,Z.jsx)("button",{className:"btn small",onClick:()=>ae(O.id),title:"\xC4nderungen verwerfen, die gespeicherten Stammdaten bleiben",children:"Abbrechen"}),_n[O.id]?.length?(0,Z.jsx)("span",{className:"\
-login-msg",role:"alert",children:_n[O.id].join(" ")}):(0,Z.jsx)("span",{className:"special-hint",children:"Ge\xE4ndert, noch nicht gespeichert. Erst \u201ESpeichern\u201C pr\xFCft und schreibt auf alle Ger\xE4te."})]}),
-(0,Z.jsxs)("div",{className:"contracts-block",children:[(0,Z.jsxs)("div",{className:"contracts-head",children:[(0,Z.jsx)("strong",{children:"Vertr\xE4ge"}),(0,Z.jsx)(fr,{title:"Wie gelten Vertr\xE4ge?",
-children:(0,Z.jsx)("p",{className:"settings-text",children:"Der oberste Vertrag ist der aktuelle. Ein neuer Vertrag gilt ab seinem Datum, der vorige endet am Tag davor. Soll, Gutschriften und Urlaubst\
-age rechnen mit dem Vertrag des Tages; in einer Wechselwoche ist das Soll anteilig nach Arbeitstagen (R8a). Die Auswertung zeigt je Vertrag eine Zwischensumme."})})]}),(0,Z.jsxs)("table",{className:"c\
-ontracts-table",children:[(0,Z.jsx)("thead",{children:(0,Z.jsxs)("tr",{children:[(0,Z.jsx)("th",{children:"gilt von"}),(0,Z.jsx)("th",{children:"bis"}),(0,Z.jsx)("th",{className:"num",children:"Wochen\
-std."}),(0,Z.jsx)("th",{className:"num",children:"Std/Tag"}),(0,Z.jsx)("th",{className:"num",children:"Tage/Wo."}),(0,Z.jsx)("th",{className:"num",children:"Anspruch"}),(0,Z.jsx)("th",{children:"Vertr\
-agsart"}),(0,Z.jsx)("th",{children:"Notiz"}),(0,Z.jsx)("th",{})]})}),(0,Z.jsx)("tbody",{children:iO(O,Ct).map(le=>(0,Z.jsxs)("tr",{className:le.current?"contract-current":void 0,children:[(0,Z.jsxs)("\
-td",{children:[le.from?id(le.from):"seit Beginn",le.current&&(0,Z.jsx)("span",{className:"contract-badge",children:"aktuell"})]}),(0,Z.jsx)("td",{children:le.to?id(le.to):"unbefristet"}),(0,Z.jsx)("td",
-{className:"num",children:Ye(le.weekly_hours)}),(0,Z.jsx)("td",{className:"num",children:Ye(le.daily_hours)}),(0,Z.jsx)("td",{className:"num",children:Ye(le.working_days_per_week)}),(0,Z.jsx)("td",{className:"\
-num",children:Ye(le.vacation_days)}),(0,Z.jsx)("td",{children:le.contract_type?$p[le.contract_type]??le.contract_type:"\u2013"}),(0,Z.jsx)("td",{children:le.note??""}),(0,Z.jsxs)("td",{className:"cont\
-racts-row-actions",children:[(0,Z.jsx)("button",{className:"btn small",onClick:()=>Q(O,le.index),children:"bearbeiten"}),le.index>0&&(0,Z.jsx)("button",{className:"btn small danger",onClick:()=>void Le(
-O,le.index),title:"Vertrag entfernen (mit R\xFCckfrage)",children:"entfernen"})]})]},le.index))})]}),!At[O.id]&&dO(O).map(le=>(0,Z.jsxs)("div",{className:"contracts-proposal",children:["Vorbelegung au\
-s der Excel: das Soll wechselt ab ",Ar(le.validFromKw)," von ",Ye(le.vorher)," auf ",Ye(le.weekly_hours)," h."," ",(0,Z.jsx)("button",{className:"btn small",onClick:()=>q(O,{from:Uo(le.validFromKw),weekly:String(
+Wenn jemand ausscheidet, reicht meist das Austrittsdatum: Dann bleibt die Vergangenheit sichtbar.`,{title:"Inaktiv setzen",ok:"Inaktiv setzen",danger:!0})||He(O.id,{status:Dt})},children:[(0,q.jsx)("o\
+ption",{value:"aktiv",children:"aktiv"}),(0,q.jsx)("option",{value:"elternzeit",children:"Elternzeit"}),(0,q.jsx)("option",{value:"inaktiv",children:"inaktiv (ausgeschieden)"})]})]}),(0,q.jsxs)("label",
+{children:["Hauptapotheke (Vertrag)",(0,q.jsxs)(Ir,{value:ge(O,"home_branch"),onChange:le=>je(O.id,"home_branch",le.target.value),children:[(0,q.jsx)("option",{value:"",children:"\u2013"}),(0,q.jsx)("\
+option",{value:"AA",children:"Ahorn Apotheke"}),(0,q.jsx)("option",{value:"MC",children:"MedCenter"})]})]}),(0,q.jsxs)("label",{children:["Geburtstag",(0,q.jsx)(In,{w:"100%",clearable:!0,"aria-label":"\
+Geburtstag",value:ge(O,"birth_date"),onChange:le=>je(O.id,"birth_date",le)})]}),(0,q.jsxs)("label",{children:["Eintrittsdatum",(0,q.jsx)(In,{w:"100%",clearable:!0,"aria-label":"Eintrittsdatum",value:ge(
+O,"entry_date"),onChange:le=>je(O.id,"entry_date",le)})]}),(0,q.jsxs)("label",{children:["Austrittsdatum (letzter Arbeitstag)",(0,q.jsx)(In,{w:"100%",clearable:!0,"aria-label":"Austrittsdatum",value:ge(
+O,"exit_date"),onChange:le=>je(O.id,"exit_date",le)})]}),(0,q.jsxs)("label",{className:"stamm-notes",children:["Notizen",(0,q.jsx)("input",{type:"text",value:ge(O,"notes"),onChange:le=>je(O.id,"notes",
+le.target.value)})]}),(0,q.jsxs)("details",{className:"stamm-start",children:[(0,q.jsxs)("summary",{children:["Startwerte 31.12.",2025," (nur f\xFCr ",2026,"): ",Ye(O.carryover_hours)," h \xB7 ",Ye(O.
+carryover_vacation)," Tage Urlaub"]}),(0,q.jsxs)("div",{className:"stamm-start-felder",children:[(0,q.jsxs)("label",{title:`Startsaldo aus der Zeit vor der App: Stunden-Saldo zum 31.12.${2025}, wie er\
+ in der Excel 2.11 (Blatt Wochenstunden) stand. Gilt nur f\xFCr das erste Planjahr, danach rechnet die App den \xDCbertrag selbst. Minus = Minusstunden. Die Auswertung zeigt ihn f\xFCr ${2026} als eig\
+ene Spalte und rechnet ihn nur mit dem Haken \u201E\xDCbertrag einrechnen\u201C in die Diff.`,children:["Startsaldo Stunden (\xB1)",(0,q.jsx)("input",{type:"text",value:ge(O,"carryover_hours"),placeholder:"\
+z. B. 5 oder -12",onChange:le=>je(O.id,"carryover_hours",le.target.value)})]}),(0,q.jsxs)("label",{title:`Resturlaub aus ${2025} in Tagen, wie er in der Excel 2.11 stand. Geht in den Urlaubsanspruch ${2026}\
+ ein (Urlaubs\xFCbersicht: Anspruch + \xDCbertrag).`,children:["Startsaldo Urlaub in Tagen",(0,q.jsx)("input",{type:"text",value:ge(O,"carryover_vacation"),placeholder:"z. B. 3,5",onChange:le=>je(O.id,
+"carryover_vacation",le.target.value)})]})]})]}),(Ze(O)||(_n[O.id]?.length??0)>0)&&(0,q.jsxs)("div",{className:"stamm-actions",children:[(0,q.jsx)("button",{className:"btn small primary",onClick:()=>yt(
+O),children:"Speichern"}),(0,q.jsx)("button",{className:"btn small",onClick:()=>ae(O.id),title:"\xC4nderungen verwerfen, die gespeicherten Stammdaten bleiben",children:"Abbrechen"}),_n[O.id]?.length?(0,q.jsx)(
+"span",{className:"login-msg",role:"alert",children:_n[O.id].join(" ")}):(0,q.jsx)("span",{className:"special-hint",children:"Ge\xE4ndert, noch nicht gespeichert. Erst \u201ESpeichern\u201C pr\xFCft und schreibt auf \
+alle Ger\xE4te."})]}),(0,q.jsxs)("div",{className:"contracts-block",children:[(0,q.jsxs)("div",{className:"contracts-head",children:[(0,q.jsx)("strong",{children:"Vertr\xE4ge"}),(0,q.jsx)(fr,{title:"W\
+ie gelten Vertr\xE4ge?",children:(0,q.jsx)("p",{className:"settings-text",children:"Der oberste Vertrag ist der aktuelle. Ein neuer Vertrag gilt ab seinem Datum, der vorige endet am Tag davor. Soll, G\
+utschriften und Urlaubstage rechnen mit dem Vertrag des Tages; in einer Wechselwoche ist das Soll anteilig nach Arbeitstagen (R8a). Die Auswertung zeigt je Vertrag eine Zwischensumme."})})]}),(0,q.jsxs)(
+"table",{className:"contracts-table",children:[(0,q.jsx)("thead",{children:(0,q.jsxs)("tr",{children:[(0,q.jsx)("th",{children:"gilt von"}),(0,q.jsx)("th",{children:"bis"}),(0,q.jsx)("th",{className:"\
+num",children:"Wochenstd."}),(0,q.jsx)("th",{className:"num",children:"Std/Tag"}),(0,q.jsx)("th",{className:"num",children:"Tage/Wo."}),(0,q.jsx)("th",{className:"num",children:"Anspruch"}),(0,q.jsx)(
+"th",{children:"Vertragsart"}),(0,q.jsx)("th",{children:"Notiz"}),(0,q.jsx)("th",{})]})}),(0,q.jsx)("tbody",{children:iO(O,Ct).map(le=>(0,q.jsxs)("tr",{className:le.current?"contract-current":void 0,children:[
+(0,q.jsxs)("td",{children:[le.from?id(le.from):"seit Beginn",le.current&&(0,q.jsx)("span",{className:"contract-badge",children:"aktuell"})]}),(0,q.jsx)("td",{children:le.to?id(le.to):"unbefristet"}),(0,q.jsx)(
+"td",{className:"num",children:Ye(le.weekly_hours)}),(0,q.jsx)("td",{className:"num",children:Ye(le.daily_hours)}),(0,q.jsx)("td",{className:"num",children:Ye(le.working_days_per_week)}),(0,q.jsx)("td",
+{className:"num",children:Ye(le.vacation_days)}),(0,q.jsx)("td",{children:le.contract_type?$p[le.contract_type]??le.contract_type:"\u2013"}),(0,q.jsx)("td",{children:le.note??""}),(0,q.jsxs)("td",{className:"\
+contracts-row-actions",children:[(0,q.jsx)("button",{className:"btn small",onClick:()=>Q(O,le.index),children:"bearbeiten"}),le.index>0&&(0,q.jsx)("button",{className:"btn small danger",onClick:()=>void Le(
+O,le.index),title:"Vertrag entfernen (mit R\xFCckfrage)",children:"entfernen"})]})]},le.index))})]}),!At[O.id]&&dO(O).map(le=>(0,q.jsxs)("div",{className:"contracts-proposal",children:["Vorbelegung au\
+s der Excel: das Soll wechselt ab ",Ar(le.validFromKw)," von ",Ye(le.vorher)," auf ",Ye(le.weekly_hours)," h."," ",(0,q.jsx)("button",{className:"btn small",onClick:()=>Z(O,{from:Uo(le.validFromKw),weekly:String(
 le.weekly_hours).replace(".",",")}),title:"\xD6ffnet einen Vertrags-Entwurf ab dem Montag dieser KW mit den Wochenstunden; Std/Tag, Tage/Woche und Anspruch erg\xE4nzt die Leitung",children:"Als Vertra\
 g \xFCbernehmen \u2026"})]},le.validFromKw)),At[O.id]?(()=>{let le=At[O.id],Dt=Re(O,le),It=le.editIndex===0,_r=Fr(le.days),en=It&&_r&&_r>0?_I(O,n,s):null,Hr=en&&_r?Math.round(35/6*_r*100)/100:null,Nn=en&&
-Hr!==null?Math.round(Hr*en.counted/12*100)/100:null;return(0,Z.jsxs)("div",{className:"contracts-draft",children:[(0,Z.jsx)("div",{className:"contracts-draft-title",children:le.editIndex===null?"Neuer\
- Vertrag":It?"Erster Vertrag bearbeiten":`Vertrag ab ${id(le.from)} bearbeiten`}),(0,Z.jsxs)("div",{className:"contracts-draft-grid",children:[(0,Z.jsxs)("label",{children:["Gilt ab",It?(0,Z.jsxs)("sp\
-an",{className:"special-hint",children:[O.entry_date?`Eintritt ${id(O.entry_date)}`:"seit Beginn"," (Datum oben bei Eintritt)"]}):(0,Z.jsx)(In,{w:"100%","aria-label":"Vertrag gilt ab",value:le.from,onChange:mo=>re(
-O.id,{from:mo})})]}),(0,Z.jsxs)("label",{children:["Wochenstunden",(0,Z.jsx)("input",{type:"text",value:le.weekly,placeholder:"z. B. 38,5",onChange:mo=>re(O.id,{weekly:mo.target.value})})]}),(0,Z.jsxs)(
-"label",{children:["Std/Tag",(0,Z.jsx)("input",{type:"text",value:le.daily,placeholder:"z. B. 8",onChange:mo=>re(O.id,{daily:mo.target.value})})]}),(0,Z.jsxs)("label",{children:["Tage/Woche",(0,Z.jsx)(
-"input",{type:"text",value:le.days,placeholder:"z. B. 5",onChange:mo=>re(O.id,{days:mo.target.value})})]}),(0,Z.jsxs)("label",{children:[It?"Anspruch (Tage/Jahr)":"Anspruch (Tage) f\xFCr diesen Vertrag",
-(0,Z.jsx)("input",{type:"text",value:le.vac,placeholder:It?"35/6 \xD7 Tage":"z. B. 3,4",onChange:mo=>re(O.id,{vac:mo.target.value})}),Dt&&(0,Z.jsxs)("span",{className:"vac-calc",children:["Vorschlag 3\
-5/6 \xD7 ",le.days," Tage \xD7 ",Dt.months,"/12 = ",(0,Z.jsx)("strong",{children:Ye(Dt.value)})," ",(0,Z.jsx)("button",{className:"btn small",onClick:mo=>{mo.preventDefault(),re(O.id,{vac:String(Dt.value).
-replace(".",",")})},children:"\xFCbernehmen"})]}),en&&Hr!==null&&Nn!==null&&(0,Z.jsxs)("span",{className:"vac-calc",children:["Vorschlag 35/6 \xD7 ",le.days," Tage = ",Ye(Hr),en.counted<12?` \xB7 Zw\xF6lfte\
-lung ${s}: ${en.counted}/12 = `:" = ",(0,Z.jsx)("strong",{children:Ye(Nn)})," ",(0,Z.jsx)("button",{className:"btn small",onClick:mo=>{mo.preventDefault(),re(O.id,{vac:String(Nn).replace(".",",")})},children:"\
-\xFCbernehmen"}),O.status==="elternzeit"&&en.elternzeit===0&&(0,Z.jsx)("em",{className:"vac-warn",children:"Status Elternzeit, aber kein Elternzeit-Zeitraum unter Abwesenheiten erfasst."})]})]}),(0,Z.jsxs)(
-"label",{children:["Vertragsart",(0,Z.jsxs)(Ir,{value:le.type,onChange:mo=>re(O.id,{type:mo.target.value}),children:[(0,Z.jsx)("option",{value:"",children:"\u2013"}),(0,Z.jsx)("option",{value:"vollzei\
-t",children:"Vollzeit"}),(0,Z.jsx)("option",{value:"teilzeit",children:"Teilzeit"}),(0,Z.jsx)("option",{value:"minijob",children:"Minijob"}),(0,Z.jsx)("option",{value:"aktivrente",children:"Aktivrente"})]})]}),
-!It&&(0,Z.jsxs)("label",{className:"stamm-notes",children:["Notiz",(0,Z.jsx)("input",{type:"text",value:le.note,placeholder:"z. B. Aktivrente ab Juni",onChange:mo=>re(O.id,{note:mo.target.value})})]})]}),
-(0,Z.jsxs)("div",{className:"stamm-actions",children:[(0,Z.jsx)("button",{className:"btn small primary",onClick:()=>Me(O),children:"Vertrag speichern"}),(0,Z.jsx)("button",{className:"btn small",onClick:()=>_e(
-O.id),title:"Entwurf verwerfen, es wurde nichts gespeichert",children:"Abbrechen"}),ar[O.id]?.length?(0,Z.jsx)("span",{className:"login-msg",role:"alert",children:ar[O.id].join(" ")}):(0,Z.jsx)("span",
-{className:"special-hint",children:"Noch nicht gespeichert. Erst \u201EVertrag speichern\u201C pr\xFCft und schreibt auf alle Ger\xE4te."})]})]})})():(0,Z.jsx)("button",{className:"btn small",onClick:()=>q(
-O),children:"+ Neuer Vertrag ab \u2026"})]}),at.length>0&&(0,Z.jsxs)("div",{className:"stamm-log",children:[(0,Z.jsx)("div",{className:"stamm-log-head",children:"\xC4nderungslog"}),at.map(le=>(0,Z.jsxs)(
-"div",{className:"stamm-log-row",children:[(0,Z.jsxs)("span",{className:"stamm-log-when",children:[new Date(le.at).toLocaleDateString("de-DE")," ",new Date(le.at).toLocaleTimeString("de-DE",{hour:"2-d\
-igit",minute:"2-digit"})]}),(0,Z.jsx)("span",{className:"stamm-log-who",title:le.by,children:Mu(le.by,r,nt)}),(0,Z.jsxs)("span",{children:[le.field,": ",(0,Z.jsx)("s",{children:le.old})," \u2192 ",(0,Z.jsx)(
-"strong",{children:le.neu})]})]},le.id))]})]}),y==="abwesenheit"&&(0,Z.jsxs)(Z.Fragment,{children:[!lB(t,O)&&(0,Z.jsxs)("div",{className:"abs-empty",style:{color:"#b45309"},children:["Kein Schichtmust\
+Hr!==null?Math.round(Hr*en.counted/12*100)/100:null;return(0,q.jsxs)("div",{className:"contracts-draft",children:[(0,q.jsx)("div",{className:"contracts-draft-title",children:le.editIndex===null?"Neuer\
+ Vertrag":It?"Erster Vertrag bearbeiten":`Vertrag ab ${id(le.from)} bearbeiten`}),(0,q.jsxs)("div",{className:"contracts-draft-grid",children:[(0,q.jsxs)("label",{children:["Gilt ab",It?(0,q.jsxs)("sp\
+an",{className:"special-hint",children:[O.entry_date?`Eintritt ${id(O.entry_date)}`:"seit Beginn"," (Datum oben bei Eintritt)"]}):(0,q.jsx)(In,{w:"100%","aria-label":"Vertrag gilt ab",value:le.from,onChange:mo=>re(
+O.id,{from:mo})})]}),(0,q.jsxs)("label",{children:["Wochenstunden",(0,q.jsx)("input",{type:"text",value:le.weekly,placeholder:"z. B. 38,5",onChange:mo=>re(O.id,{weekly:mo.target.value})})]}),(0,q.jsxs)(
+"label",{children:["Std/Tag",(0,q.jsx)("input",{type:"text",value:le.daily,placeholder:"z. B. 8",onChange:mo=>re(O.id,{daily:mo.target.value})})]}),(0,q.jsxs)("label",{children:["Tage/Woche",(0,q.jsx)(
+"input",{type:"text",value:le.days,placeholder:"z. B. 5",onChange:mo=>re(O.id,{days:mo.target.value})})]}),(0,q.jsxs)("label",{children:[It?"Anspruch (Tage/Jahr)":"Anspruch (Tage) f\xFCr diesen Vertrag",
+(0,q.jsx)("input",{type:"text",value:le.vac,placeholder:It?"35/6 \xD7 Tage":"z. B. 3,4",onChange:mo=>re(O.id,{vac:mo.target.value})}),Dt&&(0,q.jsxs)("span",{className:"vac-calc",children:["Vorschlag 3\
+5/6 \xD7 ",le.days," Tage \xD7 ",Dt.months,"/12 = ",(0,q.jsx)("strong",{children:Ye(Dt.value)})," ",(0,q.jsx)("button",{className:"btn small",onClick:mo=>{mo.preventDefault(),re(O.id,{vac:String(Dt.value).
+replace(".",",")})},children:"\xFCbernehmen"})]}),en&&Hr!==null&&Nn!==null&&(0,q.jsxs)("span",{className:"vac-calc",children:["Vorschlag 35/6 \xD7 ",le.days," Tage = ",Ye(Hr),en.counted<12?` \xB7 Zw\xF6lfte\
+lung ${s}: ${en.counted}/12 = `:" = ",(0,q.jsx)("strong",{children:Ye(Nn)})," ",(0,q.jsx)("button",{className:"btn small",onClick:mo=>{mo.preventDefault(),re(O.id,{vac:String(Nn).replace(".",",")})},children:"\
+\xFCbernehmen"}),O.status==="elternzeit"&&en.elternzeit===0&&(0,q.jsx)("em",{className:"vac-warn",children:"Status Elternzeit, aber kein Elternzeit-Zeitraum unter Abwesenheiten erfasst."})]})]}),(0,q.jsxs)(
+"label",{children:["Vertragsart",(0,q.jsxs)(Ir,{value:le.type,onChange:mo=>re(O.id,{type:mo.target.value}),children:[(0,q.jsx)("option",{value:"",children:"\u2013"}),(0,q.jsx)("option",{value:"vollzei\
+t",children:"Vollzeit"}),(0,q.jsx)("option",{value:"teilzeit",children:"Teilzeit"}),(0,q.jsx)("option",{value:"minijob",children:"Minijob"}),(0,q.jsx)("option",{value:"aktivrente",children:"Aktivrente"})]})]}),
+!It&&(0,q.jsxs)("label",{className:"stamm-notes",children:["Notiz",(0,q.jsx)("input",{type:"text",value:le.note,placeholder:"z. B. Aktivrente ab Juni",onChange:mo=>re(O.id,{note:mo.target.value})})]})]}),
+(0,q.jsxs)("div",{className:"stamm-actions",children:[(0,q.jsx)("button",{className:"btn small primary",onClick:()=>Me(O),children:"Vertrag speichern"}),(0,q.jsx)("button",{className:"btn small",onClick:()=>_e(
+O.id),title:"Entwurf verwerfen, es wurde nichts gespeichert",children:"Abbrechen"}),ar[O.id]?.length?(0,q.jsx)("span",{className:"login-msg",role:"alert",children:ar[O.id].join(" ")}):(0,q.jsx)("span",
+{className:"special-hint",children:"Noch nicht gespeichert. Erst \u201EVertrag speichern\u201C pr\xFCft und schreibt auf alle Ger\xE4te."})]})]})})():(0,q.jsx)("button",{className:"btn small",onClick:()=>Z(
+O),children:"+ Neuer Vertrag ab \u2026"})]}),at.length>0&&(0,q.jsxs)("div",{className:"stamm-log",children:[(0,q.jsx)("div",{className:"stamm-log-head",children:"\xC4nderungslog"}),at.map(le=>(0,q.jsxs)(
+"div",{className:"stamm-log-row",children:[(0,q.jsxs)("span",{className:"stamm-log-when",children:[new Date(le.at).toLocaleDateString("de-DE")," ",new Date(le.at).toLocaleTimeString("de-DE",{hour:"2-d\
+igit",minute:"2-digit"})]}),(0,q.jsx)("span",{className:"stamm-log-who",title:le.by,children:Mu(le.by,r,nt)}),(0,q.jsxs)("span",{children:[le.field,": ",(0,q.jsx)("s",{children:le.old})," \u2192 ",(0,q.jsx)(
+"strong",{children:le.neu})]})]},le.id))]})]}),y==="abwesenheit"&&(0,q.jsxs)(q.Fragment,{children:[!lB(t,O)&&(0,q.jsxs)("div",{className:"abs-empty",style:{color:"#b45309"},children:["Kein Schichtmust\
 er hinterlegt: Abwesenheitstage werden gesch\xE4tzt (Mo\u2013Sa, gedeckelt auf ",Je(Lw(O))," Tage/Woche aus den Stammdaten). F\xFCr die exakte Z\xE4hlung im Tab \u201ESchichten\u201C ein Profil anlegen."]}),
-(0,Z.jsxs)("div",{className:"abs-list",children:[Ce.length===0&&(0,Z.jsx)("div",{className:"abs-empty",children:"Keine Abwesenheiten erfasst."}),[...Ce].reverse().map(le=>(0,Z.jsxs)("div",{children:[(0,Z.jsxs)(
-"div",{className:`abs-item ${le.to<Cr()?"abs-past":""}`,children:[(0,Z.jsx)("span",{className:`abs-chip ${(nr[le.type]??nr.sonstiges).cls}`,children:(nr[le.type]??nr.sonstiges).label}),(0,Z.jsxs)("spa\
-n",{children:[ii(le.from)," \u2013 ",ii(le.to),(0,Z.jsxs)("span",{className:"abs-daycount",title:le.manualDays?.length?`Z\xE4hl-Tage manuell festgelegt: ${le.manualDays.map(ii).join(", ")}`:"Z\xE4hlbare \
+(0,q.jsxs)("div",{className:"abs-list",children:[Ce.length===0&&(0,q.jsx)("div",{className:"abs-empty",children:"Keine Abwesenheiten erfasst."}),[...Ce].reverse().map(le=>(0,q.jsxs)("div",{children:[(0,q.jsxs)(
+"div",{className:`abs-item ${le.to<Cr()?"abs-past":""}`,children:[(0,q.jsx)("span",{className:`abs-chip ${(nr[le.type]??nr.sonstiges).cls}`,children:(nr[le.type]??nr.sonstiges).label}),(0,q.jsxs)("spa\
+n",{children:[ii(le.from)," \u2013 ",ii(le.to),(0,q.jsxs)("span",{className:"abs-daycount",title:le.manualDays?.length?`Z\xE4hl-Tage manuell festgelegt: ${le.manualDays.map(ii).join(", ")}`:"Z\xE4hlbare \
 Tage: ganze Woche (Montag bis Samstag) = Tage/Woche minus Feiertage auf Arbeitstagen; sonst geplante oder Muster-Arbeitstage im Zeitraum, Sonntage und Feiertage nie; halbe Kranktage z\xE4hlen 0,5; Urlaub\
-stage unter einem Krank-Eintrag z\xE4hlen als Krank. Ohne Schichtmuster: Mo\u2013Sa, gedeckelt auf Tage/Woche",children:[(U[le.id]??0).toLocaleString("de-DE")," Tg."]}),!!le.manualDays?.length&&(0,Z.jsxs)(
-"span",{className:"abs-manual-badge",title:"Diese Tage wurden von Hand festgelegt, die Automatik ist f\xFCr diesen Eintrag aus",children:[(0,Z.jsx)(dw,{size:14})," manuell"]}),i[le.id]&&(0,Z.jsx)("spa\
-n",{className:"sick-chip",title:i[le.id].text,children:i[le.id].kind==="sechs-wochen"?"6 Wochen krank":"erneut krank"})]}),le.note&&(0,Z.jsx)("span",{className:"abs-note",children:le.note}),(0,Z.jsxs)(
+stage unter einem Krank-Eintrag z\xE4hlen als Krank. Ohne Schichtmuster: Mo\u2013Sa, gedeckelt auf Tage/Woche",children:[(U[le.id]??0).toLocaleString("de-DE")," Tg."]}),!!le.manualDays?.length&&(0,q.jsxs)(
+"span",{className:"abs-manual-badge",title:"Diese Tage wurden von Hand festgelegt, die Automatik ist f\xFCr diesen Eintrag aus",children:[(0,q.jsx)(dw,{size:14})," manuell"]}),i[le.id]&&(0,q.jsx)("spa\
+n",{className:"sick-chip",title:i[le.id].text,children:i[le.id].kind==="sechs-wochen"?"6 Wochen krank":"erneut krank"})]}),le.note&&(0,q.jsx)("span",{className:"abs-note",children:le.note}),(0,q.jsxs)(
 "button",{className:"btn small",onClick:()=>D?.id===le.id?P(null):L(O,le),title:"Z\xE4hl-Tage dieses Eintrags nachtr\xE4glich bearbeiten (Handauswahl setzen, \xE4ndern oder zur\xFCck auf Automatik)",children:[
-(0,Z.jsx)(dw,{size:14})," Z\xE4hl-Tage"]}),(0,Z.jsx)("button",{className:"btn small danger",onClick:()=>Qo(le.id),children:"L\xF6schen"})]}),D?.id===le.id&&(0,Z.jsxs)("div",{className:"abs-manual-days\
- abs-manual-edit",children:[(0,Z.jsxs)("div",{className:"abs-manual-hint",children:["Z\xE4hl-Tage f\xFCr ",ii(le.from)," \u2013 ",ii(le.to),le.manualDays?.length?"":" (vorbelegt nach der Automatik)","\
- \u2014 an-/abhaken, was wirklich z\xE4hlt. Sonntage und Feiertage z\xE4hlen nie."]}),(0,Z.jsx)("div",{className:"abs-manual-grid",children:N(le.from,le.to).map(Dt=>(0,Z.jsxs)("label",{className:`amd-\
-chip ${Dt.blocked?"blocked":D.days.has(Dt.iso)?"on":""}`,title:Dt.blocked==="So"?"Sonntag z\xE4hlt nie":Dt.blocked==="Ft"?"Feiertag z\xE4hlt nie":Dt.iso,children:[(0,Z.jsx)("input",{type:"checkbox",disabled:!!Dt.
+(0,q.jsx)(dw,{size:14})," Z\xE4hl-Tage"]}),(0,q.jsx)("button",{className:"btn small danger",onClick:()=>Qo(le.id),children:"L\xF6schen"})]}),D?.id===le.id&&(0,q.jsxs)("div",{className:"abs-manual-days\
+ abs-manual-edit",children:[(0,q.jsxs)("div",{className:"abs-manual-hint",children:["Z\xE4hl-Tage f\xFCr ",ii(le.from)," \u2013 ",ii(le.to),le.manualDays?.length?"":" (vorbelegt nach der Automatik)","\
+ \u2014 an-/abhaken, was wirklich z\xE4hlt. Sonntage und Feiertage z\xE4hlen nie."]}),(0,q.jsx)("div",{className:"abs-manual-grid",children:N(le.from,le.to).map(Dt=>(0,q.jsxs)("label",{className:`amd-\
+chip ${Dt.blocked?"blocked":D.days.has(Dt.iso)?"on":""}`,title:Dt.blocked==="So"?"Sonntag z\xE4hlt nie":Dt.blocked==="Ft"?"Feiertag z\xE4hlt nie":Dt.iso,children:[(0,q.jsx)("input",{type:"checkbox",disabled:!!Dt.
 blocked,checked:!Dt.blocked&&D.days.has(Dt.iso),onChange:It=>P(_r=>{if(!_r)return _r;let en=new Set(_r.days);return It.target.checked?en.add(Dt.iso):en.delete(Dt.iso),{..._r,days:en}})}),Dt.label]},Dt.
-iso))}),(0,Z.jsxs)("div",{className:"abs-manual-editrow",children:[(0,Z.jsxs)("span",{className:"abs-manual-sum",children:[[...D.days].filter(Dt=>le.from<=Dt&&Dt<=le.to).length," ","Tage z\xE4hlen",le.
-type==="krank_halb"?" (je 0,5)":""]}),(0,Z.jsx)("button",{className:"btn small primary",onClick:()=>F(le),children:"Speichern"}),!!le.manualDays?.length&&(0,Z.jsx)("button",{className:"btn small",onClick:()=>H(
-le),title:"Handauswahl entfernen \u2014 die Automatik rechnet f\xFCr diesen Eintrag wieder",children:"Zur\xFCck zur Automatik"}),(0,Z.jsx)("button",{className:"btn small",onClick:()=>P(null),children:"\
-Abbrechen"})]})]})]},le.id))]}),(0,Z.jsxs)("div",{className:"abs-form",children:[(0,Z.jsx)(Ir,{w:170,"aria-label":"Art der Abwesenheit",value:I.type,onChange:le=>S({...I,type:le.target.value}),children:Object.
-keys(nr).map(le=>(0,Z.jsx)("option",{value:le,children:nr[le].label},le))}),(0,Z.jsxs)("label",{children:["von ",(0,Z.jsx)(In,{"aria-label":"Abwesenheit von",value:I.from,onChange:le=>{S({...I,from:le}),
-k(null)}})]}),(0,Z.jsxs)("label",{children:["bis ",(0,Z.jsx)(In,{"aria-label":"Abwesenheit bis",value:I.to,onChange:le=>{S({...I,to:le}),k(null)}})]}),(0,Z.jsx)("input",{type:"text",placeholder:"Notiz\
- (optional)",value:I.note,onChange:le=>S({...I,note:le.target.value})}),(0,Z.jsxs)("label",{className:"abs-manual-toggle",title:"Wenn die Schichten der Person nicht stimmen, z\xE4hlt die Automatik falsch\
-. Hier legst du selbst fest, welche Tage als Urlaubs-/Kranktage z\xE4hlen.",children:[(0,Z.jsx)("input",{type:"checkbox",checked:!!E,onChange:()=>R(O)}),"Z\xE4hl-Tage selbst festlegen"]}),(0,Z.jsx)("b\
-utton",{className:"btn primary",onClick:()=>hr(O),children:"Eintragen"}),E&&(0,Z.jsxs)("div",{className:"abs-manual-days",children:[(0,Z.jsx)("div",{className:"abs-manual-hint",children:"Vorbelegt nac\
-h der Automatik \u2014 an-/abhaken, was wirklich z\xE4hlt. Sonntage und Feiertage z\xE4hlen nie."}),(0,Z.jsx)("div",{className:"abs-manual-grid",children:B.map(le=>(0,Z.jsxs)("label",{className:`amd-c\
-hip ${le.blocked?"blocked":E.has(le.iso)?"on":""}`,title:le.blocked==="So"?"Sonntag z\xE4hlt nie":le.blocked==="Ft"?"Feiertag z\xE4hlt nie":le.iso,children:[(0,Z.jsx)("input",{type:"checkbox",disabled:!!le.
-blocked,checked:!le.blocked&&E.has(le.iso),onChange:Dt=>k(It=>{let _r=new Set(It??[]);return Dt.target.checked?_r.add(le.iso):_r.delete(le.iso),_r})}),le.label]},le.iso))}),(0,Z.jsxs)("div",{className:"\
-abs-manual-sum",children:[[...E].filter(le=>I.from<=le&&le<=I.to).length," ","Tage z\xE4hlen",I.type==="krank_halb"?" (je 0,5)":""]})]})]})]}),y==="schichten"&&(0,Z.jsxs)("div",{className:"prof-box pr\
-of-tab",children:[(0,Z.jsx)(fr,{title:"Was ist ein Schichtprofil?",children:(0,Z.jsxs)("p",{className:"settings-text",style:{margin:"0 0 10px",maxWidth:620},children:["Hier liegen die wiederkehrenden \
+iso))}),(0,q.jsxs)("div",{className:"abs-manual-editrow",children:[(0,q.jsxs)("span",{className:"abs-manual-sum",children:[[...D.days].filter(Dt=>le.from<=Dt&&Dt<=le.to).length," ","Tage z\xE4hlen",le.
+type==="krank_halb"?" (je 0,5)":""]}),(0,q.jsx)("button",{className:"btn small primary",onClick:()=>F(le),children:"Speichern"}),!!le.manualDays?.length&&(0,q.jsx)("button",{className:"btn small",onClick:()=>H(
+le),title:"Handauswahl entfernen \u2014 die Automatik rechnet f\xFCr diesen Eintrag wieder",children:"Zur\xFCck zur Automatik"}),(0,q.jsx)("button",{className:"btn small",onClick:()=>P(null),children:"\
+Abbrechen"})]})]})]},le.id))]}),(0,q.jsxs)("div",{className:"abs-form",children:[(0,q.jsx)(Ir,{w:170,"aria-label":"Art der Abwesenheit",value:I.type,onChange:le=>S({...I,type:le.target.value}),children:Object.
+keys(nr).map(le=>(0,q.jsx)("option",{value:le,children:nr[le].label},le))}),(0,q.jsxs)("label",{children:["von ",(0,q.jsx)(In,{"aria-label":"Abwesenheit von",value:I.from,onChange:le=>{S({...I,from:le}),
+k(null)}})]}),(0,q.jsxs)("label",{children:["bis ",(0,q.jsx)(In,{"aria-label":"Abwesenheit bis",value:I.to,onChange:le=>{S({...I,to:le}),k(null)}})]}),(0,q.jsx)("input",{type:"text",placeholder:"Notiz\
+ (optional)",value:I.note,onChange:le=>S({...I,note:le.target.value})}),(0,q.jsxs)("label",{className:"abs-manual-toggle",title:"Wenn die Schichten der Person nicht stimmen, z\xE4hlt die Automatik falsch\
+. Hier legst du selbst fest, welche Tage als Urlaubs-/Kranktage z\xE4hlen.",children:[(0,q.jsx)("input",{type:"checkbox",checked:!!E,onChange:()=>R(O)}),"Z\xE4hl-Tage selbst festlegen"]}),(0,q.jsx)("b\
+utton",{className:"btn primary",onClick:()=>hr(O),children:"Eintragen"}),E&&(0,q.jsxs)("div",{className:"abs-manual-days",children:[(0,q.jsx)("div",{className:"abs-manual-hint",children:"Vorbelegt nac\
+h der Automatik \u2014 an-/abhaken, was wirklich z\xE4hlt. Sonntage und Feiertage z\xE4hlen nie."}),(0,q.jsx)("div",{className:"abs-manual-grid",children:B.map(le=>(0,q.jsxs)("label",{className:`amd-c\
+hip ${le.blocked?"blocked":E.has(le.iso)?"on":""}`,title:le.blocked==="So"?"Sonntag z\xE4hlt nie":le.blocked==="Ft"?"Feiertag z\xE4hlt nie":le.iso,children:[(0,q.jsx)("input",{type:"checkbox",disabled:!!le.
+blocked,checked:!le.blocked&&E.has(le.iso),onChange:Dt=>k(It=>{let _r=new Set(It??[]);return Dt.target.checked?_r.add(le.iso):_r.delete(le.iso),_r})}),le.label]},le.iso))}),(0,q.jsxs)("div",{className:"\
+abs-manual-sum",children:[[...E].filter(le=>I.from<=le&&le<=I.to).length," ","Tage z\xE4hlen",I.type==="krank_halb"?" (je 0,5)":""]})]})]})]}),y==="schichten"&&(0,q.jsxs)("div",{className:"prof-box pr\
+of-tab",children:[(0,q.jsx)(fr,{title:"Was ist ein Schichtprofil?",children:(0,q.jsxs)("p",{className:"settings-text",style:{margin:"0 0 10px",maxWidth:620},children:["Hier liegen die wiederkehrenden \
 Wochen-Schichten von ",O.name,' (Woche A/B/\u2026 je nach Rhythmus). Jede Woche kannst du aus einer echten Planer-KW ziehen oder die App liest alles automatisch aus Januar\u2013Juni ab. Das Profil steuert "Aus \
-Schichtprofilen bef\xFCllen", "Jahr ausrollen" und die Urlaubstage-Z\xE4hlung, am Plan \xE4ndert sich hier direkt nichts.']})}),(()=>{let le=Ie[O.id]??[];if(le.length===0)return(0,Z.jsxs)("div",{className:"\
-prof-empty",children:["Noch keine Schichten hinterlegt."," ",(0,Z.jsx)("button",{className:"btn small primary",onClick:()=>Pe(O),children:"Automatisch ermitteln (KW 1\u201327)"})," ",(0,Z.jsx)("button",
-{className:"btn small",onClick:()=>jt(O),children:"Manuell anlegen"})," ",(0,Z.jsx)(fr,{title:"Was ist ein Schichtprofil?",children:(0,Z.jsx)("span",{className:"muted",children:"Automatik erkennt 1- o\
-der 2-Wochen-Rhythmus; wer im 4-Wochen-Rhythmus arbeitet, braucht danach von Hand den Rhythmus auf 4."})})]});let Dt=qi(le,Po());return(0,Z.jsxs)(Z.Fragment,{children:[(0,Z.jsxs)("div",{className:"pro\
-f-meta",children:[(0,Z.jsx)("button",{className:"btn small",title:"\xC4ndert sich der Rhythmus unterm Jahr (z. B. Schicht-Tausch ab KW 31): neue Version anlegen, alte KWs rechnen weiter mit der alten Ver\
-sion",onClick:()=>Ke(O,le),children:"+ Neue Version ab KW \u2026"}),(0,Z.jsx)("button",{className:"btn small danger",onClick:()=>ce(O.id),children:"Profil komplett l\xF6schen"})]}),le.map(It=>{let _r=It.
-validFromKw??1,en=Dt===It;return(0,Z.jsxs)("div",{className:`prof-version ${en?"active":""}`,children:[(0,Z.jsxs)("div",{className:"prof-meta",children:[(0,Z.jsxs)("span",{className:`prof-version-badg\
+Schichtprofilen bef\xFCllen", "Jahr ausrollen" und die Urlaubstage-Z\xE4hlung, am Plan \xE4ndert sich hier direkt nichts.']})}),(()=>{let le=Ie[O.id]??[];if(le.length===0)return(0,q.jsxs)("div",{className:"\
+prof-empty",children:["Noch keine Schichten hinterlegt."," ",(0,q.jsx)("button",{className:"btn small primary",onClick:()=>Pe(O),children:"Automatisch ermitteln (KW 1\u201327)"})," ",(0,q.jsx)("button",
+{className:"btn small",onClick:()=>jt(O),children:"Manuell anlegen"})," ",(0,q.jsx)(fr,{title:"Was ist ein Schichtprofil?",children:(0,q.jsx)("span",{className:"muted",children:"Automatik erkennt 1- o\
+der 2-Wochen-Rhythmus; wer im 4-Wochen-Rhythmus arbeitet, braucht danach von Hand den Rhythmus auf 4."})})]});let Dt=qi(le,Po());return(0,q.jsxs)(q.Fragment,{children:[(0,q.jsxs)("div",{className:"pro\
+f-meta",children:[(0,q.jsx)("button",{className:"btn small",title:"\xC4ndert sich der Rhythmus unterm Jahr (z. B. Schicht-Tausch ab KW 31): neue Version anlegen, alte KWs rechnen weiter mit der alten Ver\
+sion",onClick:()=>Ke(O,le),children:"+ Neue Version ab KW \u2026"}),(0,q.jsx)("button",{className:"btn small danger",onClick:()=>ce(O.id),children:"Profil komplett l\xF6schen"})]}),le.map(It=>{let _r=It.
+validFromKw??1,en=Dt===It;return(0,q.jsxs)("div",{className:`prof-version ${en?"active":""}`,children:[(0,q.jsxs)("div",{className:"prof-meta",children:[(0,q.jsxs)("span",{className:`prof-version-badg\
 e ${en?"on":""}`,children:[_r===1?`Basis \xB7 ab KW 1 \xB7 ${2026}`:`ab ${Ar(_r)}`,It.zaehlung==="fortlaufend"&&It.rhythm>1?` \xB7 beginnt mit Woche ${_i[It.startWoche??0]}`:"",en?" \xB7 gilt aktuell":
-""]}),(0,Z.jsxs)("label",{children:["Rhythmus"," ",(0,Z.jsx)(Ir,{size:"xs",w:120,style:{display:"inline-block"},value:It.rhythm,onChange:Hr=>Kt(O,It,Number(Hr.target.value)),children:Array.from({length:Qw},
-(Hr,Nn)=>Nn+1).map(Hr=>(0,Z.jsxs)("option",{value:Hr,children:[Hr," Woche",Hr>1?"n":""]},Hr))})]}),(0,Z.jsxs)("span",{className:"muted",children:[It.source==="auto"?`automatisch, ${Math.round((It.confidence??
-0)*100)} %`:"manuell"," \xB7 Stand ",new Date(It.updatedAt).toLocaleDateString("de-DE")]}),_r===1&&(0,Z.jsx)("button",{className:"btn small",onClick:()=>Pe(O,It.rhythm),children:"Neu aus KW 1\u201327 ermit\
-teln"}),le.length>1&&(0,Z.jsx)("button",{className:"btn small danger",onClick:()=>Ue(O.id,_r),children:"Version l\xF6schen"}),(0,Z.jsx)("button",{className:"btn small primary",title:"Nur die Zeile die\
-ser Person ab einer KW mit diesen Schichten f\xFCllen, auch in schon geplanten Wochen; vorher kommt eine Vorschau",onClick:()=>cr({emp:O,version:It}),children:"In den Plan \xFCbernehmen \u2026"})]}),(0,Z.jsxs)(
-"div",{className:"prof-meta prof-ausgleich",children:[(0,Z.jsx)("span",{children:"Freier Tag f\xFCr Samstag:"}),(0,Z.jsxs)(Ir,{size:"xs",w:190,"aria-label":"Freier Tag f\xFCr Samstag",value:It.ausgleich?
-It.ausgleich.woche:"aus",onChange:Hr=>zt(It,Hr.target.value==="aus"?null:{tag:0,...It.ausgleich,woche:Hr.target.value}),children:[(0,Z.jsx)("option",{value:"aus",children:"kein Hinweis"}),(0,Z.jsx)("o\
-ption",{value:"gleiche",children:"in derselben Woche"}),(0,Z.jsx)("option",{value:"danach",children:"in der Woche danach"})]}),It.ausgleich&&(0,Z.jsxs)(Z.Fragment,{children:[(0,Z.jsx)(Ir,{size:"xs",w:130,
-"aria-label":"Welcher Tag frei",value:It.ausgleich.tag,onChange:Hr=>zt(It,{...It.ausgleich,tag:Number(Hr.target.value)}),children:Qn.slice(0,5).map((Hr,Nn)=>(0,Z.jsx)("option",{value:Nn,children:Hr},Nn))}),
-(0,Z.jsxs)(Ir,{size:"xs",w:250,"aria-label":"Kurzer Samstag in der Ahorn",value:It.ausgleich.ahornJedesZweite?"zweite":"jedes",onChange:Hr=>zt(It,{...It.ausgleich,ahornJedesZweite:Hr.target.value==="z\
-weite"}),children:[(0,Z.jsx)("option",{value:"jedes",children:"Ahorn-Samstag: jedes Mal"}),(0,Z.jsx)("option",{value:"zweite",children:"Ahorn-Samstag: jedes zweite Mal"})]}),(0,Z.jsx)(fr,{title:"Freie\
-r Tag f\xFCr Samstag",children:(0,Z.jsxs)("span",{className:"muted",children:["Arbeitet ",O.name," an einem Samstag, erinnert der Wochenplaner an den freien Tag, solange er dort noch nicht frei ist. E\
-in Samstag nur in der Ahorn gilt als kurz, mit MedCenter als lang (immer ein freier Tag). Der Hinweis l\xE4sst sich abhaken."]})})]})]}),(0,Z.jsx)(pz,{weeks:It.weeks,stand:It.updatedAt,onSave:Hr=>Oe({
-...It,weeks:Hr,source:"manuell",updatedAt:new Date().toISOString()}),wochenAktionen:Hr=>(0,Z.jsxs)(Z.Fragment,{children:[(0,Z.jsx)("button",{className:"btn small",title:"Diese Profil-Woche aus einer e\
-chten Planer-Woche \xFCbernehmen (KW-Nummer wird abgefragt)",onClick:()=>Rt(O,It,Hr),children:"aus KW ziehen\u2026"}),It.rhythm>1&&(0,Z.jsx)("button",{className:"btn small danger",onClick:()=>fe(It,Hr),
-title:"Diese Woche aus dem Rhythmus entfernen","aria-label":`Woche ${_i[Hr]} entfernen`,children:(0,Z.jsx)(mn,{size:14})})]}),fuss:It.rhythm<Qw&&(0,Z.jsx)("button",{className:"btn small",style:{marginTop:6},
-onClick:()=>mr(It),children:"+ Woche hinzuf\xFCgen"})})]},_r)})]})})()]}),y==="stunden"&&(0,Z.jsxs)(Z.Fragment,{children:[(0,Z.jsxs)("div",{className:"abs-list",children:[(Ne[O.id]??[]).length===0&&(0,Z.jsx)(
+""]}),(0,q.jsxs)("label",{children:["Rhythmus"," ",(0,q.jsx)(Ir,{size:"xs",w:120,style:{display:"inline-block"},value:It.rhythm,onChange:Hr=>Kt(O,It,Number(Hr.target.value)),children:Array.from({length:Qw},
+(Hr,Nn)=>Nn+1).map(Hr=>(0,q.jsxs)("option",{value:Hr,children:[Hr," Woche",Hr>1?"n":""]},Hr))})]}),(0,q.jsxs)("span",{className:"muted",children:[It.source==="auto"?`automatisch, ${Math.round((It.confidence??
+0)*100)} %`:"manuell"," \xB7 Stand ",new Date(It.updatedAt).toLocaleDateString("de-DE")]}),_r===1&&(0,q.jsx)("button",{className:"btn small",onClick:()=>Pe(O,It.rhythm),children:"Neu aus KW 1\u201327 ermit\
+teln"}),le.length>1&&(0,q.jsx)("button",{className:"btn small danger",onClick:()=>Ue(O.id,_r),children:"Version l\xF6schen"}),(0,q.jsx)("button",{className:"btn small primary",title:"Nur die Zeile die\
+ser Person ab einer KW mit diesen Schichten f\xFCllen, auch in schon geplanten Wochen; vorher kommt eine Vorschau",onClick:()=>cr({emp:O,version:It}),children:"In den Plan \xFCbernehmen \u2026"})]}),(0,q.jsxs)(
+"div",{className:"prof-meta prof-ausgleich",children:[(0,q.jsx)("span",{children:"Freier Tag f\xFCr Samstag:"}),(0,q.jsxs)(Ir,{size:"xs",w:190,"aria-label":"Freier Tag f\xFCr Samstag",value:It.ausgleich?
+It.ausgleich.woche:"aus",onChange:Hr=>zt(It,Hr.target.value==="aus"?null:{tag:0,...It.ausgleich,woche:Hr.target.value}),children:[(0,q.jsx)("option",{value:"aus",children:"kein Hinweis"}),(0,q.jsx)("o\
+ption",{value:"gleiche",children:"in derselben Woche"}),(0,q.jsx)("option",{value:"danach",children:"in der Woche danach"})]}),It.ausgleich&&(0,q.jsxs)(q.Fragment,{children:[(0,q.jsx)(Ir,{size:"xs",w:130,
+"aria-label":"Welcher Tag frei",value:It.ausgleich.tag,onChange:Hr=>zt(It,{...It.ausgleich,tag:Number(Hr.target.value)}),children:Qn.slice(0,5).map((Hr,Nn)=>(0,q.jsx)("option",{value:Nn,children:Hr},Nn))}),
+(0,q.jsxs)(Ir,{size:"xs",w:250,"aria-label":"Kurzer Samstag in der Ahorn",value:It.ausgleich.ahornJedesZweite?"zweite":"jedes",onChange:Hr=>zt(It,{...It.ausgleich,ahornJedesZweite:Hr.target.value==="z\
+weite"}),children:[(0,q.jsx)("option",{value:"jedes",children:"Ahorn-Samstag: jedes Mal"}),(0,q.jsx)("option",{value:"zweite",children:"Ahorn-Samstag: jedes zweite Mal"})]}),(0,q.jsx)(fr,{title:"Freie\
+r Tag f\xFCr Samstag",children:(0,q.jsxs)("span",{className:"muted",children:["Arbeitet ",O.name," an einem Samstag, erinnert der Wochenplaner an den freien Tag, solange er dort noch nicht frei ist. E\
+in Samstag nur in der Ahorn gilt als kurz, mit MedCenter als lang (immer ein freier Tag). Der Hinweis l\xE4sst sich abhaken."]})})]})]}),(0,q.jsx)(pz,{weeks:It.weeks,stand:It.updatedAt,onSave:Hr=>Oe({
+...It,weeks:Hr,source:"manuell",updatedAt:new Date().toISOString()}),wochenAktionen:Hr=>(0,q.jsxs)(q.Fragment,{children:[(0,q.jsx)("button",{className:"btn small",title:"Diese Profil-Woche aus einer e\
+chten Planer-Woche \xFCbernehmen (KW-Nummer wird abgefragt)",onClick:()=>Rt(O,It,Hr),children:"aus KW ziehen\u2026"}),It.rhythm>1&&(0,q.jsx)("button",{className:"btn small danger",onClick:()=>fe(It,Hr),
+title:"Diese Woche aus dem Rhythmus entfernen","aria-label":`Woche ${_i[Hr]} entfernen`,children:(0,q.jsx)(mn,{size:14})})]}),fuss:It.rhythm<Qw&&(0,q.jsx)("button",{className:"btn small",style:{marginTop:6},
+onClick:()=>mr(It),children:"+ Woche hinzuf\xFCgen"})})]},_r)})]})})()]}),y==="stunden"&&(0,q.jsxs)(q.Fragment,{children:[(0,q.jsxs)("div",{className:"abs-list",children:[(Ne[O.id]??[]).length===0&&(0,q.jsx)(
 "div",{className:"abs-empty",children:"Keine Stundenkorrekturen erfasst. F\xFCr \xDCberstunden, fr\xFCheres Gehen oder Homeoffice-Stunden, die im Plan nicht gemalt sind, auch r\xFCckwirkend."}),(Ne[O.
-id]??[]).map(le=>(0,Z.jsxs)("div",{className:"abs-item",children:[(0,Z.jsx)("span",{className:`abs-chip ${(Rs[le.category]??Rs.sonstiges).cls}`,children:(Rs[le.category]??Rs.sonstiges).label}),(0,Z.jsxs)(
-"span",{className:`corr-hours ${le.hours<0?"neg":"pos"}`,children:[le.hours>0?"+":"",String(le.hours).replace(".",",")," h"]}),(0,Z.jsx)("span",{children:ii(le.date)}),(0,Z.jsx)("span",{className:"abs\
--note",children:le.reason}),(0,Z.jsxs)("span",{className:"abs-note corr-meta",title:le.by,children:["erfasst ",new Date(le.createdAt).toLocaleDateString("de-DE")," von ",Mu(le.by,r,nt)]}),(0,Z.jsx)("b\
-utton",{className:"btn small danger",onClick:()=>K(le.id),children:"L\xF6schen"})]},le.id))]}),(0,Z.jsxs)("div",{className:"abs-form",children:[(0,Z.jsxs)("label",{children:["Tag"," ",(0,Z.jsx)(In,{"a\
-ria-label":"Tag der Korrektur",value:ne.date,onChange:le=>xe({...ne,date:le})})]}),(0,Z.jsxs)("label",{children:["Stunden"," ",(0,Z.jsx)("input",{type:"text",className:"corr-hours-input",placeholder:"\
-+1,5 / -2",value:ne.hours,onChange:le=>xe({...ne,hours:le.target.value})})]}),(0,Z.jsx)(Ir,{w:200,"aria-label":"Art der Korrektur",value:ne.category,onChange:le=>xe({...ne,category:le.target.value}),children:Object.
-keys(Rs).map(le=>(0,Z.jsx)("option",{value:le,children:Rs[le].label},le))}),(0,Z.jsx)("input",{type:"text",className:"corr-reason",placeholder:"Begr\xFCndung (Pflicht)",value:ne.reason,onChange:le=>xe(
-{...ne,reason:le.target.value})}),(0,Z.jsx)("button",{className:"btn primary",onClick:()=>V(O),children:"Eintragen"})]}),(0,Z.jsx)(fr,{title:"Wie wirken Korrekturen?",children:(0,Z.jsx)("p",{className:"\
+id]??[]).map(le=>(0,q.jsxs)("div",{className:"abs-item",children:[(0,q.jsx)("span",{className:`abs-chip ${(Rs[le.category]??Rs.sonstiges).cls}`,children:(Rs[le.category]??Rs.sonstiges).label}),(0,q.jsxs)(
+"span",{className:`corr-hours ${le.hours<0?"neg":"pos"}`,children:[le.hours>0?"+":"",String(le.hours).replace(".",",")," h"]}),(0,q.jsx)("span",{children:ii(le.date)}),(0,q.jsx)("span",{className:"abs\
+-note",children:le.reason}),(0,q.jsxs)("span",{className:"abs-note corr-meta",title:le.by,children:["erfasst ",new Date(le.createdAt).toLocaleDateString("de-DE")," von ",Mu(le.by,r,nt)]}),(0,q.jsx)("b\
+utton",{className:"btn small danger",onClick:()=>K(le.id),children:"L\xF6schen"})]},le.id))]}),(0,q.jsxs)("div",{className:"abs-form",children:[(0,q.jsxs)("label",{children:["Tag"," ",(0,q.jsx)(In,{"a\
+ria-label":"Tag der Korrektur",value:ne.date,onChange:le=>xe({...ne,date:le})})]}),(0,q.jsxs)("label",{children:["Stunden"," ",(0,q.jsx)("input",{type:"text",className:"corr-hours-input",placeholder:"\
++1,5 / -2",value:ne.hours,onChange:le=>xe({...ne,hours:le.target.value})})]}),(0,q.jsx)(Ir,{w:200,"aria-label":"Art der Korrektur",value:ne.category,onChange:le=>xe({...ne,category:le.target.value}),children:Object.
+keys(Rs).map(le=>(0,q.jsx)("option",{value:le,children:Rs[le].label},le))}),(0,q.jsx)("input",{type:"text",className:"corr-reason",placeholder:"Begr\xFCndung (Pflicht)",value:ne.reason,onChange:le=>xe(
+{...ne,reason:le.target.value})}),(0,q.jsx)("button",{className:"btn primary",onClick:()=>V(O),children:"Eintragen"})]}),(0,q.jsx)(fr,{title:"Wie wirken Korrekturen?",children:(0,q.jsx)("p",{className:"\
 settings-text",style:{margin:"8px 0 0",maxWidth:560},children:"Korrekturen flie\xDFen sofort in die Ist-Stunden der betroffenen KW ein (Planer-Fu\xDFzeile, Auswertung, Exporte). Minus-Werte ziehen Stunden a\
-b."})})]})]})})})]},O.id)})]})]})})}),pt&&(0,Z.jsx)(gz,{data:t,emp:pt.emp,version:pt.version,versions:Ie[pt.emp.id]??[],onClose:()=>cr(null)}),(()=>{let O=oB(t);return O.length===0?null:(0,Z.jsxs)("di\
-v",{className:"settings-text",style:{maxWidth:680,marginBottom:12},children:[(0,Z.jsxs)("strong",{children:["Inaktive Personen (",O.length,")"]}),O.map(me=>(0,Z.jsxs)("div",{style:{display:"flex",gap:10,
-alignItems:"center",marginTop:6},children:[(0,Z.jsx)("span",{children:me.name}),(0,Z.jsx)("button",{className:"btn small",onClick:()=>vt(me),children:"wieder aktivieren"})]},me.id))]})})(),(0,Z.jsx)(fr,
-{title:"Was gilt f\xFCr Stammdaten und Vertragsabschnitte?",children:(0,Z.jsx)("p",{className:"settings-text",style:{maxWidth:680},children:'Hinweis: Die Stammdaten sind der Grundvertrag und wirken au\
+b."})})]})]})})})]},O.id)})]})]})})}),pt&&(0,q.jsx)(gz,{data:t,emp:pt.emp,version:pt.version,versions:Ie[pt.emp.id]??[],onClose:()=>cr(null)}),(()=>{let O=oB(t);return O.length===0?null:(0,q.jsxs)("di\
+v",{className:"settings-text",style:{maxWidth:680,marginBottom:12},children:[(0,q.jsxs)("strong",{children:["Inaktive Personen (",O.length,")"]}),O.map(me=>(0,q.jsxs)("div",{style:{display:"flex",gap:10,
+alignItems:"center",marginTop:6},children:[(0,q.jsx)("span",{children:me.name}),(0,q.jsx)("button",{className:"btn small",onClick:()=>vt(me),children:"wieder aktivieren"})]},me.id))]})})(),(0,q.jsx)(fr,
+{title:"Was gilt f\xFCr Stammdaten und Vertragsabschnitte?",children:(0,q.jsx)("p",{className:"settings-text",style:{maxWidth:680},children:'Hinweis: Die Stammdaten sind der Grundvertrag und wirken au\
 f alle KWs ohne eigenen Vertragsabschnitt. \xC4nderungen im Jahr (Stunden, Tage, Anspruch) legst du als Abschnitt \u201Eg\xFCltig ab KW\u201C an (Stammdaten-Tab, unten); alte KWs bleiben unver\xE4ndert (R8). Status "ina\
 ktiv" blendet die Person im Planer aus. Urlaubsrechner: Basis 35 Tage bei 6-Tage-Woche (Haus-/Tarifregel), anteilig nach Arbeitstagen, gilt auch f\xFCr Minijobs (Gleichbehandlung). Der Anspruch wird exak\
 t \xFCbernommen (z. B. 29,17 Tage), nicht mehr gerundet. Zw\xF6lftelung: pro vollem Kalendermonat Elternzeit bzw. vor Eintritt / nach Austritt wird 1/12 abgezogen (angebrochene Monate z\xE4hlen voll, zugunsten\
@@ -4587,24 +4590,24 @@ swahl vorhanden, erst 'Alle Profile ermitteln'.");return}let Ve=fz(t,ye,Ze);if(!
 ksetzen\u201C umkehrbar).`,{title:"Profile ausrollen",ok:"Ausrollen",danger:Ve.planned>0}))return;if(Ze<Po()){Dn(`Ausrollen geht nur ab der laufenden Woche (${Ar(Po())}), nicht r\xFCckwirkend.`);return}
 let dt=cz(t,ye,Ze);Dn(`${dt.applied.length} Wochen ausgerollt${dt.applied.length?` (${Ar(dt.applied[0])} bis ${Ar(dt.applied[dt.applied.length-1])})`:""}.
 Unver\xE4ndert, weil dort schon geplant ist: ${dt.skipped.length?dt.skipped.map(Ar).join(", "):"keine"}.`+(dt.emptyProfiles.length?`
-Nicht ausgerollt, weil das Profil noch leer ist: ${dt.emptyProfiles.join(", ")}.`:""))},q=f==="odd"||f==="even",Q=q?void 0:Ie.find(te=>te.id===f),re=q?Se[f]:Q?.grid??{},_e=o.length,Le=(0,Et.useMemo)(()=>X.
+Nicht ausgerollt, weil das Profil noch leer ist: ${dt.emptyProfiles.join(", ")}.`:""))},Z=f==="odd"||f==="even",Q=Z?void 0:Ie.find(te=>te.id===f),re=Z?Se[f]:Q?.grid??{},_e=o.length,Le=(0,Et.useMemo)(()=>X.
 loadPatterns()!==null,[Se]);(0,Et.useEffect)(()=>{f!=="odd"&&f!=="even"&&!Ie.some(te=>te.id===f)&&p("odd")},[f,Ie]);let Ee=(0,Et.useMemo)(()=>{let te=Ie.filter(Ve=>!Ve.folderId).map(Ve=>Ve.id),ye=Ue.flatMap(
 Ve=>Ie.filter(dt=>dt.folderId===Ve.id).map(dt=>dt.id));return["odd","even",...te,...ye]},[Ie,Ue]),Re=te=>{let ye=Ee.indexOf(f),Ve=Ee[(ye+te+Ee.length)%Ee.length];p(Ve)},Me=(0,Et.useMemo)(()=>{if(f==="\
 odd"||f==="even")return{name:f==="odd"?"Ungerade KW":"Gerade KW",crumb:"Favoriten",std:!0};let te=Ie.find(Ve=>Ve.id===f),ye=te?.folderId?Ue.find(Ve=>Ve.id===te.folderId):null;return{name:te?.name??"?",
 crumb:ye?.name??"Allgemein",std:!1}},[f,Ie,Ue]),Ye=(0,Et.useMemo)(()=>{let te=ye=>!ye||ye.every(Ve=>!/[1-4]/.test(Ve??""));return o.filter(ye=>te(Se.odd[ye.id])&&te(Se.even[ye.id]))},[o,Se]),nt=te=>{document.
-querySelector(`[data-emphead="${te}"]`)?.scrollIntoView({behavior:"smooth",block:"nearest",inline:"center"})},vt=async()=>{let te=q?Me.name:Q?.name??"Vorlage",ye=(await Ls({title:"Vorlage kopieren",label:"\
+querySelector(`[data-emphead="${te}"]`)?.scrollIntoView({behavior:"smooth",block:"nearest",inline:"center"})},vt=async()=>{let te=Z?Me.name:Q?.name??"Vorlage",ye=(await Ls({title:"Vorlage kopieren",label:"\
 Name der Kopie",value:`${te} (Kopie)`,ok:"Kopieren",required:!0}))?.trim();if(!ye)return;let Ve={id:`cp-${Date.now()}`,name:ye,grid:qI(re),folderId:Q?.folderId??null},dt=[...Ie,Ve];Oe(dt),X.saveCustomPatterns(
 dt),lt.length&&pt($t=>{let yr={...$t,[Ve.id]:lt.map((qt,Xr)=>({...qt,id:`ct_${Date.now()}_${Xr}`}))};return X.savePatternTexts(yr),yr}),p(Ve.id)};(0,Et.useEffect)(()=>{let te=ye=>{let Ve=ye.target;if(Ve instanceof
 HTMLInputElement||Ve instanceof HTMLSelectElement||Ve instanceof HTMLTextAreaElement)return;let $t={1:"1",2:"2",3:"3",4:"4",x:"x",t:"text",e:"erase"}[ye.key.toLowerCase()];$t&&v($t),ye.key==="Escape"&&
 (zt(null),x(!1),y(!1),I(!1))};return window.addEventListener("keydown",te),()=>window.removeEventListener("keydown",te)},[]);let Qe=(0,Et.useMemo)(()=>X.loadBranches(),[]),O=(0,Et.useMemo)(()=>{let te=[];
-for(let ye=0;ye<6;ye++)te.push({aa:Xi(Qe.AA,ye).map(Ve=>!Ve),mc:Xi(Qe.MC,ye).map(Ve=>!Ve)});return te},[Qe]),me=(0,Et.useRef)([]),[Ce,ct]=(0,Et.useState)(0),at=(0,Et.useRef)(null),Nt=()=>q?{sel:f,kind:"\
+for(let ye=0;ye<6;ye++)te.push({aa:Xi(Qe.AA,ye).map(Ve=>!Ve),mc:Xi(Qe.MC,ye).map(Ve=>!Ve)});return te},[Qe]),me=(0,Et.useRef)([]),[Ce,ct]=(0,Et.useState)(0),at=(0,Et.useRef)(null),Nt=()=>Z?{sel:f,kind:"\
 parity",patterns:XI(Se)}:{sel:f,kind:"custom",customs:Ie.map(te=>({...te,grid:qI(te.grid)}))},Xt=te=>JSON.stringify(te.kind==="parity"?te.patterns:te.customs),pr=(0,Et.useCallback)(()=>{let te=me.current.
 pop();ct(me.current.length),te&&(te.kind==="parity"?(se(te.patterns),X.savePatterns(te.patterns)):(Oe(te.customs),X.saveCustomPatterns(te.customs)),te.sel!==f&&p(te.sel))},[f]);(0,Et.useEffect)(()=>{let te=ye=>{
 let Ve=ye.target;Ve instanceof HTMLInputElement||Ve instanceof HTMLSelectElement||Ve instanceof HTMLTextAreaElement||(ye.metaKey||ye.ctrlKey)&&ye.key.toLowerCase()==="z"&&!ye.shiftKey&&(ye.preventDefault(),
-pr())};return window.addEventListener("keydown",te),()=>window.removeEventListener("keydown",te)},[pr]);let le=(0,Et.useCallback)((te,ye,Ve,dt)=>{if(q){let $t=f;se(yr=>{let qt=yr[$t][ye]??Array(6).fill(
+pr())};return window.addEventListener("keydown",te),()=>window.removeEventListener("keydown",te)},[pr]);let le=(0,Et.useCallback)((te,ye,Ve,dt)=>{if(Z){let $t=f;se(yr=>{let qt=yr[$t][ye]??Array(6).fill(
 Ou);if((qt[te]??Ou)[Ve]===dt)return yr;let Xr=XI(yr);Xr[$t][ye]=[...qt];let ln=Xr[$t][ye][te]??Ou;return Xr[$t][ye][te]=ln.slice(0,Ve)+dt+ln.slice(Ve+1),X.savePatterns(Xr),ih($t,"schicht",ye,te),Xr})}else
 Oe($t=>{let yr=$t.findIndex(Br=>Br.id===f);if(yr<0||($t[yr].grid[ye]??Array(6).fill(Ou))[te][Ve]===dt)return $t;let Xr=qI($t[yr].grid),ln=(Xr[ye]??Array(6).fill(Ou))[te]??Ou;Xr[ye]=Xr[ye]??Array(6).fill(
-Ou),Xr[ye][te]=ln.slice(0,Ve)+dt+ln.slice(Ve+1);let Or=$t.map((Br,tn)=>tn===yr?{...Br,grid:Xr}:Br);return X.saveCustomPatterns(Or),ih(f,"schicht",ye,te),Or})},[f,q]),Dt=te=>{let ye=te.target.closest("\
+Ou),Xr[ye][te]=ln.slice(0,Ve)+dt+ln.slice(Ve+1);let Or=$t.map((Br,tn)=>tn===yr?{...Br,grid:Xr}:Br);return X.saveCustomPatterns(Or),ih(f,"schicht",ye,te),Or})},[f,Z]),Dt=te=>{let ye=te.target.closest("\
 [data-cell]");return ye?{day:Number(ye.dataset.d),emp:ye.dataset.e,slot:Number(ye.dataset.s)}:null},It=te=>{let ye=Dt(te);if(!ye||te.button!==0)return;if(te.preventDefault(),h==="text"){zt({day:ye.day,
 emp:ye.emp,slot:ye.slot,x:te.clientX,y:te.clientY});return}if(h==="erase"){let yr=lt.find(qt=>qt.day===ye.day&&qt.slot===ye.slot&&qt.emp===ye.emp);if(yr){mt(lt.filter(qt=>qt.id!==yr.id)),ih(f,"text",yr.
 emp,yr.day);return}}let Ve=re[ye.emp]?.[ye.day]?.[ye.slot]??".",dt=h==="erase"?".":h,$t=h!=="erase"&&Ve===dt?".":dt;at.current=Nt(),ce.current={value:$t,emp:ye.emp,day:ye.day},le(ye.day,ye.emp,ye.slot,
@@ -4678,11 +4681,11 @@ ge "',Me.name,'"']}),(0,pe.jsx)("button",{onClick:()=>{y(!1),vt()},children:"\u2
 Q&&Ue.length>0&&(0,pe.jsxs)(pe.Fragment,{children:[(0,pe.jsx)("div",{className:"fill-menu-hint",children:"In Ordner verschieben"}),Q.folderId&&(0,pe.jsx)("button",{onClick:()=>{y(!1),jt(Q.id,null)},children:"\
 \u2192 Allgemein (kein Ordner)"}),Ue.filter(te=>te.id!==Q.folderId).map(te=>(0,pe.jsxs)("button",{onClick:()=>{y(!1),jt(Q.id,te.id)},children:["\u2192 ",(0,pe.jsx)(Vg,{size:14})," ",te.name]},te.id))]}),
 (0,pe.jsx)("div",{className:"fill-menu-hint",children:"Neu"}),(0,pe.jsx)("button",{onClick:()=>{y(!1),Nn()},children:"+ Neue Vorlage"}),(0,pe.jsx)("button",{onClick:()=>{y(!1),Rt()},children:"+ Neuer \
-Ordner"}),(Q||q&&Le)&&(0,pe.jsx)("div",{className:"fill-menu-hint",children:"Aufr\xE4umen"}),Q&&(0,pe.jsxs)("button",{className:"mb-danger",onClick:()=>{y(!1),rf()},children:[(0,pe.jsx)(uu,{size:14}),
-" Vorlage l\xF6schen"]}),q&&Le&&(0,pe.jsxs)("button",{className:"mb-danger",onClick:()=>{y(!1),Hr()},title:"Setzt beide Standard-Muster auf den Stand des letzten Excel-Imports zur\xFCck",children:["\u27F2 \
+Ordner"}),(Q||Z&&Le)&&(0,pe.jsx)("div",{className:"fill-menu-hint",children:"Aufr\xE4umen"}),Q&&(0,pe.jsxs)("button",{className:"mb-danger",onClick:()=>{y(!1),rf()},children:[(0,pe.jsx)(uu,{size:14}),
+" Vorlage l\xF6schen"]}),Z&&Le&&(0,pe.jsxs)("button",{className:"mb-danger",onClick:()=>{y(!1),Hr()},title:"Setzt beide Standard-Muster auf den Stand des letzten Excel-Imports zur\xFCck",children:["\u27F2 \
 Auf Excel-Stand (",new Date(t.meta.built_at+"T12:00:00").toLocaleDateString("de-DE"),") zur\xFCcksetzen"]})]})]}),(0,pe.jsx)("button",{className:"btn primary",onClick:()=>Fo(!0),title:"Schichtprofile \
 in die kommenden Wochen schreiben (Panel mit Auswahl \xF6ffnet oben)",children:"Jahr ausrollen"}),(0,pe.jsxs)("span",{className:"mb-saved clickable",onClick:()=>eo(te=>!te),title:"Jeder Malstrich wird\
- sofort gespeichert und gesynct. Klick: \xC4nderungsprotokoll \xF6ffnen."+(q&&Le?" Die Standard-Muster weichen vom Excel-Import ab. 'Auf Excel-Stand zur\xFCcksetzen' steht im Mehr-Men\xFC.":""),children:[
+ sofort gespeichert und gesynct. Klick: \xC4nderungsprotokoll \xF6ffnen."+(Z&&Le?" Die Standard-Muster weichen vom Excel-Import ab. 'Auf Excel-Stand zur\xFCcksetzen' steht im Mehr-Men\xFC.":""),children:[
 (0,pe.jsx)(As,{size:14})," gespeichert",Qo&&(0,pe.jsxs)("em",{className:"vsaved-meta",children:[" ",Qo.name," \xB7 ",Qo.when]})]})]})}),(0,pe.jsxs)("div",{className:"toolbar mb-row2 no-print",children:[
 (0,pe.jsx)("span",{className:"toolbar-label",children:"Werkzeug"}),(0,pe.jsx)("span",{className:"mb-toolgroup",children:[{id:"1",label:Sr[1].label,dot:"#FF66FF"},{id:"2",label:Sr[2].label,dot:"#92D050"},
 {id:"3",label:Sr[3].label,dot:"#9900CC"},{id:"4",label:"Home Office",dot:"#0EA5E9"}].map(te=>{let ye=h===te.id;return(0,pe.jsxs)("button",{className:`mb-shift ${ye?"on":""}`,style:ye?{background:te.dot,
@@ -4692,7 +4695,7 @@ us ${h==="x"?"on":""}`,style:h==="x"?{background:"#6B7280",borderColor:"#6B7280"
 "span",{className:"mb-div"}),(0,pe.jsxs)("button",{className:`mb-tool ${h==="text"?"on":""}`,onClick:()=>v("text"),title:"Freitext in Zellen schreiben (Taste T). Zelle anklicken, Wort tippen, Enter. W\
 ird beim 'Mit Vorlage bef\xFCllen' mit in die Woche \xFCbernommen.",children:[(0,pe.jsx)(Ac,{size:14})," Text"]}),(0,pe.jsx)("button",{className:`mb-tool ${h==="erase"?"on":""}`,onClick:()=>v("erase"),
 title:"Radierer \xB7 Taste E",children:"\u232B Radierer"}),(0,pe.jsx)("span",{className:"mb-spacer"}),(0,pe.jsxs)("span",{className:"mb-hint",style:{background:"#f3f4f6",color:"#4b5563"},children:[(0,pe.jsx)(
-"span",{className:"dot",style:{background:"#4b5563"}}),h==="text"?"Zelle anklicken, Wort tippen, Enter, der Text wandert beim Bef\xFCllen mit in die Woche":q?`Standard-Muster f\xFCr ${f==="odd"?"unger\
+"span",{className:"dot",style:{background:"#4b5563"}}),h==="text"?"Zelle anklicken, Wort tippen, Enter, der Text wandert beim Bef\xFCllen mit in die Woche":Z?`Standard-Muster f\xFCr ${f==="odd"?"unger\
 ade":"gerade"} Kalenderwochen, wird beim "Mit Vorlage bef\xFCllen" im Wochenplaner angewendet.`:`Sondervorlage "${Q?.name??""}", im Wochenplaner \xFCber "Mit Vorlage bef\xFCllen \u25BE" auf eine beliebige KW anw\
 endbar.`]}),(0,pe.jsxs)("span",{className:"mb-zoom",title:"Zellgr\xF6\xDFe (gilt f\xFCr dieses Ger\xE4t, gemeinsam mit dem Wochenplaner) \xB7 Doppelklick auf die Zahl: 100 %",children:[(0,pe.jsx)("but\
 ton",{onClick:()=>G(Math.max(.6,Math.round((F-.1)*10)/10)),children:"\u2212"}),(0,pe.jsxs)("span",{className:"mb-zoomval",onDoubleClick:()=>G(1),children:[Math.round(F*100),"%"]}),(0,pe.jsx)("button",
@@ -4724,7 +4727,7 @@ ow sums-row-4",children:[(0,pe.jsx)("span",{children:te.name}),(0,pe.jsx)("span"
 span",{className:`num ${$t}`,children:dt===null?"\u2013":`${dt>0?"+":""}${Je(dt)}`})]},te.id)}),(()=>{let te=0,ye=0;for(let Ve of o){for(let dt=0;dt<6;dt++)te+=ga(re[Ve.id]?.[dt]);ye+=YI(Ve)??0}return(0,pe.jsxs)(
 "div",{className:"sums-row sums-row-4 sums-row-total",children:[(0,pe.jsx)("span",{children:"Gesamt"}),(0,pe.jsx)("span",{className:"num",children:Je(ye)}),(0,pe.jsx)("span",{className:"num",children:Je(
 te)}),(0,pe.jsx)("span",{className:"num",children:`${te-ye>0?"+":""}${Je(Math.round((te-ye)*100)/100)}`})]})})()]}),Qt&&(0,pe.jsxs)("aside",{className:"conflict-panel sums-panel no-print",children:[(0,pe.jsxs)(
-"div",{className:"conflict-head",children:[(0,pe.jsxs)("strong",{children:["\xC4nderungen: ",q?f==="odd"?"Ungerade KW":"Gerade KW":Q?.name??""]}),(0,pe.jsx)("button",{className:"btn small",onClick:()=>eo(
+"div",{className:"conflict-head",children:[(0,pe.jsxs)("strong",{children:["\xC4nderungen: ",Z?f==="odd"?"Ungerade KW":"Gerade KW":Q?.name??""]}),(0,pe.jsx)("button",{className:"btn small",onClick:()=>eo(
 !1),children:(0,pe.jsx)(mn,{size:14})})]}),Yr.length===0&&(0,pe.jsx)("p",{className:"settings-text",style:{margin:"6px 10px"},children:"Noch keine Eintr\xE4ge, das Protokoll zeichnet ab jetzt auf."}),
 Yr.map(te=>{let ye=new Date(te.at),Ve=`${ye.toLocaleDateString("de-DE",{day:"2-digit",month:"2-digit"})} ${ye.toLocaleTimeString("de-DE",{hour:"2-digit",minute:"2-digit"})}`,dt=te.kind==="reset"?"Auf \
 Excel-Stand zur\xFCckgesetzt":`${Pt(te.emp)} \xB7 ${Qn[te.day??0]}${te.kind==="text"?" \xB7 Text":""}`;return(0,pe.jsxs)("div",{className:"patlog-row",children:[(0,pe.jsx)("span",{className:"patlog-wh\
@@ -4944,8 +4947,8 @@ hi=>hi.id!==Gt.id),...ir])}else{rr();let ir=[...Tt,{id:`abs_${Date.now()}_${ie}`
 ()=>{if(!Pt)return[];let z=new Date(Pt.monday+"T12:00:00");z.setDate(z.getDate()+6);let ie=z.toISOString().slice(0,10);return X.loadHourCorrections().filter(ve=>ve.date>=Pt.monday&&ve.date<=ie)},[Pt,Ct]),
 W=(0,qe.useMemo)(()=>{let z={};if(!Pt)return z;let ie=new Date(Pt.monday+"T12:00:00");for(let ve of ar){let st=Math.round((new Date(ve.date+"T12:00:00").getTime()-ie.getTime())/864e5);(z[ve.employeeId]??=
 {})[st]=(z[ve.employeeId]?.[st]??0)+ve.hours}return z},[ar,Pt]),oe=(0,qe.useMemo)(()=>{let z={};for(let ie of hr){let ve=Ns(ie,o,l[ie.id],ge[ie.id],Qo[ie.id],Zr[ie.id],0,_n,co[ie.id]);z[ie.id]=ve.perDay.
-map((st,rt)=>{let Tt=ga(l[ie.id]?.[rt]);return Math.max(0,Math.round(((st??0)-Tt)*100)/100)})}return z},[hr,o,l,ge,Qo,Zr]),[Y,q]=(0,qe.useState)(null),[Q,re]=(0,qe.useState)(null),[_e,Le]=(0,qe.useState)(
-{hours:"",category:"ueberstunde",reason:""}),Ee=(0,qe.useCallback)((z,ie)=>{Le({hours:"",category:"ueberstunde",reason:""}),q({empId:z,dayIdx:ie})},[]),Re=(0,qe.useMemo)(()=>TI(t,o),[t,o]),Me=(0,qe.useMemo)(
+map((st,rt)=>{let Tt=ga(l[ie.id]?.[rt]);return Math.max(0,Math.round(((st??0)-Tt)*100)/100)})}return z},[hr,o,l,ge,Qo,Zr]),[Y,Z]=(0,qe.useState)(null),[Q,re]=(0,qe.useState)(null),[_e,Le]=(0,qe.useState)(
+{hours:"",category:"ueberstunde",reason:""}),Ee=(0,qe.useCallback)((z,ie)=>{Le({hours:"",category:"ueberstunde",reason:""}),Z({empId:z,dayIdx:ie})},[]),Re=(0,qe.useMemo)(()=>TI(t,o),[t,o]),Me=(0,qe.useMemo)(
 ()=>CI(t,o),[t,o]),Ye=(0,qe.useMemo)(()=>X.loadBranches(),[]),nt=(0,qe.useMemo)(()=>X.loadSpecialDays(),[]),vt=(0,qe.useMemo)(()=>Array.from({length:7},(z,ie)=>Hq(Pt.monday,ie)),[Pt.monday]),Qe=(0,qe.useMemo)(
 ()=>{let z=[];for(let ie=0;ie<7;ie++)z.push({aa:Cu(Ye,"AA",ie,vt[ie],nt).map(ve=>!ve),mc:Cu(Ye,"MC",ie,vt[ie],nt).map(ve=>!ve)});return z},[Ye,vt,nt]),O=(0,qe.useMemo)(()=>{let z={};return vt.forEach(
 (ie,ve)=>{let st=Cx(nt,ie);st&&(z[ve]={name:st.name,label:Yp(st)})}),z},[nt,vt]),[me,Ce]=(0,qe.useState)(0),[ct,at]=(0,qe.useState)(0),Nt=(0,qe.useMemo)(()=>X.loadWeekFixes(),[ct]),Xt=z=>Nt[wr(o)]?.[z],
@@ -5135,7 +5138,7 @@ date===ve),Tt=()=>{let ht=Number(_e.hours.replace(",","."));if(!Number.isFinite(
 category,reason:_e.reason.trim(),createdAt:new Date().toISOString(),by:jr()?.email??"lokal"}]),At(ir=>ir+1),Le({hours:"",category:"ueberstunde",reason:""})},Gt=async ht=>{await Ht("Diese Korrektur l\xF6s\
 chen, auf allen Ger\xE4ten?",{title:"Korrektur l\xF6schen",ok:"L\xF6schen",danger:!0})&&(X.saveHourCorrections(X.loadHourCorrections().filter(ir=>ir.id!==ht)),At(ir=>ir+1))},rr=async()=>{mB(_e)&&!await Ht(
 "Die getippte Korrektur ist noch nicht eingetragen.",{title:"Korrektur verwerfen?",ok:"Verwerfen und schlie\xDFen",cancel:"Weiter bearbeiten",danger:!0})||(Le({hours:"",category:"ueberstunde",reason:""}),
-q(null))};return(0,be.jsx)("div",{className:"modal-backdrop",onClick:rr,children:(0,be.jsxs)("div",{className:"modal corr-modal",onClick:ht=>ht.stopPropagation(),children:[(0,be.jsxs)("h3",{children:[
+Z(null))};return(0,be.jsx)("div",{className:"modal-backdrop",onClick:rr,children:(0,be.jsxs)("div",{className:"modal corr-modal",onClick:ht=>ht.stopPropagation(),children:[(0,be.jsxs)("h3",{children:[
 "Stunden korrigieren: ",z.name," \xB7 ",ao(Y.dayIdx)," ",ie.toLocaleDateString("de-DE",{day:"2-digit",month:"2-digit"})]}),(0,be.jsxs)("p",{className:"modal-sub",children:["Geplant: ",st.toLocaleString(
 "de-DE")," h. Korrekturen flie\xDFen in Wochensumme, Auswertung und Exporte, die geplanten Zeiten bleiben unver\xE4ndert."]}),(()=>{let ht=Zr[Y.empId]?.[Y.dayIdx],ir=oe[Y.empId]?.[Y.dayIdx]??0;return ht?
 (0,be.jsxs)("div",{className:"login-msg",style:{marginBottom:10},children:[(0,be.jsx)(si,{name:"warnung",inline:!0})," An diesem Tag ist bereits"," ",(0,be.jsx)("strong",{children:nr[ht]?.label??ht}),
@@ -5656,87 +5659,87 @@ length;N<B;)R=R>>>8^r[(R^k.charCodeAt(N++))&255];return~R}function S(k,A){for(va
 h[k[B++]]^p[k[B++]]^d[k[B++]]^f[k[B++]]^c[k[B++]]^l[k[B++]]^s[k[B++]]^i[k[B++]]^a[k[B++]]^r[k[B++]];for(N+=15;B<N;)R=R>>>8^r[(R^k[B++])&255];return~R}function E(k,A){for(var R=A^-1,N=0,B=k.length,D=0,
 P=0;N<B;)D=k.charCodeAt(N++),D<128?R=R>>>8^r[(R^D)&255]:D<2048?(R=R>>>8^r[(R^(192|D>>6&31))&255],R=R>>>8^r[(R^(128|D&63))&255]):D>=55296&&D<57344?(D=(D&1023)+64,P=k.charCodeAt(N++)&1023,R=R>>>8^r[(R^(240|
 D>>8&7))&255],R=R>>>8^r[(R^(128|D>>2&63))&255],R=R>>>8^r[(R^(128|P>>6&15|(D&3)<<4))&255],R=R>>>8^r[(R^(128|P&63))&255]):(R=R>>>8^r[(R^(224|D>>12&15))&255],R=R>>>8^r[(R^(128|D>>6&63))&255],R=R>>>8^r[(R^
-(128|D&63))&255]);return~R}return e.table=r,e.bstr=I,e.buf=S,e.str=E,e}(),No=function(){var t={};t.version="1.2.1";function r(W,oe){for(var Y=W.split("/"),q=oe.split("/"),Q=0,re=0,_e=Math.min(Y.length,
-q.length);Q<_e;++Q){if(re=Y[Q].length-q[Q].length)return re;if(Y[Q]!=q[Q])return Y[Q]<q[Q]?-1:1}return Y.length-q.length}function o(W){if(W.charAt(W.length-1)=="/")return W.slice(0,-1).indexOf("/")===
+(128|D&63))&255]);return~R}return e.table=r,e.bstr=I,e.buf=S,e.str=E,e}(),No=function(){var t={};t.version="1.2.1";function r(W,oe){for(var Y=W.split("/"),Z=oe.split("/"),Q=0,re=0,_e=Math.min(Y.length,
+Z.length);Q<_e;++Q){if(re=Y[Q].length-Z[Q].length)return re;if(Y[Q]!=Z[Q])return Y[Q]<Z[Q]?-1:1}return Y.length-Z.length}function o(W){if(W.charAt(W.length-1)=="/")return W.slice(0,-1).indexOf("/")===
 -1?W:o(W.slice(0,-1));var oe=W.lastIndexOf("/");return oe===-1?W:W.slice(0,oe+1)}function n(W){if(W.charAt(W.length-1)=="/")return n(W.slice(0,-1));var oe=W.lastIndexOf("/");return oe===-1?W:W.slice(oe+
-1)}function a(W,oe){typeof oe=="string"&&(oe=new Date(oe));var Y=oe.getHours();Y=Y<<6|oe.getMinutes(),Y=Y<<5|oe.getSeconds()>>>1,W.write_shift(2,Y);var q=oe.getFullYear()-1980;q=q<<4|oe.getMonth()+1,q=
-q<<5|oe.getDate(),W.write_shift(2,q)}function i(W){var oe=W.read_shift(2)&65535,Y=W.read_shift(2)&65535,q=new Date,Q=Y&31;Y>>>=5;var re=Y&15;Y>>>=4,q.setMilliseconds(0),q.setFullYear(Y+1980),q.setMonth(
-re-1),q.setDate(Q);var _e=oe&31;oe>>>=5;var Le=oe&63;return oe>>>=6,q.setHours(oe),q.setMinutes(Le),q.setSeconds(_e<<1),q}function s(W){ts(W,0);for(var oe={},Y=0;W.l<=W.length-4;){var q=W.read_shift(2),
-Q=W.read_shift(2),re=W.l+Q,_e={};switch(q){case 21589:Y=W.read_shift(1),Y&1&&(_e.mtime=W.read_shift(4)),Q>5&&(Y&2&&(_e.atime=W.read_shift(4)),Y&4&&(_e.ctime=W.read_shift(4))),_e.mtime&&(_e.mt=new Date(
-_e.mtime*1e3));break}W.l=re,oe[q]=_e}return oe}var l;function c(){return l||(l={})}function f(W,oe){if(W[0]==80&&W[1]==75)return Fo(W,oe);if((W[0]|32)==109&&(W[1]|32)==105)return ae(W,oe);if(W.length<
-512)throw new Error("CFB file size "+W.length+" < 512");var Y=3,q=512,Q=0,re=0,_e=0,Le=0,Ee=0,Re=[],Me=W.slice(0,512);ts(Me,0);var Ye=d(Me);switch(Y=Ye[0],Y){case 3:q=512;break;case 4:q=4096;break;case 0:
-if(Ye[1]==0)return Fo(W,oe);default:throw new Error("Major Version: Expected 3 or 4 saw "+Y)}q!==512&&(Me=W.slice(0,q),ts(Me,28));var nt=W.slice(0,q);p(Me,Y);var vt=Me.read_shift(4,"i");if(Y===3&&vt!==
+1)}function a(W,oe){typeof oe=="string"&&(oe=new Date(oe));var Y=oe.getHours();Y=Y<<6|oe.getMinutes(),Y=Y<<5|oe.getSeconds()>>>1,W.write_shift(2,Y);var Z=oe.getFullYear()-1980;Z=Z<<4|oe.getMonth()+1,Z=
+Z<<5|oe.getDate(),W.write_shift(2,Z)}function i(W){var oe=W.read_shift(2)&65535,Y=W.read_shift(2)&65535,Z=new Date,Q=Y&31;Y>>>=5;var re=Y&15;Y>>>=4,Z.setMilliseconds(0),Z.setFullYear(Y+1980),Z.setMonth(
+re-1),Z.setDate(Q);var _e=oe&31;oe>>>=5;var Le=oe&63;return oe>>>=6,Z.setHours(oe),Z.setMinutes(Le),Z.setSeconds(_e<<1),Z}function s(W){ts(W,0);for(var oe={},Y=0;W.l<=W.length-4;){var Z=W.read_shift(2),
+Q=W.read_shift(2),re=W.l+Q,_e={};switch(Z){case 21589:Y=W.read_shift(1),Y&1&&(_e.mtime=W.read_shift(4)),Q>5&&(Y&2&&(_e.atime=W.read_shift(4)),Y&4&&(_e.ctime=W.read_shift(4))),_e.mtime&&(_e.mt=new Date(
+_e.mtime*1e3));break}W.l=re,oe[Z]=_e}return oe}var l;function c(){return l||(l={})}function f(W,oe){if(W[0]==80&&W[1]==75)return Fo(W,oe);if((W[0]|32)==109&&(W[1]|32)==105)return ae(W,oe);if(W.length<
+512)throw new Error("CFB file size "+W.length+" < 512");var Y=3,Z=512,Q=0,re=0,_e=0,Le=0,Ee=0,Re=[],Me=W.slice(0,512);ts(Me,0);var Ye=d(Me);switch(Y=Ye[0],Y){case 3:Z=512;break;case 4:Z=4096;break;case 0:
+if(Ye[1]==0)return Fo(W,oe);default:throw new Error("Major Version: Expected 3 or 4 saw "+Y)}Z!==512&&(Me=W.slice(0,Z),ts(Me,28));var nt=W.slice(0,Z);p(Me,Y);var vt=Me.read_shift(4,"i");if(Y===3&&vt!==
 0)throw new Error("# Directory Sectors: Expected 0 saw "+vt);Me.l+=4,_e=Me.read_shift(4,"i"),Me.l+=4,Me.chk("00100000","Mini Stream Cutoff Size: "),Le=Me.read_shift(4,"i"),Q=Me.read_shift(4,"i"),Ee=Me.
-read_shift(4,"i"),re=Me.read_shift(4,"i");for(var Qe=-1,O=0;O<109&&(Qe=Me.read_shift(4,"i"),!(Qe<0));++O)Re[O]=Qe;var me=h(W,q);x(Ee,re,me,q,Re);var Ce=y(me,_e,Re,q);Ce[_e].name="!Directory",Q>0&&Le!==
-P&&(Ce[Le].name="!MiniFAT"),Ce[Re[0]].name="!FAT",Ce.fat_addrs=Re,Ce.ssz=q;var ct={},at=[],Nt=[],Xt=[];w(_e,Ce,me,at,Q,ct,Nt,Le),v(Nt,Xt,at),at.shift();var pr={FileIndex:Nt,FullPaths:Xt};return oe&&oe.
+read_shift(4,"i"),re=Me.read_shift(4,"i");for(var Qe=-1,O=0;O<109&&(Qe=Me.read_shift(4,"i"),!(Qe<0));++O)Re[O]=Qe;var me=h(W,Z);x(Ee,re,me,Z,Re);var Ce=y(me,_e,Re,Z);Ce[_e].name="!Directory",Q>0&&Le!==
+P&&(Ce[Le].name="!MiniFAT"),Ce[Re[0]].name="!FAT",Ce.fat_addrs=Re,Ce.ssz=Z;var ct={},at=[],Nt=[],Xt=[];w(_e,Ce,me,at,Q,ct,Nt,Le),v(Nt,Xt,at),at.shift();var pr={FileIndex:Nt,FullPaths:Xt};return oe&&oe.
 raw&&(pr.raw={header:nt,sectors:me}),pr}function d(W){if(W[W.l]==80&&W[W.l+1]==75)return[0,0];W.chk(L,"Header Signature: "),W.l+=16;var oe=W.read_shift(2,"u");return[W.read_shift(2,"u"),oe]}function p(W,oe){
 var Y=9;switch(W.l+=2,Y=W.read_shift(2)){case 9:if(oe!=3)throw new Error("Sector Shift: Expected 9 saw "+Y);break;case 12:if(oe!=4)throw new Error("Sector Shift: Expected 12 saw "+Y);break;default:throw new Error(
-"Sector Shift: Expected 9 or 12 saw "+Y)}W.chk("0600","Mini Sector Shift: "),W.chk("000000000000","Reserved: ")}function h(W,oe){for(var Y=Math.ceil(W.length/oe)-1,q=[],Q=1;Q<Y;++Q)q[Q-1]=W.slice(Q*oe,
-(Q+1)*oe);return q[Y-1]=W.slice(Y*oe),q}function v(W,oe,Y){for(var q=0,Q=0,re=0,_e=0,Le=0,Ee=Y.length,Re=[],Me=[];q<Ee;++q)Re[q]=Me[q]=q,oe[q]=Y[q];for(;Le<Me.length;++Le)q=Me[Le],Q=W[q].L,re=W[q].R,_e=
-W[q].C,Re[q]===q&&(Q!==-1&&Re[Q]!==Q&&(Re[q]=Re[Q]),re!==-1&&Re[re]!==re&&(Re[q]=Re[re])),_e!==-1&&(Re[_e]=q),Q!==-1&&q!=Re[q]&&(Re[Q]=Re[q],Me.lastIndexOf(Q)<Le&&Me.push(Q)),re!==-1&&q!=Re[q]&&(Re[re]=
-Re[q],Me.lastIndexOf(re)<Le&&Me.push(re));for(q=1;q<Ee;++q)Re[q]===q&&(re!==-1&&Re[re]!==re?Re[q]=Re[re]:Q!==-1&&Re[Q]!==Q&&(Re[q]=Re[Q]));for(q=1;q<Ee;++q)if(W[q].type!==0){if(Le=q,Le!=Re[Le])do Le=Re[Le],
-oe[q]=oe[Le]+"/"+oe[q];while(Le!==0&&Re[Le]!==-1&&Le!=Re[Le]);Re[q]=-1}for(oe[0]+="/",q=1;q<Ee;++q)W[q].type!==2&&(oe[q]+="/")}function g(W,oe,Y){for(var q=W.start,Q=W.size,re=[],_e=q;Y&&Q>0&&_e>=0;)re.
-push(oe.slice(_e*D,_e*D+D)),Q-=D,_e=Hu(Y,_e*4);return re.length===0?Ge(0):Ia(re).slice(0,W.size)}function x(W,oe,Y,q,Q){var re=P;if(W===P){if(oe!==0)throw new Error("DIFAT chain shorter than expected")}else if(W!==
--1){var _e=Y[W],Le=(q>>>2)-1;if(!_e)return;for(var Ee=0;Ee<Le&&(re=Hu(_e,Ee*4))!==P;++Ee)Q.push(re);x(Hu(_e,q-4),oe-1,Y,q,Q)}}function b(W,oe,Y,q,Q){var re=[],_e=[];Q||(Q=[]);var Le=q-1,Ee=0,Re=0;for(Ee=
-oe;Ee>=0;){Q[Ee]=!0,re[re.length]=Ee,_e.push(W[Ee]);var Me=Y[Math.floor(Ee*4/q)];if(Re=Ee*4&Le,q<4+Re)throw new Error("FAT boundary crossed: "+Ee+" 4 "+q);if(!W[Me])break;Ee=Hu(W[Me],Re)}return{nodes:re,
-data:D7([_e])}}function y(W,oe,Y,q){var Q=W.length,re=[],_e=[],Le=[],Ee=[],Re=q-1,Me=0,Ye=0,nt=0,vt=0;for(Me=0;Me<Q;++Me)if(Le=[],nt=Me+oe,nt>=Q&&(nt-=Q),!_e[nt]){Ee=[];var Qe=[];for(Ye=nt;Ye>=0;){Qe[Ye]=
-!0,_e[Ye]=!0,Le[Le.length]=Ye,Ee.push(W[Ye]);var O=Y[Math.floor(Ye*4/q)];if(vt=Ye*4&Re,q<4+vt)throw new Error("FAT boundary crossed: "+Ye+" 4 "+q);if(!W[O]||(Ye=Hu(W[O],vt),Qe[Ye]))break}re[nt]={nodes:Le,
-data:D7([Ee])}}return re}function w(W,oe,Y,q,Q,re,_e,Le){for(var Ee=0,Re=q.length?2:0,Me=oe[W].data,Ye=0,nt=0,vt;Ye<Me.length;Ye+=128){var Qe=Me.slice(Ye,Ye+128);ts(Qe,64),nt=Qe.read_shift(2),vt=Rk(Qe,
-0,nt-Re),q.push(vt);var O={name:vt,type:Qe.read_shift(1),color:Qe.read_shift(1),L:Qe.read_shift(4,"i"),R:Qe.read_shift(4,"i"),C:Qe.read_shift(4,"i"),clsid:Qe.read_shift(16),state:Qe.read_shift(4,"i"),
+"Sector Shift: Expected 9 or 12 saw "+Y)}W.chk("0600","Mini Sector Shift: "),W.chk("000000000000","Reserved: ")}function h(W,oe){for(var Y=Math.ceil(W.length/oe)-1,Z=[],Q=1;Q<Y;++Q)Z[Q-1]=W.slice(Q*oe,
+(Q+1)*oe);return Z[Y-1]=W.slice(Y*oe),Z}function v(W,oe,Y){for(var Z=0,Q=0,re=0,_e=0,Le=0,Ee=Y.length,Re=[],Me=[];Z<Ee;++Z)Re[Z]=Me[Z]=Z,oe[Z]=Y[Z];for(;Le<Me.length;++Le)Z=Me[Le],Q=W[Z].L,re=W[Z].R,_e=
+W[Z].C,Re[Z]===Z&&(Q!==-1&&Re[Q]!==Q&&(Re[Z]=Re[Q]),re!==-1&&Re[re]!==re&&(Re[Z]=Re[re])),_e!==-1&&(Re[_e]=Z),Q!==-1&&Z!=Re[Z]&&(Re[Q]=Re[Z],Me.lastIndexOf(Q)<Le&&Me.push(Q)),re!==-1&&Z!=Re[Z]&&(Re[re]=
+Re[Z],Me.lastIndexOf(re)<Le&&Me.push(re));for(Z=1;Z<Ee;++Z)Re[Z]===Z&&(re!==-1&&Re[re]!==re?Re[Z]=Re[re]:Q!==-1&&Re[Q]!==Q&&(Re[Z]=Re[Q]));for(Z=1;Z<Ee;++Z)if(W[Z].type!==0){if(Le=Z,Le!=Re[Le])do Le=Re[Le],
+oe[Z]=oe[Le]+"/"+oe[Z];while(Le!==0&&Re[Le]!==-1&&Le!=Re[Le]);Re[Z]=-1}for(oe[0]+="/",Z=1;Z<Ee;++Z)W[Z].type!==2&&(oe[Z]+="/")}function g(W,oe,Y){for(var Z=W.start,Q=W.size,re=[],_e=Z;Y&&Q>0&&_e>=0;)re.
+push(oe.slice(_e*D,_e*D+D)),Q-=D,_e=Hu(Y,_e*4);return re.length===0?Ge(0):Ia(re).slice(0,W.size)}function x(W,oe,Y,Z,Q){var re=P;if(W===P){if(oe!==0)throw new Error("DIFAT chain shorter than expected")}else if(W!==
+-1){var _e=Y[W],Le=(Z>>>2)-1;if(!_e)return;for(var Ee=0;Ee<Le&&(re=Hu(_e,Ee*4))!==P;++Ee)Q.push(re);x(Hu(_e,Z-4),oe-1,Y,Z,Q)}}function b(W,oe,Y,Z,Q){var re=[],_e=[];Q||(Q=[]);var Le=Z-1,Ee=0,Re=0;for(Ee=
+oe;Ee>=0;){Q[Ee]=!0,re[re.length]=Ee,_e.push(W[Ee]);var Me=Y[Math.floor(Ee*4/Z)];if(Re=Ee*4&Le,Z<4+Re)throw new Error("FAT boundary crossed: "+Ee+" 4 "+Z);if(!W[Me])break;Ee=Hu(W[Me],Re)}return{nodes:re,
+data:D7([_e])}}function y(W,oe,Y,Z){var Q=W.length,re=[],_e=[],Le=[],Ee=[],Re=Z-1,Me=0,Ye=0,nt=0,vt=0;for(Me=0;Me<Q;++Me)if(Le=[],nt=Me+oe,nt>=Q&&(nt-=Q),!_e[nt]){Ee=[];var Qe=[];for(Ye=nt;Ye>=0;){Qe[Ye]=
+!0,_e[Ye]=!0,Le[Le.length]=Ye,Ee.push(W[Ye]);var O=Y[Math.floor(Ye*4/Z)];if(vt=Ye*4&Re,Z<4+vt)throw new Error("FAT boundary crossed: "+Ye+" 4 "+Z);if(!W[O]||(Ye=Hu(W[O],vt),Qe[Ye]))break}re[nt]={nodes:Le,
+data:D7([Ee])}}return re}function w(W,oe,Y,Z,Q,re,_e,Le){for(var Ee=0,Re=Z.length?2:0,Me=oe[W].data,Ye=0,nt=0,vt;Ye<Me.length;Ye+=128){var Qe=Me.slice(Ye,Ye+128);ts(Qe,64),nt=Qe.read_shift(2),vt=Rk(Qe,
+0,nt-Re),Z.push(vt);var O={name:vt,type:Qe.read_shift(1),color:Qe.read_shift(1),L:Qe.read_shift(4,"i"),R:Qe.read_shift(4,"i"),C:Qe.read_shift(4,"i"),clsid:Qe.read_shift(16),state:Qe.read_shift(4,"i"),
 start:0,size:0},me=Qe.read_shift(2)+Qe.read_shift(2)+Qe.read_shift(2)+Qe.read_shift(2);me!==0&&(O.ct=I(Qe,Qe.l-8));var Ce=Qe.read_shift(2)+Qe.read_shift(2)+Qe.read_shift(2)+Qe.read_shift(2);Ce!==0&&(O.
 mt=I(Qe,Qe.l-8)),O.start=Qe.read_shift(4,"i"),O.size=Qe.read_shift(4,"i"),O.size<0&&O.start<0&&(O.size=O.type=0,O.start=P,O.name=""),O.type===5?(Ee=O.start,Q>0&&Ee!==P&&(oe[Ee].name="!StreamData")):O.
 size>=4096?(O.storage="fat",oe[O.start]===void 0&&(oe[O.start]=b(Y,O.start,oe.fat_addrs,oe.ssz)),oe[O.start].name=O.name,O.content=oe[O.start].data.slice(0,O.size)):(O.storage="minifat",O.size<0?O.size=
 0:Ee!==P&&O.start!==P&&oe[Ee]&&(O.content=g(O,oe[Ee].data,(oe[Le]||{}).data))),O.content&&ts(O.content,0),re[vt]=O,_e.push(O)}}function I(W,oe){return new Date((oa(W,oe+4)/1e7*Math.pow(2,32)+oa(W,oe)/
 1e7-11644473600)*1e3)}function S(W,oe){return c(),f(l.readFileSync(W),oe)}function E(W,oe){var Y=oe&&oe.type;switch(Y||ho&&Buffer.isBuffer(W)&&(Y="buffer"),Y||"base64"){case"file":return S(W,oe);case"\
-base64":return f(ul(Qc(W)),oe);case"binary":return f(ul(W),oe)}return f(W,oe)}function k(W,oe){var Y=oe||{},q=Y.root||"Root Entry";if(W.FullPaths||(W.FullPaths=[]),W.FileIndex||(W.FileIndex=[]),W.FullPaths.
-length!==W.FileIndex.length)throw new Error("inconsistent CFB structure");W.FullPaths.length===0&&(W.FullPaths[0]=q+"/",W.FileIndex[0]={name:q,type:5}),Y.CLSID&&(W.FileIndex[0].clsid=Y.CLSID),A(W)}function A(W){
+base64":return f(ul(Qc(W)),oe);case"binary":return f(ul(W),oe)}return f(W,oe)}function k(W,oe){var Y=oe||{},Z=Y.root||"Root Entry";if(W.FullPaths||(W.FullPaths=[]),W.FileIndex||(W.FileIndex=[]),W.FullPaths.
+length!==W.FileIndex.length)throw new Error("inconsistent CFB structure");W.FullPaths.length===0&&(W.FullPaths[0]=Z+"/",W.FileIndex[0]={name:Z,type:5}),Y.CLSID&&(W.FileIndex[0].clsid=Y.CLSID),A(W)}function A(W){
 var oe="Sh33tJ5";if(!No.find(W,"/"+oe)){var Y=Ge(4);Y[0]=55,Y[1]=Y[3]=50,Y[2]=54,W.FileIndex.push({name:oe,type:2,content:Y,size:4,L:69,R:69,C:69}),W.FullPaths.push(W.FullPaths[0]+oe),R(W)}}function R(W,oe){
-k(W);for(var Y=!1,q=!1,Q=W.FullPaths.length-1;Q>=0;--Q){var re=W.FileIndex[Q];switch(re.type){case 0:q?Y=!0:(W.FileIndex.pop(),W.FullPaths.pop());break;case 1:case 2:case 5:q=!0,isNaN(re.R*re.L*re.C)&&
+k(W);for(var Y=!1,Z=!1,Q=W.FullPaths.length-1;Q>=0;--Q){var re=W.FileIndex[Q];switch(re.type){case 0:Z?Y=!0:(W.FileIndex.pop(),W.FullPaths.pop());break;case 1:case 2:case 5:Z=!0,isNaN(re.R*re.L*re.C)&&
 (Y=!0),re.R>-1&&re.L>-1&&re.R==re.L&&(Y=!0);break;default:Y=!0;break}}if(!(!Y&&!oe)){var _e=new Date(1987,1,19),Le=0,Ee=Object.create?Object.create(null):{},Re=[];for(Q=0;Q<W.FullPaths.length;++Q)Ee[W.
-FullPaths[Q]]=!0,W.FileIndex[Q].type!==0&&Re.push([W.FullPaths[Q],W.FileIndex[Q]]);for(Q=0;Q<Re.length;++Q){var Me=o(Re[Q][0]);q=Ee[Me],q||(Re.push([Me,{name:n(Me).replace("/",""),type:1,clsid:H,ct:_e,
+FullPaths[Q]]=!0,W.FileIndex[Q].type!==0&&Re.push([W.FullPaths[Q],W.FileIndex[Q]]);for(Q=0;Q<Re.length;++Q){var Me=o(Re[Q][0]);Z=Ee[Me],Z||(Re.push([Me,{name:n(Me).replace("/",""),type:1,clsid:H,ct:_e,
 mt:_e,content:null}]),Ee[Me]=!0)}for(Re.sort(function(vt,Qe){return r(vt[0],Qe[0])}),W.FullPaths=[],W.FileIndex=[],Q=0;Q<Re.length;++Q)W.FullPaths[Q]=Re[Q][0],W.FileIndex[Q]=Re[Q][1];for(Q=0;Q<Re.length;++Q){
 var Ye=W.FileIndex[Q],nt=W.FullPaths[Q];if(Ye.name=n(nt).replace("/",""),Ye.L=Ye.R=Ye.C=-(Ye.color=1),Ye.size=Ye.content?Ye.content.length:0,Ye.start=0,Ye.clsid=Ye.clsid||H,Q===0)Ye.C=Re.length>1?1:-1,
 Ye.size=0,Ye.type=5;else if(nt.slice(-1)=="/"){for(Le=Q+1;Le<Re.length&&o(W.FullPaths[Le])!=nt;++Le);for(Ye.C=Le>=Re.length?-1:Le,Le=Q+1;Le<Re.length&&o(W.FullPaths[Le])!=o(nt);++Le);Ye.R=Le>=Re.length?
--1:Le,Ye.type=1}else o(W.FullPaths[Q+1]||"")==o(nt)&&(Ye.R=Q+1),Ye.type=2}}}function N(W,oe){var Y=oe||{};if(Y.fileType=="mad")return je(W,Y);switch(R(W),Y.fileType){case"zip":return Zr(W,Y)}var q=function(vt){
+-1:Le,Ye.type=1}else o(W.FullPaths[Q+1]||"")==o(nt)&&(Ye.R=Q+1),Ye.type=2}}}function N(W,oe){var Y=oe||{};if(Y.fileType=="mad")return je(W,Y);switch(R(W),Y.fileType){case"zip":return Zr(W,Y)}var Z=function(vt){
 for(var Qe=0,O=0,me=0;me<vt.FileIndex.length;++me){var Ce=vt.FileIndex[me];if(Ce.content){var ct=Ce.content.length;ct>0&&(ct<4096?Qe+=ct+63>>6:O+=ct+511>>9)}}for(var at=vt.FullPaths.length+3>>2,Nt=Qe+
 7>>3,Xt=Qe+127>>7,pr=Nt+O+at+Xt,le=pr+127>>7,Dt=le<=109?0:Math.ceil((le-109)/127);pr+le+Dt+127>>7>le;)Dt=++le<=109?0:Math.ceil((le-109)/127);var It=[1,Dt,le,Xt,at,O,Qe,0];return vt.FileIndex[0].size=Qe<<
-6,It[7]=(vt.FileIndex[0].start=It[0]+It[1]+It[2]+It[3]+It[4]+It[5])+(It[6]+7>>3),It}(W),Q=Ge(q[7]<<9),re=0,_e=0;{for(re=0;re<8;++re)Q.write_shift(1,F[re]);for(re=0;re<8;++re)Q.write_shift(2,0);for(Q.write_shift(
-2,62),Q.write_shift(2,3),Q.write_shift(2,65534),Q.write_shift(2,9),Q.write_shift(2,6),re=0;re<3;++re)Q.write_shift(2,0);for(Q.write_shift(4,0),Q.write_shift(4,q[2]),Q.write_shift(4,q[0]+q[1]+q[2]+q[3]-
-1),Q.write_shift(4,0),Q.write_shift(4,4096),Q.write_shift(4,q[3]?q[0]+q[1]+q[2]-1:P),Q.write_shift(4,q[3]),Q.write_shift(-4,q[1]?q[0]-1:P),Q.write_shift(4,q[1]),re=0;re<109;++re)Q.write_shift(-4,re<q[2]?
-q[1]+re:-1)}if(q[1])for(_e=0;_e<q[1];++_e){for(;re<236+_e*127;++re)Q.write_shift(-4,re<q[2]?q[1]+re:-1);Q.write_shift(-4,_e===q[1]-1?P:_e+1)}var Le=function(vt){for(_e+=vt;re<_e-1;++re)Q.write_shift(-4,
-re+1);vt&&(++re,Q.write_shift(-4,P))};for(_e=re=0,_e+=q[1];re<_e;++re)Q.write_shift(-4,G.DIFSECT);for(_e+=q[2];re<_e;++re)Q.write_shift(-4,G.FATSECT);Le(q[3]),Le(q[4]);for(var Ee=0,Re=0,Me=W.FileIndex[0];Ee<
-W.FileIndex.length;++Ee)Me=W.FileIndex[Ee],Me.content&&(Re=Me.content.length,!(Re<4096)&&(Me.start=_e,Le(Re+511>>9)));for(Le(q[6]+7>>3);Q.l&511;)Q.write_shift(-4,G.ENDOFCHAIN);for(_e=re=0,Ee=0;Ee<W.FileIndex.
-length;++Ee)Me=W.FileIndex[Ee],Me.content&&(Re=Me.content.length,!(!Re||Re>=4096)&&(Me.start=_e,Le(Re+63>>6)));for(;Q.l&511;)Q.write_shift(-4,G.ENDOFCHAIN);for(re=0;re<q[4]<<2;++re){var Ye=W.FullPaths[re];
+6,It[7]=(vt.FileIndex[0].start=It[0]+It[1]+It[2]+It[3]+It[4]+It[5])+(It[6]+7>>3),It}(W),Q=Ge(Z[7]<<9),re=0,_e=0;{for(re=0;re<8;++re)Q.write_shift(1,F[re]);for(re=0;re<8;++re)Q.write_shift(2,0);for(Q.write_shift(
+2,62),Q.write_shift(2,3),Q.write_shift(2,65534),Q.write_shift(2,9),Q.write_shift(2,6),re=0;re<3;++re)Q.write_shift(2,0);for(Q.write_shift(4,0),Q.write_shift(4,Z[2]),Q.write_shift(4,Z[0]+Z[1]+Z[2]+Z[3]-
+1),Q.write_shift(4,0),Q.write_shift(4,4096),Q.write_shift(4,Z[3]?Z[0]+Z[1]+Z[2]-1:P),Q.write_shift(4,Z[3]),Q.write_shift(-4,Z[1]?Z[0]-1:P),Q.write_shift(4,Z[1]),re=0;re<109;++re)Q.write_shift(-4,re<Z[2]?
+Z[1]+re:-1)}if(Z[1])for(_e=0;_e<Z[1];++_e){for(;re<236+_e*127;++re)Q.write_shift(-4,re<Z[2]?Z[1]+re:-1);Q.write_shift(-4,_e===Z[1]-1?P:_e+1)}var Le=function(vt){for(_e+=vt;re<_e-1;++re)Q.write_shift(-4,
+re+1);vt&&(++re,Q.write_shift(-4,P))};for(_e=re=0,_e+=Z[1];re<_e;++re)Q.write_shift(-4,G.DIFSECT);for(_e+=Z[2];re<_e;++re)Q.write_shift(-4,G.FATSECT);Le(Z[3]),Le(Z[4]);for(var Ee=0,Re=0,Me=W.FileIndex[0];Ee<
+W.FileIndex.length;++Ee)Me=W.FileIndex[Ee],Me.content&&(Re=Me.content.length,!(Re<4096)&&(Me.start=_e,Le(Re+511>>9)));for(Le(Z[6]+7>>3);Q.l&511;)Q.write_shift(-4,G.ENDOFCHAIN);for(_e=re=0,Ee=0;Ee<W.FileIndex.
+length;++Ee)Me=W.FileIndex[Ee],Me.content&&(Re=Me.content.length,!(!Re||Re>=4096)&&(Me.start=_e,Le(Re+63>>6)));for(;Q.l&511;)Q.write_shift(-4,G.ENDOFCHAIN);for(re=0;re<Z[4]<<2;++re){var Ye=W.FullPaths[re];
 if(!Ye||Ye.length===0){for(Ee=0;Ee<17;++Ee)Q.write_shift(4,0);for(Ee=0;Ee<3;++Ee)Q.write_shift(4,-1);for(Ee=0;Ee<12;++Ee)Q.write_shift(4,0);continue}Me=W.FileIndex[re],re===0&&(Me.start=Me.size?Me.start-
 1:P);var nt=re===0&&Y.root||Me.name;if(Re=2*(nt.length+1),Q.write_shift(64,nt,"utf16le"),Q.write_shift(2,Re),Q.write_shift(1,Me.type),Q.write_shift(1,Me.color),Q.write_shift(-4,Me.L),Q.write_shift(-4,
 Me.R),Q.write_shift(-4,Me.C),Me.clsid)Q.write_shift(16,Me.clsid,"hex");else for(Ee=0;Ee<4;++Ee)Q.write_shift(4,0);Q.write_shift(4,Me.state||0),Q.write_shift(4,0),Q.write_shift(4,0),Q.write_shift(4,0),
 Q.write_shift(4,0),Q.write_shift(4,Me.start),Q.write_shift(4,Me.size),Q.write_shift(4,0)}for(re=1;re<W.FileIndex.length;++re)if(Me=W.FileIndex[re],Me.size>=4096)if(Q.l=Me.start+1<<9,ho&&Buffer.isBuffer(
 Me.content))Me.content.copy(Q,Q.l,0,Me.size),Q.l+=Me.size+511&-512;else{for(Ee=0;Ee<Me.size;++Ee)Q.write_shift(1,Me.content[Ee]);for(;Ee&511;++Ee)Q.write_shift(1,0)}for(re=1;re<W.FileIndex.length;++re)
 if(Me=W.FileIndex[re],Me.size>0&&Me.size<4096)if(ho&&Buffer.isBuffer(Me.content))Me.content.copy(Q,Q.l,0,Me.size),Q.l+=Me.size+63&-64;else{for(Ee=0;Ee<Me.size;++Ee)Q.write_shift(1,Me.content[Ee]);for(;Ee&
-63;++Ee)Q.write_shift(1,0)}if(ho)Q.l=Q.length;else for(;Q.l<Q.length;)Q.write_shift(1,0);return Q}function B(W,oe){var Y=W.FullPaths.map(function(Ee){return Ee.toUpperCase()}),q=Y.map(function(Ee){var Re=Ee.
-split("/");return Re[Re.length-(Ee.slice(-1)=="/"?2:1)]}),Q=!1;oe.charCodeAt(0)===47?(Q=!0,oe=Y[0].slice(0,-1)+oe):Q=oe.indexOf("/")!==-1;var re=oe.toUpperCase(),_e=Q===!0?Y.indexOf(re):q.indexOf(re);
-if(_e!==-1)return W.FileIndex[_e];var Le=!re.match(sk);for(re=re.replace(gh,""),Le&&(re=re.replace(sk,"!")),_e=0;_e<Y.length;++_e)if((Le?Y[_e].replace(sk,"!"):Y[_e]).replace(gh,"")==re||(Le?q[_e].replace(
-sk,"!"):q[_e]).replace(gh,"")==re)return W.FileIndex[_e];return null}var D=64,P=-2,L="d0cf11e0a1b11ae1",F=[208,207,17,224,161,177,26,225],H="00000000000000000000000000000000",G={MAXREGSECT:-6,DIFSECT:-4,
+63;++Ee)Q.write_shift(1,0)}if(ho)Q.l=Q.length;else for(;Q.l<Q.length;)Q.write_shift(1,0);return Q}function B(W,oe){var Y=W.FullPaths.map(function(Ee){return Ee.toUpperCase()}),Z=Y.map(function(Ee){var Re=Ee.
+split("/");return Re[Re.length-(Ee.slice(-1)=="/"?2:1)]}),Q=!1;oe.charCodeAt(0)===47?(Q=!0,oe=Y[0].slice(0,-1)+oe):Q=oe.indexOf("/")!==-1;var re=oe.toUpperCase(),_e=Q===!0?Y.indexOf(re):Z.indexOf(re);
+if(_e!==-1)return W.FileIndex[_e];var Le=!re.match(sk);for(re=re.replace(gh,""),Le&&(re=re.replace(sk,"!")),_e=0;_e<Y.length;++_e)if((Le?Y[_e].replace(sk,"!"):Y[_e]).replace(gh,"")==re||(Le?Z[_e].replace(
+sk,"!"):Z[_e]).replace(gh,"")==re)return W.FileIndex[_e];return null}var D=64,P=-2,L="d0cf11e0a1b11ae1",F=[208,207,17,224,161,177,26,225],H="00000000000000000000000000000000",G={MAXREGSECT:-6,DIFSECT:-4,
 FATSECT:-3,ENDOFCHAIN:P,FREESECT:-1,HEADER_SIGNATURE:L,HEADER_MINOR_VERSION:"3e00",MAXREGSID:-6,NOSTREAM:-1,HEADER_CLSID:H,EntryTypes:["unknown","storage","stream","lockbytes","property","root"]};function j(W,oe,Y){
-c();var q=N(W,Y);l.writeFileSync(oe,q)}function ne(W){for(var oe=new Array(W.length),Y=0;Y<W.length;++Y)oe[Y]=String.fromCharCode(W[Y]);return oe.join("")}function xe(W,oe){var Y=N(W,oe);switch(oe&&oe.
+c();var Z=N(W,Y);l.writeFileSync(oe,Z)}function ne(W){for(var oe=new Array(W.length),Y=0;Y<W.length;++Y)oe[Y]=String.fromCharCode(W[Y]);return oe.join("")}function xe(W,oe){var Y=N(W,oe);switch(oe&&oe.
 type||"buffer"){case"file":return c(),l.writeFileSync(oe.filename,Y),Y;case"binary":return typeof Y=="string"?Y:ne(Y);case"base64":return Jx(typeof Y=="string"?Y:ne(Y));case"buffer":if(ho)return Buffer.
 isBuffer(Y)?Y:tf(Y);case"array":return typeof Y=="string"?ul(Y):Y}return Y}var Ne;function V(W){try{var oe=W.InflateRaw,Y=new oe;if(Y._processChunk(new Uint8Array([3,0]),Y._finishFlushFlag),Y.bytesRead)
-Ne=W;else throw new Error("zlib does not expose bytesRead")}catch(q){console.error("cannot use native zlib: "+(q.message||q))}}function K(W,oe){if(!Ne)return Fr(W,oe);var Y=Ne.InflateRaw,q=new Y,Q=q._processChunk(
-W.slice(W.l),q._finishFlushFlag);return W.l+=q.bytesRead,Q}function M(W){return Ne?Ne.deflateRawSync(W):We(W)}var U=[16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15],he=[3,4,5,6,7,8,9,10,11,13,15,17,19,
+Ne=W;else throw new Error("zlib does not expose bytesRead")}catch(Z){console.error("cannot use native zlib: "+(Z.message||Z))}}function K(W,oe){if(!Ne)return Fr(W,oe);var Y=Ne.InflateRaw,Z=new Y,Q=Z._processChunk(
+W.slice(W.l),Z._finishFlushFlag);return W.l+=Z.bytesRead,Q}function M(W){return Ne?Ne.deflateRawSync(W):We(W)}var U=[16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15],he=[3,4,5,6,7,8,9,10,11,13,15,17,19,
 23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258],de=[1,2,3,4,5,7,9,13,17,25,33,49,65,97,129,193,257,385,513,769,1025,1537,2049,3073,4097,6145,8193,12289,16385,24577];function Te(W){var oe=(W<<1|
 W<<11)&139536|(W<<5|W<<15)&558144;return(oe>>16|oe>>8|oe)&255}for(var ke=typeof Uint8Array<"u",Se=ke?new Uint8Array(256):[],se=0;se<256;++se)Se[se]=Te(se);function Ie(W,oe){var Y=Se[W&255];return oe<=
-8?Y>>>8-oe:(Y=Y<<8|Se[W>>8&255],oe<=16?Y>>>16-oe:(Y=Y<<8|Se[W>>16&255],Y>>>24-oe))}function Oe(W,oe){var Y=oe&7,q=oe>>>3;return(W[q]|(Y<=6?0:W[q+1]<<8))>>>Y&3}function ce(W,oe){var Y=oe&7,q=oe>>>3;return(W[q]|
-(Y<=5?0:W[q+1]<<8))>>>Y&7}function Ue(W,oe){var Y=oe&7,q=oe>>>3;return(W[q]|(Y<=4?0:W[q+1]<<8))>>>Y&15}function Ke(W,oe){var Y=oe&7,q=oe>>>3;return(W[q]|(Y<=3?0:W[q+1]<<8))>>>Y&31}function Pe(W,oe){var Y=oe&
-7,q=oe>>>3;return(W[q]|(Y<=1?0:W[q+1]<<8))>>>Y&127}function Rt(W,oe,Y){var q=oe&7,Q=oe>>>3,re=(1<<Y)-1,_e=W[Q]>>>q;return Y<8-q||(_e|=W[Q+1]<<8-q,Y<16-q)||(_e|=W[Q+2]<<16-q,Y<24-q)||(_e|=W[Q+3]<<24-q),
-_e&re}function Kt(W,oe,Y){var q=oe&7,Q=oe>>>3;return q<=5?W[Q]|=(Y&7)<<q:(W[Q]|=Y<<q&255,W[Q+1]=(Y&7)>>8-q),oe+3}function br(W,oe,Y){var q=oe&7,Q=oe>>>3;return Y=(Y&1)<<q,W[Q]|=Y,oe+1}function jt(W,oe,Y){
-var q=oe&7,Q=oe>>>3;return Y<<=q,W[Q]|=Y&255,Y>>>=8,W[Q+1]=Y,oe+8}function mr(W,oe,Y){var q=oe&7,Q=oe>>>3;return Y<<=q,W[Q]|=Y&255,Y>>>=8,W[Q+1]=Y&255,W[Q+2]=Y>>>8,oe+16}function pt(W,oe){var Y=W.length,
-q=2*Y>oe?2*Y:oe+5,Q=0;if(Y>=oe)return W;if(ho){var re=h7(q);if(W.copy)W.copy(re);else for(;Q<W.length;++Q)re[Q]=W[Q];return re}else if(ke){var _e=new Uint8Array(q);if(_e.set)_e.set(W);else for(;Q<Y;++Q)
-_e[Q]=W[Q];return _e}return W.length=q,W}function cr(W){for(var oe=new Array(W),Y=0;Y<W;++Y)oe[Y]=0;return oe}function zt(W,oe,Y){var q=1,Q=0,re=0,_e=0,Le=0,Ee=W.length,Re=ke?new Uint16Array(32):cr(32);
-for(re=0;re<32;++re)Re[re]=0;for(re=Ee;re<Y;++re)W[re]=0;Ee=W.length;var Me=ke?new Uint16Array(Ee):cr(Ee);for(re=0;re<Ee;++re)Re[Q=W[re]]++,q<Q&&(q=Q),Me[re]=0;for(Re[0]=0,re=1;re<=q;++re)Re[re+16]=Le=
-Le+Re[re-1]<<1;for(re=0;re<Ee;++re)Le=W[re],Le!=0&&(Me[re]=Re[Le+16]++);var Ye=0;for(re=0;re<Ee;++re)if(Ye=W[re],Ye!=0)for(Le=Ie(Me[re],q)>>q-Ye,_e=(1<<q+4-Ye)-1;_e>=0;--_e)oe[Le|_e<<Ye]=Ye&15|re<<4;return q}
+8?Y>>>8-oe:(Y=Y<<8|Se[W>>8&255],oe<=16?Y>>>16-oe:(Y=Y<<8|Se[W>>16&255],Y>>>24-oe))}function Oe(W,oe){var Y=oe&7,Z=oe>>>3;return(W[Z]|(Y<=6?0:W[Z+1]<<8))>>>Y&3}function ce(W,oe){var Y=oe&7,Z=oe>>>3;return(W[Z]|
+(Y<=5?0:W[Z+1]<<8))>>>Y&7}function Ue(W,oe){var Y=oe&7,Z=oe>>>3;return(W[Z]|(Y<=4?0:W[Z+1]<<8))>>>Y&15}function Ke(W,oe){var Y=oe&7,Z=oe>>>3;return(W[Z]|(Y<=3?0:W[Z+1]<<8))>>>Y&31}function Pe(W,oe){var Y=oe&
+7,Z=oe>>>3;return(W[Z]|(Y<=1?0:W[Z+1]<<8))>>>Y&127}function Rt(W,oe,Y){var Z=oe&7,Q=oe>>>3,re=(1<<Y)-1,_e=W[Q]>>>Z;return Y<8-Z||(_e|=W[Q+1]<<8-Z,Y<16-Z)||(_e|=W[Q+2]<<16-Z,Y<24-Z)||(_e|=W[Q+3]<<24-Z),
+_e&re}function Kt(W,oe,Y){var Z=oe&7,Q=oe>>>3;return Z<=5?W[Q]|=(Y&7)<<Z:(W[Q]|=Y<<Z&255,W[Q+1]=(Y&7)>>8-Z),oe+3}function br(W,oe,Y){var Z=oe&7,Q=oe>>>3;return Y=(Y&1)<<Z,W[Q]|=Y,oe+1}function jt(W,oe,Y){
+var Z=oe&7,Q=oe>>>3;return Y<<=Z,W[Q]|=Y&255,Y>>>=8,W[Q+1]=Y,oe+8}function mr(W,oe,Y){var Z=oe&7,Q=oe>>>3;return Y<<=Z,W[Q]|=Y&255,Y>>>=8,W[Q+1]=Y&255,W[Q+2]=Y>>>8,oe+16}function pt(W,oe){var Y=W.length,
+Z=2*Y>oe?2*Y:oe+5,Q=0;if(Y>=oe)return W;if(ho){var re=h7(Z);if(W.copy)W.copy(re);else for(;Q<W.length;++Q)re[Q]=W[Q];return re}else if(ke){var _e=new Uint8Array(Z);if(_e.set)_e.set(W);else for(;Q<Y;++Q)
+_e[Q]=W[Q];return _e}return W.length=Z,W}function cr(W){for(var oe=new Array(W),Y=0;Y<W;++Y)oe[Y]=0;return oe}function zt(W,oe,Y){var Z=1,Q=0,re=0,_e=0,Le=0,Ee=W.length,Re=ke?new Uint16Array(32):cr(32);
+for(re=0;re<32;++re)Re[re]=0;for(re=Ee;re<Y;++re)W[re]=0;Ee=W.length;var Me=ke?new Uint16Array(Ee):cr(Ee);for(re=0;re<Ee;++re)Re[Q=W[re]]++,Z<Q&&(Z=Q),Me[re]=0;for(Re[0]=0,re=1;re<=Z;++re)Re[re+16]=Le=
+Le+Re[re-1]<<1;for(re=0;re<Ee;++re)Le=W[re],Le!=0&&(Me[re]=Re[Le+16]++);var Ye=0;for(re=0;re<Ee;++re)if(Ye=W[re],Ye!=0)for(Le=Ie(Me[re],Z)>>Z-Ye,_e=(1<<Z+4-Ye)-1;_e>=0;--_e)oe[Le|_e<<Ye]=Ye&15|re<<4;return Z}
 var fe=ke?new Uint16Array(512):cr(512),He=ke?new Uint16Array(32):cr(32);if(!ke){for(var Fe=0;Fe<512;++Fe)fe[Fe]=0;for(Fe=0;Fe<32;++Fe)He[Fe]=0}(function(){for(var W=[],oe=0;oe<32;oe++)W.push(5);zt(W,He,
 32);var Y=[];for(oe=0;oe<=143;oe++)Y.push(8);for(;oe<=255;oe++)Y.push(9);for(;oe<=279;oe++)Y.push(7);for(;oe<=287;oe++)Y.push(8);zt(Y,fe,288)})();var lt=function(){for(var oe=ke?new Uint8Array(32768):
-[],Y=0,q=0;Y<de.length-1;++Y)for(;q<de[Y+1];++q)oe[q]=Y;for(;q<32768;++q)oe[q]=29;var Q=ke?new Uint8Array(259):[];for(Y=0,q=0;Y<he.length-1;++Y)for(;q<he[Y+1];++q)Q[q]=Y;function re(Le,Ee){for(var Re=0;Re<
+[],Y=0,Z=0;Y<de.length-1;++Y)for(;Z<de[Y+1];++Z)oe[Z]=Y;for(;Z<32768;++Z)oe[Z]=29;var Q=ke?new Uint8Array(259):[];for(Y=0,Z=0;Y<he.length-1;++Y)for(;Z<he[Y+1];++Z)Q[Z]=Y;function re(Le,Ee){for(var Re=0;Re<
 Le.length;){var Me=Math.min(65535,Le.length-Re),Ye=Re+Me==Le.length;for(Ee.write_shift(1,+Ye),Ee.write_shift(2,Me),Ee.write_shift(2,~Me&65535);Me-- >0;)Ee[Ee.l++]=Le[Re++]}return Ee.l}function _e(Le,Ee){
 for(var Re=0,Me=0,Ye=ke?new Uint16Array(32768):[];Me<Le.length;){var nt=Math.min(65535,Le.length-Me);if(nt<10){for(Re=Kt(Ee,Re,+(Me+nt==Le.length)),Re&7&&(Re+=8-(Re&7)),Ee.l=Re/8|0,Ee.write_shift(2,nt),
 Ee.write_shift(2,~nt&65535);nt-- >0;)Ee[Ee.l++]=Le[Me++];Re=Ee.l*8;continue}Re=Kt(Ee,Re,+(Me+nt==Le.length)+2);for(var vt=0;nt-- >0;){var Qe=Le[Me];vt=(vt<<5^Qe)&32767;var O=-1,me=0;if((O=Ye[vt])&&(O|=
@@ -5744,59 +5747,59 @@ Me&-32768,O>Me&&(O-=32768),O<Me))for(;Le[O+me]==Le[Me+me]&&me<250;)++me;if(me>2)
 (mr(Ee,Re,me-he[Qe]),Re+=Ce),Qe=oe[Me-O],Re=jt(Ee,Re,Se[Qe]>>3),Re-=3;var ct=Qe<4?0:Qe-2>>1;ct>0&&(mr(Ee,Re,Me-O-de[Qe]),Re+=ct);for(var at=0;at<me;++at)Ye[vt]=Me&32767,vt=(vt<<5^Le[Me])&32767,++Me;nt-=
 me-1}else Qe<=143?Qe=Qe+48:Re=br(Ee,Re,1),Re=jt(Ee,Re,Se[Qe]),Ye[vt]=Me&32767,++Me}Re=jt(Ee,Re,0)-1}return Ee.l=(Re+7)/8|0,Ee.l}return function(Ee,Re){return Ee.length<8?re(Ee,Re):_e(Ee,Re)}}();function We(W){
 var oe=Ge(50+Math.floor(W.length*1.1)),Y=lt(W,oe);return oe.slice(0,Y)}var mt=ke?new Uint16Array(32768):cr(32768),Qt=ke?new Uint16Array(32768):cr(32768),eo=ke?new Uint16Array(128):cr(128),Yr=1,Pt=1;function hr(W,oe){
-var Y=Ke(W,oe)+257;oe+=5;var q=Ke(W,oe)+1;oe+=5;var Q=Ue(W,oe)+4;oe+=4;for(var re=0,_e=ke?new Uint8Array(19):cr(19),Le=[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],Ee=1,Re=ke?new Uint8Array(8):cr(8),Me=ke?
+var Y=Ke(W,oe)+257;oe+=5;var Z=Ke(W,oe)+1;oe+=5;var Q=Ue(W,oe)+4;oe+=4;for(var re=0,_e=ke?new Uint8Array(19):cr(19),Le=[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],Ee=1,Re=ke?new Uint8Array(8):cr(8),Me=ke?
 new Uint8Array(8):cr(8),Ye=_e.length,nt=0;nt<Q;++nt)_e[U[nt]]=re=ce(W,oe),Ee<re&&(Ee=re),Re[re]++,oe+=3;var vt=0;for(Re[0]=0,nt=1;nt<=Ee;++nt)Me[nt]=vt=vt+Re[nt-1]<<1;for(nt=0;nt<Ye;++nt)(vt=_e[nt])!=
-0&&(Le[nt]=Me[vt]++);var Qe=0;for(nt=0;nt<Ye;++nt)if(Qe=_e[nt],Qe!=0){vt=Se[Le[nt]]>>8-Qe;for(var O=(1<<7-Qe)-1;O>=0;--O)eo[vt|O<<Qe]=Qe&7|nt<<3}var me=[];for(Ee=1;me.length<Y+q;)switch(vt=eo[Pe(W,oe)],
+0&&(Le[nt]=Me[vt]++);var Qe=0;for(nt=0;nt<Ye;++nt)if(Qe=_e[nt],Qe!=0){vt=Se[Le[nt]]>>8-Qe;for(var O=(1<<7-Qe)-1;O>=0;--O)eo[vt|O<<Qe]=Qe&7|nt<<3}var me=[];for(Ee=1;me.length<Y+Z;)switch(vt=eo[Pe(W,oe)],
 oe+=vt&7,vt>>>=3){case 16:for(re=3+Oe(W,oe),oe+=2,vt=me[me.length-1];re-- >0;)me.push(vt);break;case 17:for(re=3+ce(W,oe),oe+=3;re-- >0;)me.push(0);break;case 18:for(re=11+Pe(W,oe),oe+=7;re-- >0;)me.push(
-0);break;default:me.push(vt),Ee<vt&&(Ee=vt);break}var Ce=me.slice(0,Y),ct=me.slice(Y);for(nt=Y;nt<286;++nt)Ce[nt]=0;for(nt=q;nt<30;++nt)ct[nt]=0;return Yr=zt(Ce,mt,286),Pt=zt(ct,Qt,30),oe}function Qo(W,oe){
-if(W[0]==3&&!(W[1]&3))return[Vu(oe),2];for(var Y=0,q=0,Q=h7(oe||1<<18),re=0,_e=Q.length>>>0,Le=0,Ee=0;!(q&1);){if(q=ce(W,Y),Y+=3,q>>>1)q>>1==1?(Le=9,Ee=5):(Y=hr(W,Y),Le=Yr,Ee=Pt);else{Y&7&&(Y+=8-(Y&7));
+0);break;default:me.push(vt),Ee<vt&&(Ee=vt);break}var Ce=me.slice(0,Y),ct=me.slice(Y);for(nt=Y;nt<286;++nt)Ce[nt]=0;for(nt=Z;nt<30;++nt)ct[nt]=0;return Yr=zt(Ce,mt,286),Pt=zt(ct,Qt,30),oe}function Qo(W,oe){
+if(W[0]==3&&!(W[1]&3))return[Vu(oe),2];for(var Y=0,Z=0,Q=h7(oe||1<<18),re=0,_e=Q.length>>>0,Le=0,Ee=0;!(Z&1);){if(Z=ce(W,Y),Y+=3,Z>>>1)Z>>1==1?(Le=9,Ee=5):(Y=hr(W,Y),Le=Yr,Ee=Pt);else{Y&7&&(Y+=8-(Y&7));
 var Re=W[Y>>>3]|W[(Y>>>3)+1]<<8;if(Y+=32,Re>0)for(!oe&&_e<re+Re&&(Q=pt(Q,re+Re),_e=Q.length);Re-- >0;)Q[re++]=W[Y>>>3],Y+=8;continue}for(;;){!oe&&_e<re+32767&&(Q=pt(Q,re+32767),_e=Q.length);var Me=Rt(
-W,Y,Le),Ye=q>>>1==1?fe[Me]:mt[Me];if(Y+=Ye&15,Ye>>>=4,!(Ye>>>8&255))Q[re++]=Ye;else{if(Ye==256)break;Ye-=257;var nt=Ye<8?0:Ye-4>>2;nt>5&&(nt=0);var vt=re+he[Ye];nt>0&&(vt+=Rt(W,Y,nt),Y+=nt),Me=Rt(W,Y,
-Ee),Ye=q>>>1==1?He[Me]:Qt[Me],Y+=Ye&15,Ye>>>=4;var Qe=Ye<4?0:Ye-2>>1,O=de[Ye];for(Qe>0&&(O+=Rt(W,Y,Qe),Y+=Qe),!oe&&_e<vt&&(Q=pt(Q,vt+100),_e=Q.length);re<vt;)Q[re]=Q[re-O],++re}}}return oe?[Q,Y+7>>>3]:
-[Q.slice(0,re),Y+7>>>3]}function Fr(W,oe){var Y=W.slice(W.l||0),q=Qo(Y,oe);return W.l+=q[1],q[0]}function lo(W,oe){if(W)typeof console<"u"&&console.error(oe);else throw new Error(oe)}function Fo(W,oe){
-var Y=W;ts(Y,0);var q=[],Q=[],re={FileIndex:q,FullPaths:Q};k(re,{root:oe.root});for(var _e=Y.length-4;(Y[_e]!=80||Y[_e+1]!=75||Y[_e+2]!=5||Y[_e+3]!=6)&&_e>=0;)--_e;Y.l=_e+4,Y.l+=4;var Le=Y.read_shift(
+W,Y,Le),Ye=Z>>>1==1?fe[Me]:mt[Me];if(Y+=Ye&15,Ye>>>=4,!(Ye>>>8&255))Q[re++]=Ye;else{if(Ye==256)break;Ye-=257;var nt=Ye<8?0:Ye-4>>2;nt>5&&(nt=0);var vt=re+he[Ye];nt>0&&(vt+=Rt(W,Y,nt),Y+=nt),Me=Rt(W,Y,
+Ee),Ye=Z>>>1==1?He[Me]:Qt[Me],Y+=Ye&15,Ye>>>=4;var Qe=Ye<4?0:Ye-2>>1,O=de[Ye];for(Qe>0&&(O+=Rt(W,Y,Qe),Y+=Qe),!oe&&_e<vt&&(Q=pt(Q,vt+100),_e=Q.length);re<vt;)Q[re]=Q[re-O],++re}}}return oe?[Q,Y+7>>>3]:
+[Q.slice(0,re),Y+7>>>3]}function Fr(W,oe){var Y=W.slice(W.l||0),Z=Qo(Y,oe);return W.l+=Z[1],Z[0]}function lo(W,oe){if(W)typeof console<"u"&&console.error(oe);else throw new Error(oe)}function Fo(W,oe){
+var Y=W;ts(Y,0);var Z=[],Q=[],re={FileIndex:Z,FullPaths:Q};k(re,{root:oe.root});for(var _e=Y.length-4;(Y[_e]!=80||Y[_e+1]!=75||Y[_e+2]!=5||Y[_e+3]!=6)&&_e>=0;)--_e;Y.l=_e+4,Y.l+=4;var Le=Y.read_shift(
 2);Y.l+=6;var Ee=Y.read_shift(4);for(Y.l=Ee,_e=0;_e<Le;++_e){Y.l+=20;var Re=Y.read_shift(4),Me=Y.read_shift(4),Ye=Y.read_shift(2),nt=Y.read_shift(2),vt=Y.read_shift(2);Y.l+=8;var Qe=Y.read_shift(4),O=s(
-Y.slice(Y.l+Ye,Y.l+Ye+nt));Y.l+=Ye+nt+vt;var me=Y.l;Y.l=Qe+4,go(Y,Re,Me,re,O),Y.l=me}return re}function go(W,oe,Y,q,Q){W.l+=2;var re=W.read_shift(2),_e=W.read_shift(2),Le=i(W);if(re&8257)throw new Error(
+Y.slice(Y.l+Ye,Y.l+Ye+nt));Y.l+=Ye+nt+vt;var me=Y.l;Y.l=Qe+4,go(Y,Re,Me,re,O),Y.l=me}return re}function go(W,oe,Y,Z,Q){W.l+=2;var re=W.read_shift(2),_e=W.read_shift(2),Le=i(W);if(re&8257)throw new Error(
 "Unsupported ZIP encryption");for(var Ee=W.read_shift(4),Re=W.read_shift(4),Me=W.read_shift(4),Ye=W.read_shift(2),nt=W.read_shift(2),vt="",Qe=0;Qe<Ye;++Qe)vt+=String.fromCharCode(W[W.l++]);if(nt){var O=s(
 W.slice(W.l,W.l+nt));(O[21589]||{}).mt&&(Le=O[21589].mt),((Q||{})[21589]||{}).mt&&(Le=Q[21589].mt)}W.l+=nt;var me=W.slice(W.l,W.l+Re);switch(_e){case 8:me=K(W,Me);break;case 0:break;default:throw new Error(
 "Unsupported ZIP Compression method "+_e)}var Ce=!1;re&8&&(Ee=W.read_shift(4),Ee==134695760&&(Ee=W.read_shift(4),Ce=!0),Re=W.read_shift(4),Me=W.read_shift(4)),Re!=oe&&lo(Ce,"Bad compressed size: "+oe+
-" != "+Re),Me!=Y&&lo(Ce,"Bad uncompressed size: "+Y+" != "+Me),Ct(q,vt,me,{unsafe:!0,mt:Le})}function Zr(W,oe){var Y=oe||{},q=[],Q=[],re=Ge(1),_e=Y.compression?8:0,Le=0,Ee=!1;Ee&&(Le|=8);var Re=0,Me=0,
+" != "+Re),Me!=Y&&lo(Ce,"Bad uncompressed size: "+Y+" != "+Me),Ct(Z,vt,me,{unsafe:!0,mt:Le})}function Zr(W,oe){var Y=oe||{},Z=[],Q=[],re=Ge(1),_e=Y.compression?8:0,Le=0,Ee=!1;Ee&&(Le|=8);var Re=0,Me=0,
 Ye=0,nt=0,vt=W.FullPaths[0],Qe=vt,O=W.FileIndex[0],me=[],Ce=0;for(Re=1;Re<W.FullPaths.length;++Re)if(Qe=W.FullPaths[Re].slice(vt.length),O=W.FileIndex[Re],!(!O.size||!O.content||Qe=="Sh33tJ5")){var ct=Ye,
 at=Ge(Qe.length);for(Me=0;Me<Qe.length;++Me)at.write_shift(1,Qe.charCodeAt(Me)&127);at=at.slice(0,at.l),me[nt]=AZ.buf(O.content,0);var Nt=O.content;_e==8&&(Nt=M(Nt)),re=Ge(30),re.write_shift(4,67324752),
 re.write_shift(2,20),re.write_shift(2,Le),re.write_shift(2,_e),O.mt?a(re,O.mt):re.write_shift(4,0),re.write_shift(-4,Le&8?0:me[nt]),re.write_shift(4,Le&8?0:Nt.length),re.write_shift(4,Le&8?0:O.content.
-length),re.write_shift(2,at.length),re.write_shift(2,0),Ye+=re.length,q.push(re),Ye+=at.length,q.push(at),Ye+=Nt.length,q.push(Nt),Le&8&&(re=Ge(12),re.write_shift(-4,me[nt]),re.write_shift(4,Nt.length),
-re.write_shift(4,O.content.length),Ye+=re.l,q.push(re)),re=Ge(46),re.write_shift(4,33639248),re.write_shift(2,0),re.write_shift(2,20),re.write_shift(2,Le),re.write_shift(2,_e),re.write_shift(4,0),re.write_shift(
+length),re.write_shift(2,at.length),re.write_shift(2,0),Ye+=re.length,Z.push(re),Ye+=at.length,Z.push(at),Ye+=Nt.length,Z.push(Nt),Le&8&&(re=Ge(12),re.write_shift(-4,me[nt]),re.write_shift(4,Nt.length),
+re.write_shift(4,O.content.length),Ye+=re.l,Z.push(re)),re=Ge(46),re.write_shift(4,33639248),re.write_shift(2,0),re.write_shift(2,20),re.write_shift(2,Le),re.write_shift(2,_e),re.write_shift(4,0),re.write_shift(
 -4,me[nt]),re.write_shift(4,Nt.length),re.write_shift(4,O.content.length),re.write_shift(2,at.length),re.write_shift(2,0),re.write_shift(2,0),re.write_shift(2,0),re.write_shift(2,0),re.write_shift(4,0),
 re.write_shift(4,ct),Ce+=re.l,Q.push(re),Ce+=at.length,Q.push(at),++nt}return re=Ge(22),re.write_shift(4,101010256),re.write_shift(2,0),re.write_shift(2,0),re.write_shift(2,nt),re.write_shift(2,nt),re.
-write_shift(4,Ce),re.write_shift(4,Ye),re.write_shift(2,0),Ia([Ia(q),Ia(Q),re])}var co={htm:"text/html",xml:"text/xml",gif:"image/gif",jpg:"image/jpeg",png:"image/png",mso:"application/x-mso",thmx:"ap\
-plication/vnd.ms-officetheme",sh33tj5:"application/octet-stream"};function _n(W,oe){if(W.ctype)return W.ctype;var Y=W.name||"",q=Y.match(/\.([^\.]+)$/);return q&&co[q[1]]||oe&&(q=(Y=oe).match(/[\.\\]([^\.\\])+$/),
-q&&co[q[1]])?co[q[1]]:"application/octet-stream"}function Dn(W){for(var oe=Jx(W),Y=[],q=0;q<oe.length;q+=76)Y.push(oe.slice(q,q+76));return Y.join(`\r
+write_shift(4,Ce),re.write_shift(4,Ye),re.write_shift(2,0),Ia([Ia(Z),Ia(Q),re])}var co={htm:"text/html",xml:"text/xml",gif:"image/gif",jpg:"image/jpeg",png:"image/png",mso:"application/x-mso",thmx:"ap\
+plication/vnd.ms-officetheme",sh33tj5:"application/octet-stream"};function _n(W,oe){if(W.ctype)return W.ctype;var Y=W.name||"",Z=Y.match(/\.([^\.]+)$/);return Z&&co[Z[1]]||oe&&(Z=(Y=oe).match(/[\.\\]([^\.\\])+$/),
+Z&&co[Z[1]])?co[Z[1]]:"application/octet-stream"}function Dn(W){for(var oe=Jx(W),Y=[],Z=0;Z<oe.length;Z+=76)Y.push(oe.slice(Z,Z+76));return Y.join(`\r
 `)+`\r
 `}function xn(W){var oe=W.replace(/[\x00-\x08\x0B\x0C\x0E-\x1F\x7E-\xFF=]/g,function(Re){var Me=Re.charCodeAt(0).toString(16).toUpperCase();return"="+(Me.length==1?"0"+Me:Me)});oe=oe.replace(/ $/mg,"=\
 20").replace(/\t$/mg,"=09"),oe.charAt(0)==`
 `&&(oe="=0D"+oe.slice(1)),oe=oe.replace(/\r(?!\n)/mg,"=0D").replace(/\n\n/mg,`
-=0A`).replace(/([^\r\n])\n/mg,"$1=0A");for(var Y=[],q=oe.split(`\r
-`),Q=0;Q<q.length;++Q){var re=q[Q];if(re.length==0){Y.push("");continue}for(var _e=0;_e<re.length;){var Le=76,Ee=re.slice(_e,_e+Le);Ee.charAt(Le-1)=="="?Le--:Ee.charAt(Le-2)=="="?Le-=2:Ee.charAt(Le-3)==
+=0A`).replace(/([^\r\n])\n/mg,"$1=0A");for(var Y=[],Z=oe.split(`\r
+`),Q=0;Q<Z.length;++Q){var re=Z[Q];if(re.length==0){Y.push("");continue}for(var _e=0;_e<re.length;){var Le=76,Ee=re.slice(_e,_e+Le);Ee.charAt(Le-1)=="="?Le--:Ee.charAt(Le-2)=="="?Le-=2:Ee.charAt(Le-3)==
 "="&&(Le-=3),Ee=re.slice(_e,_e+Le),_e+=Le,_e<re.length&&(Ee+="="),Y.push(Ee)}}return Y.join(`\r
-`)}function ge(W){for(var oe=[],Y=0;Y<W.length;++Y){for(var q=W[Y];Y<=W.length&&q.charAt(q.length-1)=="=";)q=q.slice(0,q.length-1)+W[++Y];oe.push(q)}for(var Q=0;Q<oe.length;++Q)oe[Q]=oe[Q].replace(/[=][0-9A-Fa-f]{2}/g,
+`)}function ge(W){for(var oe=[],Y=0;Y<W.length;++Y){for(var Z=W[Y];Y<=W.length&&Z.charAt(Z.length-1)=="=";)Z=Z.slice(0,Z.length-1)+W[++Y];oe.push(Z)}for(var Q=0;Q<oe.length;++Q)oe[Q]=oe[Q].replace(/[=][0-9A-Fa-f]{2}/g,
 function(re){return String.fromCharCode(parseInt(re.slice(1),16))});return ul(oe.join(`\r
-`))}function Ze(W,oe,Y){for(var q="",Q="",re="",_e,Le=0;Le<10;++Le){var Ee=oe[Le];if(!Ee||Ee.match(/^\s*$/))break;var Re=Ee.match(/^(.*?):\s*([^\s].*)$/);if(Re)switch(Re[1].toLowerCase()){case"content\
--location":q=Re[2].trim();break;case"content-type":re=Re[2].trim();break;case"content-transfer-encoding":Q=Re[2].trim();break}}switch(++Le,Q.toLowerCase()){case"base64":_e=ul(Qc(oe.slice(Le).join("")));
-break;case"quoted-printable":_e=ge(oe.slice(Le));break;default:throw new Error("Unsupported Content-Transfer-Encoding "+Q)}var Me=Ct(W,q.slice(Y.length),_e,{unsafe:!0});re&&(Me.ctype=re)}function ae(W,oe){
-if(ne(W.slice(0,13)).toLowerCase()!="mime-version:")throw new Error("Unsupported MAD header");var Y=oe&&oe.root||"",q=(ho&&Buffer.isBuffer(W)?W.toString("binary"):ne(W)).split(`\r
-`),Q=0,re="";for(Q=0;Q<q.length;++Q)if(re=q[Q],!!/^Content-Location:/i.test(re)&&(re=re.slice(re.indexOf("file")),Y||(Y=re.slice(0,re.lastIndexOf("/")+1)),re.slice(0,Y.length)!=Y))for(;Y.length>0&&(Y=
-Y.slice(0,Y.length-1),Y=Y.slice(0,Y.lastIndexOf("/")+1),re.slice(0,Y.length)!=Y););var _e=(q[1]||"").match(/boundary="(.*?)"/);if(!_e)throw new Error("MAD cannot find boundary");var Le="--"+(_e[1]||""),
-Ee=[],Re=[],Me={FileIndex:Ee,FullPaths:Re};k(Me);var Ye,nt=0;for(Q=0;Q<q.length;++Q){var vt=q[Q];vt!==Le&&vt!==Le+"--"||(nt++&&Ze(Me,q.slice(Ye,Q),Y),Ye=Q)}return Me}function je(W,oe){var Y=oe||{},q=Y.
-boundary||"SheetJS";q="------="+q;for(var Q=["MIME-Version: 1.0",'Content-Type: multipart/related; boundary="'+q.slice(2)+'"',"","",""],re=W.FullPaths[0],_e=re,Le=W.FileIndex[0],Ee=1;Ee<W.FullPaths.length;++Ee)
+`))}function Ze(W,oe,Y){for(var Z="",Q="",re="",_e,Le=0;Le<10;++Le){var Ee=oe[Le];if(!Ee||Ee.match(/^\s*$/))break;var Re=Ee.match(/^(.*?):\s*([^\s].*)$/);if(Re)switch(Re[1].toLowerCase()){case"content\
+-location":Z=Re[2].trim();break;case"content-type":re=Re[2].trim();break;case"content-transfer-encoding":Q=Re[2].trim();break}}switch(++Le,Q.toLowerCase()){case"base64":_e=ul(Qc(oe.slice(Le).join("")));
+break;case"quoted-printable":_e=ge(oe.slice(Le));break;default:throw new Error("Unsupported Content-Transfer-Encoding "+Q)}var Me=Ct(W,Z.slice(Y.length),_e,{unsafe:!0});re&&(Me.ctype=re)}function ae(W,oe){
+if(ne(W.slice(0,13)).toLowerCase()!="mime-version:")throw new Error("Unsupported MAD header");var Y=oe&&oe.root||"",Z=(ho&&Buffer.isBuffer(W)?W.toString("binary"):ne(W)).split(`\r
+`),Q=0,re="";for(Q=0;Q<Z.length;++Q)if(re=Z[Q],!!/^Content-Location:/i.test(re)&&(re=re.slice(re.indexOf("file")),Y||(Y=re.slice(0,re.lastIndexOf("/")+1)),re.slice(0,Y.length)!=Y))for(;Y.length>0&&(Y=
+Y.slice(0,Y.length-1),Y=Y.slice(0,Y.lastIndexOf("/")+1),re.slice(0,Y.length)!=Y););var _e=(Z[1]||"").match(/boundary="(.*?)"/);if(!_e)throw new Error("MAD cannot find boundary");var Le="--"+(_e[1]||""),
+Ee=[],Re=[],Me={FileIndex:Ee,FullPaths:Re};k(Me);var Ye,nt=0;for(Q=0;Q<Z.length;++Q){var vt=Z[Q];vt!==Le&&vt!==Le+"--"||(nt++&&Ze(Me,Z.slice(Ye,Q),Y),Ye=Q)}return Me}function je(W,oe){var Y=oe||{},Z=Y.
+boundary||"SheetJS";Z="------="+Z;for(var Q=["MIME-Version: 1.0",'Content-Type: multipart/related; boundary="'+Z.slice(2)+'"',"","",""],re=W.FullPaths[0],_e=re,Le=W.FileIndex[0],Ee=1;Ee<W.FullPaths.length;++Ee)
 if(_e=W.FullPaths[Ee].slice(re.length),Le=W.FileIndex[Ee],!(!Le.size||!Le.content||_e=="Sh33tJ5")){_e=_e.replace(/[\x00-\x08\x0B\x0C\x0E-\x1F\x7E-\xFF]/g,function(me){return"_x"+me.charCodeAt(0).toString(
 16)+"_"}).replace(/[\u0080-\uFFFF]/g,function(me){return"_u"+me.charCodeAt(0).toString(16)+"_"});for(var Re=Le.content,Me=ho&&Buffer.isBuffer(Re)?Re.toString("binary"):ne(Re),Ye=0,nt=Math.min(1024,Me.
-length),vt=0,Qe=0;Qe<=nt;++Qe)(vt=Me.charCodeAt(Qe))>=32&&vt<128&&++Ye;var O=Ye>=nt*4/5;Q.push(q),Q.push("Content-Location: "+(Y.root||"file:///C:/SheetJS/")+_e),Q.push("Content-Transfer-Encoding: "+(O?
-"quoted-printable":"base64")),Q.push("Content-Type: "+_n(Le,_e)),Q.push(""),Q.push(O?xn(Me):Dn(Me))}return Q.push(q+`--\r
+length),vt=0,Qe=0;Qe<=nt;++Qe)(vt=Me.charCodeAt(Qe))>=32&&vt<128&&++Ye;var O=Ye>=nt*4/5;Q.push(Z),Q.push("Content-Location: "+(Y.root||"file:///C:/SheetJS/")+_e),Q.push("Content-Transfer-Encoding: "+(O?
+"quoted-printable":"base64")),Q.push("Content-Type: "+_n(Le,_e)),Q.push(""),Q.push(O?xn(Me):Dn(Me))}return Q.push(Z+`--\r
 `),Q.join(`\r
-`)}function yt(W){var oe={};return k(oe,W),oe}function Ct(W,oe,Y,q){var Q=q&&q.unsafe;Q||k(W);var re=!Q&&No.find(W,oe);if(!re){var _e=W.FullPaths[0];oe.slice(0,_e.length)==_e?_e=oe:(_e.slice(-1)!="/"&&
-(_e+="/"),_e=(_e+oe).replace("//","/")),re={name:n(oe),type:2},W.FileIndex.push(re),W.FullPaths.push(_e),Q||No.utils.cfb_gc(W)}return re.content=Y,re.size=Y?Y.length:0,q&&(q.CLSID&&(re.clsid=q.CLSID),
-q.mt&&(re.mt=q.mt),q.ct&&(re.ct=q.ct)),re}function At(W,oe){k(W);var Y=No.find(W,oe);if(Y){for(var q=0;q<W.FileIndex.length;++q)if(W.FileIndex[q]==Y)return W.FileIndex.splice(q,1),W.FullPaths.splice(q,
-1),!0}return!1}function ur(W,oe,Y){k(W);var q=No.find(W,oe);if(q){for(var Q=0;Q<W.FileIndex.length;++Q)if(W.FileIndex[Q]==q)return W.FileIndex[Q].name=n(Y),W.FullPaths[Q]=Y,!0}return!1}function ar(W){
+`)}function yt(W){var oe={};return k(oe,W),oe}function Ct(W,oe,Y,Z){var Q=Z&&Z.unsafe;Q||k(W);var re=!Q&&No.find(W,oe);if(!re){var _e=W.FullPaths[0];oe.slice(0,_e.length)==_e?_e=oe:(_e.slice(-1)!="/"&&
+(_e+="/"),_e=(_e+oe).replace("//","/")),re={name:n(oe),type:2},W.FileIndex.push(re),W.FullPaths.push(_e),Q||No.utils.cfb_gc(W)}return re.content=Y,re.size=Y?Y.length:0,Z&&(Z.CLSID&&(re.clsid=Z.CLSID),
+Z.mt&&(re.mt=Z.mt),Z.ct&&(re.ct=Z.ct)),re}function At(W,oe){k(W);var Y=No.find(W,oe);if(Y){for(var Z=0;Z<W.FileIndex.length;++Z)if(W.FileIndex[Z]==Y)return W.FileIndex.splice(Z,1),W.FullPaths.splice(Z,
+1),!0}return!1}function ur(W,oe,Y){k(W);var Z=No.find(W,oe);if(Z){for(var Q=0;Q<W.FileIndex.length;++Q)if(W.FileIndex[Q]==Z)return W.FileIndex[Q].name=n(Y),W.FullPaths[Q]=Y,!0}return!1}function ar(W){
 R(W,!0)}return t.find=B,t.read=E,t.parse=f,t.write=xe,t.writeFile=j,t.utils={cfb_new:yt,cfb_add:Ct,cfb_del:At,cfb_mov:ur,cfb_gc:ar,ReadShift:jx,CheckField:T9,prep_blob:ts,bconcat:Ia,use_zlib:V,_deflateRaw:We,
 _inflateRaw:Fr,consts:G},t}(),ck;function DZ(e){return typeof e=="string"?Ek(e):Array.isArray(e)?rZ(e):e}function nb(e,t,r){if(typeof ck<"u"&&ck.writeFileSync)return r?ck.writeFileSync(e,t,r):ck.writeFileSync(e,t);if(typeof Deno<"u"){
 if(r&&typeof t=="string")switch(r){case"utf8":t=new TextEncoder(r).encode(t);break;case"binary":t=Ek(t);break;default:throw new Error("Unsupported encoding "+r)}return Deno.writeFileSync(e,t)}var o=r==
@@ -7183,11 +7186,11 @@ message??"?"}). Die App l\xE4uft normal weiter; beim n\xE4chsten Start wird es e
 X.saveAbsences(ur)}let yt=d.importAbsences??[];if(yt.length){let At=X.loadAbsences(),ur=yt.filter(ar=>!At.some(W=>W.employeeId===ar.employeeId&&W.type===ar.type&&W.from<=ar.to&&ar.from<=W.to));ur.length&&
 X.saveAbsences([...At,...ur.map(ar=>({id:`absxl_${ar.employeeId}_${ar.from}`,...ar}))])}if(je){let At=[["emp_19","emp_26"],["emp_20","emp_19"],["emp_21","emp_20"],["emp_22","emp_21"],["emp_23","emp_22"],
 ["emp_24","emp_23"],["emp_26","emp_24"]],ur=Hc(d),ar=new Set(ur.map(Le=>Le.id)),W=At.flatMap(([Le,Ee])=>ar.has(Le)&&ar.has(Ee)?[{id:Le,srcId:Ee}]:[]),oe="........................",Y=Le=>(Le??[]).map(Ee=>Ee||
-oe).join("|"),q=[];for(let Le of X.listModifiedWeeks()){let Ee=Vo(X.loadWeek(Le)??{},d),Re=Vo(fo(d,Le).grid??{},d),Me=0,Ye={...Ee};for(let{id:nt,srcId:vt}of W){let Qe=Re[nt];if(!Qe)continue;let O=Y(Ee[nt]);
-if(O===Y(Qe))continue;let me=0;for(let Ce=0;Ce<6;Ce++)(Ee[nt]?.[Ce]??oe)!==(Qe[Ce]??oe)&&me++;O===Y(Re[vt])?(Ye[nt]=[...Qe],Me++,me&&q.push({kw:Le,empId:nt,days:me,kind:"fixed"})):me&&q.push({kw:Le,empId:nt,
+oe).join("|"),Z=[];for(let Le of X.listModifiedWeeks()){let Ee=Vo(X.loadWeek(Le)??{},d),Re=Vo(fo(d,Le).grid??{},d),Me=0,Ye={...Ee};for(let{id:nt,srcId:vt}of W){let Qe=Re[nt];if(!Qe)continue;let O=Y(Ee[nt]);
+if(O===Y(Qe))continue;let me=0;for(let Ce=0;Ce<6;Ce++)(Ee[nt]?.[Ce]??oe)!==(Qe[Ce]??oe)&&me++;O===Y(Re[vt])?(Ye[nt]=[...Qe],Me++,me&&Z.push({kw:Le,empId:nt,days:me,kind:"fixed"})):me&&Z.push({kw:Le,empId:nt,
 days:me,kind:"kept"})}Me&&X.saveWeek(Le,Ye)}let Q=X.loadPatterns();if(Q){let Le={even:{...Vo(Q.even,d)},odd:{...Vo(Q.odd,d)}},Ee=0;for(let Re of["even","odd"]){let Me=Vo(d.patterns[Re],d);for(let{id:Ye,
 srcId:nt}of W){let vt=Me[Ye];if(!vt)continue;let Qe=Y(Le[Re][Ye]);Qe!==Y(vt)&&Qe===Y(Me[nt])&&(Le[Re][Ye]=[...vt],Ee++)}}Ee&&X.savePatterns(Le)}let re=ur.filter(Le=>W.some(Ee=>Ee.id===Le.id));re.length&&
-UI(d,re,!1),X.saveImportDiffs({baselineBuiltAt:ae,at:new Date().toISOString(),entries:q});let _e="emp_18";ar.has(_e)&&!X.loadConflictAcks()[`g:pause-${_e}`]&&X.toggleConflictAck(`g:pause-${_e}`)}let Ct="\
+UI(d,re,!1),X.saveImportDiffs({baselineBuiltAt:ae,at:new Date().toISOString(),entries:Z});let _e="emp_18";ar.has(_e)&&!X.loadConflictAcks()[`g:pause-${_e}`]&&X.toggleConflictAck(`g:pause-${_e}`)}let Ct="\
 test.arbeitsplan2026.absmerge1";if(!localStorage.getItem(Ct)){let{merged:At,mergedCount:ur}=ZI(X.loadAbsences(),d);ur&&X.saveAbsences(At),localStorage.setItem(Ct,JSON.stringify({at:new Date().toISOString(),
 mergedCount:ur})),xr(Ct)}})()},[d,pt,g]),(0,dr.useEffect)(()=>{pt==="leitung"&&g&&!xe&&!sA()&&NW()},[pt,g]);let We=X.loadAllVacRequests().filter(ae=>ae.status==="offen").length,mt=(()=>{if(!fe)return 0;
 let ae=localStorage.getItem(`arbeitsplan2026.sync.vrseen.${fe}`)??"";return X.loadVacRequests(fe).filter(je=>je.status!=="offen"&&(je.decidedAt??"")>ae).length})(),Qt=(()=>{let ae=c?.email??"",je=X.loadTasks(),
@@ -7217,7 +7220,7 @@ bertragen. Was soll gelten?"]}),(0,ze.jsxs)("button",{className:"btn small prima
 fen. Die App l\xE4dt danach neu.",children:["Stand von ",yt," \xFCbernehmen"]}),(0,ze.jsx)("button",{className:"btn small",onClick:()=>void rA(ae.key),title:"Die eigene Version in die Cloud schreiben \
 und die fremde \xC4nderung \xFCberschreiben.",children:"Meine Version durchsetzen"})]},ae.key)}),ce,mr&&(0,ze.jsxs)("div",{className:"test-strip dev-strip no-print",role:"note",title:"Nur im lokalen D\
 ev-Server. Der Link ohne \u201E?als=\u201C zeigt wieder die Leitung.",children:["DEV \xB7 Ansicht als ",mr.employeeId?mr.name:`\u201E${mr.name}\u201C (keine Person gefunden, Mitarbeiter-Rolle ohne Zuordnun\
-g)`]}),Ne&&(()=>{let ae=lA(),je=W=>{let oe=br.find(q=>q.email===W.toLowerCase());return(oe?.employeeId?Pe.find(q=>q.id===oe.employeeId):null)?.name??W.split("@")[0]},yt=c?.email?.toLowerCase(),Ct=(ae?.
+g)`]}),Ne&&(()=>{let ae=lA(),je=W=>{let oe=br.find(Z=>Z.email===W.toLowerCase());return(oe?.employeeId?Pe.find(Z=>Z.id===oe.employeeId):null)?.name??W.split("@")[0]},yt=c?.email?.toLowerCase(),Ct=(ae?.
 by??[]).filter(W=>W.toLowerCase()!==yt),At=ke?"Ein zweiter Tab in diesem Browser":Ct.length>0?Ct.map(je).join(" und "):ae&&ae.by.length>0?"Dein Konto an einem anderen PC":"Jemand",ur=ke?[]:[...new Set(
 (ae?.keys??[]).map(aae).filter(W=>!!W))],ar=ur.length===0?"":ur.length<=3?ur.join(", "):`${ur.slice(0,2).join(", ")} und ${ur.length-2} weitere Bereiche`;return(0,ze.jsxs)("div",{className:"remote-ban\
 ner no-print",role:"status","aria-live":"polite",children:[(0,ze.jsxs)("div",{className:"rb-text",children:[(0,ze.jsxs)("strong",{children:[At," hat gerade gespeichert",ar?`: ${ar}`:"","."]})," ","Dei\

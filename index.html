@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TEST · Dienstplan MC · AA</title>
-<meta name="build-id" content="20261228-1912-ql7e">
+<meta name="build-id" content="20261228-1930-fr20">
 <meta name="theme-color" content="#1F2937">
 <meta name="apple-mobile-web-app-title" content="Dienstplan">
 <meta name="mobile-web-app-capable" content="yes">
@@ -3461,7 +3461,7 @@ if(!koe.test(e))return!1;let[t,r,o]=e.split("-").map(Number);if(t<1e3)return!1;l
 if(e.closed)return[];let t=[],r=e.open??"",o=e.close??"";r||t.push("\u201E\xF6ffnet\u201C fehlt."),o||t.push("\u201Eschlie\xDFt\u201C fehlt."),r&&o&&r>=o&&t.push("\u201E\xF6ffnet\u201C muss vor \u201Eschlie\xDFt\u201C liegen.");
 let n=e.breakFrom??"",a=e.breakTo??"";return n&&!a||!n&&a?t.push("Pause braucht \u201Evon\u201C und \u201Ebis\u201C (oder beide Felder leer)."):n&&a&&(n>=a?t.push("Pause: \u201Evon\u201C muss vor \u201Ebis\u201C liegen."):
 (r&&n<r||o&&a>o)&&t.push("Pause liegt au\xDFerhalb der \xD6ffnungszeit.")),t}var Ioe={weekly_hours:{label:"Wochenstunden",min:0,max:60},daily_hours:{label:"Std. pro Arbeitstag",min:0,max:24},working_days_per_week:{
-label:"Arbeitstage pro Woche",min:1,max:6},vacation_days:{label:"Urlaubsanspruch",min:0,max:60},carryover_hours:{label:"\xDCbertrag Stunden",min:-500,max:500},carryover_vacation:{label:"\xDCbertrag Urlau\
+label:"Arbeitstage pro Woche",min:0,max:6},vacation_days:{label:"Urlaubsanspruch",min:0,max:60},carryover_hours:{label:"\xDCbertrag Stunden",min:-500,max:500},carryover_vacation:{label:"\xDCbertrag Urlau\
 b",min:-60,max:60}};function X4(e){let t=[];for(let[r,o]of Object.entries(e)){if(o==null)continue;let n=Ioe[r];n&&(Number.isFinite(o)?(o<n.min||o>n.max)&&t.push(`${n.label} ${o.toLocaleString("de-DE")}\
  liegt au\xDFerhalb von ${n.min} bis ${n.max}.`):t.push(`${n.label}: keine Zahl.`))}return t}function TW(e){let t=[],r={birth_date:"Geburtstag",entry_date:"Eintrittsdatum",exit_date:"Austrittsdatum"};
 for(let a of Object.keys(r)){let i=e[a];i&&!Bc(i)&&t.push(`${r[a]}: kein g\xFCltiges Datum (JJJJ-MM-TT, Jahr vierstellig).`)}if(t.length)return t;e.entry_date&&e.exit_date&&e.exit_date<e.entry_date&&t.
@@ -4384,7 +4384,7 @@ o[n].sort((a,i)=>a.zeiten[0].localeCompare(i.zeiten[0])||a.emp.name.localeCompar
 "";for(let l=0;l<n;l++)s[l]===o&&(a[l]=!0)}return a}function oV(e,t){let r=e.map((o,n)=>o&&!t[n]?"o":".").join("");return Nn(r,o=>o==="o")}function nV(e,t,r,o,n){if(r<0)return[];let a=[];for(let i of e){
 let s=t[i.id]?.[r];if(!s)continue;let l=o.find(c=>c.employeeId===i.id&&c.from<=n&&n<=c.to);a.push({emp:i,type:s,bis:l?l.to:n})}return a}function aV(e,t,r){if(r<0)return[];let o=[];for(let n of e){let a=t[n.
 id]?.[r];if(a)for(let i of[Bg,Go]){let s=Nn(a,l=>l===i.char);s.length&&o.push({emp:n,art:i.label,zeiten:s})}}return o.sort((n,a)=>n.zeiten[0].localeCompare(a.zeiten[0])||n.emp.name.localeCompare(a.emp.
-name))}function iV(e,t,r){return t?`${e}: ${t}${r?` (${r} ${r===1?"Warnung":"Warnungen"})`:""}`:`${e}: keine offenen`}m();p();var nC=S(ne(),1),aC="20261228-1912-ql7e",Fd="test";function yne(e){let t=e.match(/<meta\s+name="build-id"\s+content="([^"]+)"/);return t?t[1]:null}async function wne(){if(!/^https?:/.test(window.
+name))}function iV(e,t,r){return t?`${e}: ${t}${r?` (${r} ${r===1?"Warnung":"Warnungen"})`:""}`:`${e}: keine offenen`}m();p();var nC=S(ne(),1),aC="20261228-1930-fr20",Fd="test";function yne(e){let t=e.match(/<meta\s+name="build-id"\s+content="([^"]+)"/);return t?t[1]:null}async function wne(){if(!/^https?:/.test(window.
 location.protocol))return null;try{let e=window.location.pathname+"?v="+Date.now(),t=await fetch(e,{cache:"no-store",headers:{"Cache-Control":"no-cache"}});if(!t.ok)return null;let r=yne(await t.text());
 if(r&&r!==aC)return r}catch{}return null}function sV(e=10*60*1e3){let[t,r]=(0,nC.useState)(null);return(0,nC.useEffect)(()=>{let o=!1,n=()=>void wne().then(l=>!o&&l&&r(l)),a=()=>document.visibilityState===
 "visible"&&n(),i=setTimeout(n,60*1e3),s=setInterval(n,e);return document.addEventListener("visibilitychange",a),()=>{o=!0,clearTimeout(i),clearInterval(s),document.removeEventListener("visibilitychang\
